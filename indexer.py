@@ -456,17 +456,7 @@ def main() -> None:
     for r in repos:
         r.rx_cogs = [c for c in r.rx_cogs if not c._error]
 
-    for repo_metadata in metadata.values():
-        if not repo_metadata._still_exists:
-            repo_metadata.deleted_at = repo_metadata.deleted_at or NOW
-        for cog_metadata in repo_metadata.cogs.values():
-            if not cog_metadata._still_exists:
-                cog_metadata.deleted_at = cog_metadata.deleted_at or NOW
-
-    with open(METADATA_FILE, "w") as fp:
-        json.dump(metadata, fp, indent=4, sort_keys=True, cls=CustomEncoder)
-
-    if data["flagged-cogs"]:
+    if False and data["flagged-cogs"]:
         for url, flagged_cogs in data["flagged-cogs"].items():
             for r in repos:
                 # I'm doing this instead of comparing URLs in case of
