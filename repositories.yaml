@@ -129,6 +129,8 @@ unapproved:
   - https://github.com/cens0r3d/freak-cogs
   - https://github.com/SKIZZOO/red-juicevault
   - https://github.com/BenCos17/activityhub-stuff
+  - url: https://github.com/Desearch-ai/desearch-red-cog
+    name: Desearch Search
 
 # List of flagged cogs
 # Cogs present in this list will be ignored by the indexer
