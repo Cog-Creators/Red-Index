@@ -25,7 +25,8 @@ class RepoNotCloned(Exception):
 
 
 class InternalRepoMetadata:
-    def __init__(self, url):
+    def __init__(self, url, *, name=""):
+        self.name = name
         self.url = url
         self.cogs = {}
         self._parse_name_branch_url(url)
@@ -40,9 +41,12 @@ class InternalRepoMetadata:
         self.approved_at = approved_at
         added_at = None
         for version_date, repositories in REPOSITORY_VERSIONS.items():
-            exists = url in (repositories["approved"] or []) or url in (
-                repositories["unapproved"] or []
-            )
+            exists = False
+            for value in (url, {"url": url}, {"url": url, "name": name}):
+                if value in (repositories["approved"] or []) or value in (
+                    repositories["unapproved"] or []
+                ):
+                    exists = True
             if added_at is None:
                 if exists:
                     added_at = version_date
@@ -67,12 +71,14 @@ class InternalRepoMetadata:
         if url.endswith("/"):
             url = url[:-1]
 
-        self.name = name
+        if not self.name:
+            self.name = name
         self.rx_branch = branch
         self._url = url
+        self._url_name = name
 
     def _folder_check_and_get_info(self):
-        safe_name = re.sub(r"[^a-zA-Z0-9_\-\.]", "", self.name).strip(".")
+        safe_name = re.sub(r"[^a-zA-Z0-9_\-\.]", "", self._url_name).strip(".")
         prefix = f"{safe_name}_" if safe_name else ""
         base_path = CACHE / Path(f"{prefix}{sha1_digest(self._url)}")
         if not base_path.is_dir():
@@ -241,10 +247,14 @@ def main():
     total = len(data["approved"]) + len(data["unapproved"])
     for k in ("approved", "unapproved"):
         idx += 1
-        for idx, url in enumerate(data[k], start=idx):
+        for idx, repo_info in enumerate(data[k], start=idx):
+            if isinstance(repo_info, str):
+                repo_info = {"url": repo_info}
+            url = repo_info["url"]
             print("Processing", k, "repo", idx, "out of", total, "total:", url)
+            name = repo_info.get("name", "")
             try:
-                repo_metadata = InternalRepoMetadata(url)
+                repo_metadata = InternalRepoMetadata(url, name=name)
             except RepoNotCloned:
                 print("FAIL: Repo not cloned!")
                 continue
