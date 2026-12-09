@@ -335,6 +335,7 @@ class InternalCogMetadata:
         hashes = self.get_file_hashes(path)
         if not self.verify_hashes(hashes):
             self.last_updated_at = NOW
+        self.hashes = hashes
 
     @classmethod
     def get_file_hashes(cls, cog_path: Path) -> dict[str, str]:
