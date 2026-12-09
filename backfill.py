@@ -197,11 +197,25 @@ def _get_index_versions():
         ("git", "log", "--pretty=format:%H %ci", "--since=2020-08-28", "--", "index/1-min.json"),
         text=True,
     )
+    previous_data = {}
     for line in reversed(stdout.splitlines()):
         commit, _, date_string = line.partition(" ")
-        INDEX_VERSIONS[datetime.datetime.fromisoformat(date_string)] = json.loads(
+        data = json.loads(
             subprocess.check_output(("git", "cat-file", "-p", f"{commit}:index/1-min.json"))
         )
+        for repo_data in data.values():
+            for cog_data in repo_data["rx_cogs"].values():
+                cog_data.pop("rx_added_at", None)
+                cog_data.pop("rx_last_updated_at", None)
+        if previous_data != data:
+            INDEX_VERSIONS[datetime.datetime.fromisoformat(date_string)] = data
+        previous_data = data
+
+
+def get_datetime(timestamp: int | None = None) -> datetime.datetime | None:
+    if timestamp is None:
+        return None
+    return datetime.datetime.fromtimestamp(timestamp).astimezone(datetime.UTC)
 
 
 def main():
@@ -214,6 +228,9 @@ def main():
 
     with open(yamlfile) as f:
         data = yaml.safe_load(f.read())
+
+    with open(METADATA_FILE) as fp:
+        old_metadata = json.load(fp)
 
     metadata = {}
 
@@ -234,13 +251,28 @@ def main():
             index_repo = current_index.get(repo_metadata._url)
             if not index_repo:
                 continue
+            old_repo_metadata = old_metadata[url]
+            repo_metadata.added_at = get_datetime(old_repo_metadata["added_at"])
+            repo_metadata.approved_at = get_datetime(old_repo_metadata["approved_at"])
             metadata[url] = repo_metadata
 
-            for cog_name in index_repo["rx_cogs"]:
+            for cog_name, old_cog_metadata in old_repo_metadata["cogs"].items():
+                if cog_name not in index_repo["rx_cogs"]:
+                    repo_metadata.cogs[cog_name] = old_cog_metadata
+                    continue
                 cog_metadata = InternalCogMetadata.from_path(
                     repo_metadata._url, cog_name, repo_metadata._path / cog_name
                 )
+                cog_metadata.added_at = get_datetime(old_cog_metadata["added_at"])
+                if old_cog_metadata["last_updated_at"] != 1796838858.11251:
+                    cog_metadata.last_updated_at = get_datetime(
+                        old_cog_metadata["last_updated_at"]
+                    )
                 repo_metadata.cogs[cog_name] = cog_metadata
+
+    for repo_url, old_repo_metadata in old_metadata.items():
+        if repo_url not in metadata:
+            metadata[repo_url] = old_repo_metadata
 
     with open(METADATA_FILE, "w") as fp:
         json.dump(metadata, fp, indent=4, sort_keys=True, cls=CustomEncoder)
