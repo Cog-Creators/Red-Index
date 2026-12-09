@@ -158,6 +158,8 @@ class Cog:
         self.disabled = False
         self.required_cogs = {}
         self.requirements = []
+        self.optional_privileged_intents = {}
+        self.required_privileged_intents = None
         self.tags = []
         self.type = ""  # Still a thing?
         self.rx_added_at = ""
@@ -196,6 +198,8 @@ class Cog:
         self.disabled = data.get("disabled", False)
         self.required_cogs = data.get("required_cogs", {})
         self.requirements = data.get("requirements", [])
+        self.optional_privileged_intents = data.get("optional_privileged_intents", {})
+        self.required_privileged_intents = data.get("required_privileged_intents", None)
         self.tags = data.get("tags", [])
         self.type = data.get("type", "")
         if self._name in repo_metadata.cogs:
