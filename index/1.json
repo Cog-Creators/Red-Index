@@ -15362,13 +15362,13 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-10-09T01:27:49.029662+00:00",
-                "rx_last_updated_at": "2026-11-26T16:19:17.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "Modern Discord Components V2 Invite Cog",
                 "tags": [
                     "Utility"
@@ -15386,13 +15386,13 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-10-09T01:27:49.029662+00:00",
-                "rx_last_updated_at": "2026-10-14T16:09:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "Sends a random fox with an interesting fact.",
                 "tags": [
                     "fun",
@@ -15404,21 +15404,23 @@
                 "author": [
                     "SinOfStrife"
                 ],
-                "description": "Automatically or manually quotes Discord message links into rich embeds and has a flexible set if cross-server modes. Adapted from LinkQuoter by PhenoM4n4n and AAA3A.",
+                "description": "Automatically or manually quotes Discord message links into rich embeds and has flexible cross-server modes. Adapted from LinkQuoter by PhenoM4n4n and AAA3A.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store personal data about users.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Recommended for automatic message-link detection and quoting. Without it, automatic quoting won't receive message text."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-10-21T20:47:07.500694+00:00",
-                "rx_last_updated_at": "2026-12-08T09:39:51.000000+00:00",
-                "short": "Quotes Discord message links with rich embeds and a set offlexible cross-server modes.",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
+                "short": "Quotes Discord message links with rich embeds and flexible cross-server modes.",
                 "tags": [
                     "utility",
                     "quote",
@@ -15437,13 +15439,13 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-10-09T01:27:49.029662+00:00",
-                "rx_last_updated_at": "2026-11-25T10:57:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "Silently check PluralKit profiles & fronters with 1-click menus. Works server-wide and as a personal User App!",
                 "tags": [
                     "pluralkit",
@@ -41791,20 +41793,22 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "read_messages",
                     "add_reactions"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads non-command chat messages from opted-in users in allowlisted channels so an LLM can choose an appropriate emoji reaction."
+                },
                 "requirements": [
                     "-rhttps://raw.githubusercontent.com/zhaobenny/bz-cogs/3dc9969934fcf9b359c0a7b36942d744b0be32ad/aiemote/requirements.txt",
                     "emoji",
                     "tenacity"
                 ],
                 "rx_added_at": "2023-06-16T07:20:03.000000+00:00",
-                "rx_last_updated_at": "2026-11-24T04:53:24.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "OpenAI-powered reacts",
                 "tags": [
                     "openai",
@@ -41825,7 +41829,7 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "send_messages",
                     "embed_links",
@@ -41833,14 +41837,14 @@
                     "add_reactions"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "aiohttp",
                     "tenacity",
                     "rapidfuzz"
                 ],
                 "rx_added_at": "2023-11-22T07:20:24.000000+00:00",
-                "rx_last_updated_at": "2026-12-06T06:21:35.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "A1111 Stable Diffusion image generation in Discord",
                 "tags": [
                     "image",
@@ -41866,7 +41870,9 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to list and reset per-member custom prompts and to display server nicknames and member details in fetched message history."
+                },
                 "permissions": [
                     "read_messages",
                     "read_message_history",
@@ -41876,7 +41882,9 @@
                     "add_reactions"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads non-command chat messages, channel history, embeds, and attachments from opted-in users in allowlisted channels to decide when to reply and build conversation context for the LLM."
+                },
                 "requirements": [
                     "-rhttps://raw.githubusercontent.com/zhaobenny/bz-cogs/3dc9969934fcf9b359c0a7b36942d744b0be32ad/aiuser/requirements.txt",
                     "emoji",
@@ -41884,7 +41892,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2023-06-18T17:31:32.000000+00:00",
-                "rx_last_updated_at": "2026-11-30T02:22:11.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
                 "short": "Human-like user behavior powered by LLMs.",
                 "tags": [
                     "openai",
