@@ -19439,7 +19439,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2021-03-31T14:51:08.000000+00:00",
-                "rx_last_updated_at": "2026-06-21T11:21:01.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
                 "short": "A better uptime command that tracks the bot's uptime as a percentage over the last 30 days, and has a new `downtime` command that shows when downtime happened.",
                 "tags": [
                     "utility",
@@ -19500,12 +19500,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "plotly",
-                    "plotly[kaleido]",
-                    "pandas"
+                    "matplotlib"
                 ],
                 "rx_added_at": "2022-02-11T22:03:01.000000+00:00",
-                "rx_last_updated_at": "2026-08-11T18:59:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
                 "short": "A poll in Discord, but with powered by buttons and with a pie chart at the end!",
                 "tags": [
                     "utility",
@@ -19993,7 +19991,7 @@
                     "asyncache"
                 ],
                 "rx_added_at": "2022-02-09T11:46:24.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
                 "short": "A cog which starts up a simple webserver whenever the cog is loaded, which can then be used by uptime monitoring services such as UptimeRobot, Pingdom, Uptime.com, or self-hosted ones like Uptime Kuma or Upptime.",
                 "tags": [
                     "webserver",
