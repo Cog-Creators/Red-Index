@@ -103,13 +103,13 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "aiocache~=0.12.3",
                     "numpy~=2.3",
                     "pillow~=12.1"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-26T20:10:18.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Retrieve Bible verses from API.Bible.",
                 "tags": [
                     "fun",
@@ -138,11 +138,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "fast_colorthief~=0.0.5"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Retrieve information about emojis.",
                 "tags": [
                     "utility"
@@ -169,11 +169,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "watchdog~=6.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically reload cogs in local cog paths on file change.",
                 "tags": [
                     "utility",
@@ -201,10 +201,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0"
+                    "red-tidegear~=3.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically fetch and post rich embeds for issues and pull/merge requests from configured Git hosting providers (GitHub, Forgejo, GitLab, etc.).",
                 "tags": [
                     "git",
@@ -236,10 +236,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0"
+                    "red-tidegear~=3.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Nerdify your text!",
                 "tags": [
                     "fun",
@@ -268,12 +268,12 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "pymcsrvstatus~=2.0",
                     "websockets~=16.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-09-09T18:13:36.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Interface with Pterodactyl through websockets.",
                 "tags": [
                     "pterodactyl",
@@ -303,13 +303,13 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "dnspython~=2.8",
                     "beautifulsoup4~=4.14",
                     "markdownify~=1.2"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "A collection of useful utilities.",
                 "tags": [],
                 "type": ""
@@ -334,11 +334,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=2.0",
+                    "red-tidegear~=3.0",
                     "emoji~=2.15"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-02-21T07:12:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Customize the emojis used for some chat formatting functions.",
                 "tags": [],
                 "type": ""
@@ -13144,16 +13144,19 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Users can bypass AutoRoom bans by leaving and rejoining the server. Having the Members intent will prevent this bypass.",
+                    "presences": "Needed if you want to use the users currently playing game for naming new AutoRooms."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "func-timeout",
                     "jinja2"
                 ],
                 "rx_added_at": "2020-08-22T22:04:47.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T19:18:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatic voice channel management.",
                 "tags": [
                     "audio",
@@ -13173,7 +13176,7 @@
                 "description": "This cog allows server admins to check their members against multiple external ban lists. It can also automatically check new members that join the server, and optionally ban them if they appear in a list.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
-                "hidden": true,
+                "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": [
@@ -13181,13 +13184,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "If you want to automatically check users when they join a server, you need this."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-01-19T23:42:08.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T19:18:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically check users against multiple global ban lists.",
                 "tags": [
                     "auto",
@@ -13216,13 +13221,13 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-05-20T14:47:16.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically sync moderation actions across servers.",
                 "tags": [
                     "auto",
@@ -13252,13 +13257,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "This is an old cog, it reads every message to look for decodable binary."
+                },
                 "requirements": [],
                 "rx_added_at": "2019-01-17T23:17:44.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically decode binary strings in chat.",
                 "tags": [
                     "auto",
@@ -13285,15 +13292,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pyhedrals"
                 ],
                 "rx_added_at": "2019-01-25T00:01:06.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Perform complex dice rolling.",
                 "tags": [
                     "chance",
@@ -13320,13 +13327,13 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-03-17T03:28:53.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "A heartbeat uptime client.",
                 "tags": [
                     "auto",
@@ -13356,15 +13363,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "speedtest-cli>=2.1.3"
                 ],
                 "rx_added_at": "2020-05-29T21:39:03.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Test your servers internet speed.",
                 "tags": [
                     "download",
@@ -13393,13 +13400,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Without this, every message will be treated as text, meaning you can't filter out images or commands from being reacted to."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-10-23T23:40:00.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T19:19:58.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Per-channel automatic reaction tools.",
                 "tags": [
                     "auto",
@@ -13430,16 +13439,16 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pyparsing",
                     "python-dateutil"
                 ],
                 "rx_added_at": "2019-01-19T18:43:03.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Set reminders for yourself.",
                 "tags": [
                     "reminder",
@@ -13463,13 +13472,13 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-03-25T03:45:15.000000+00:00",
-                "rx_last_updated_at": "2026-09-24T03:16:33.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically check for updates to Red-DiscordBot.",
                 "tags": [
                     "auto",
@@ -13496,13 +13505,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Without this, you can only uwu your own text (can't use previous message nor replied message)."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-09-25T02:17:32.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Uwuize messages.",
                 "tags": [
                     "fun",
@@ -13525,15 +13536,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "python-dateutil"
                 ],
                 "rx_added_at": "2019-01-21T15:03:59.000000+00:00",
-                "rx_last_updated_at": "2026-01-03T16:38:56.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Look up articles on Wikipedia.",
                 "tags": [
                     "information",
@@ -31708,23 +31719,25 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to store a short preview of the message that pinged an AFK user, shown in `[p]afkset list`. Without it the pings are still logged, just without the text."
+                },
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/ltzmax/maxcogs-utils.git"
                 ],
                 "rx_added_at": "2026-05-13T10:41:24.590389+00:00",
-                "rx_last_updated_at": "2026-05-13T10:41:24.590389+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "AFK Cog that provides AFK functionality for your server.",
                 "tags": [
                     "afk",
@@ -31741,13 +31754,13 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "manage_messages",
                     "view_channel",
@@ -31755,12 +31768,12 @@
                     "send_messages"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2023-05-15T01:55:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:39:03.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Automatically publish messages from a news channel.",
                 "tags": [
                     "news",
@@ -31778,23 +31791,27 @@
                 "end_user_data_statement": "This cog stores your Discord user ID, the number of times you have counted and the time you last counted. You can delete it with the resetme command or a data deletion request.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used for the leaderboard and for removing the temporary ruin role. Members who are not cached are skipped."
+                },
                 "permissions": [
                     "manage_messages"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Needed to read the number in each message to check the count in counting channels."
+                },
                 "requirements": [
                     "emoji>=2.0.0"
                 ],
                 "rx_added_at": "2024-09-11T11:47:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:31:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Count from 1 to infinity! with some customizable settings.",
                 "tags": [
                     "counting",
@@ -31812,19 +31829,19 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-03-17T14:31:34.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "A cog to convert currencies using ExchangeRate-API.",
                 "tags": [
                     "currency",
@@ -31841,24 +31858,24 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links",
                     "manage_webhooks"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tenacity"
                 ],
                 "rx_added_at": "2025-07-19T11:09:37.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Posts live worldwide earthquake updates from USGS to a designated channel.",
                 "tags": [
                     "Earthquake",
@@ -31877,21 +31894,23 @@
                 "end_user_data_statement": "This cog does not store any End User Data although it does store Discord IDs to track user progress and economy data. This data can be deleted with the `[p]easterhunt resetme` command.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Needed for the leaderboard to list players and for the Stealer job to find someone to steal from. Without it, only cached members are found."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "aiosqlite"
                 ],
                 "rx_added_at": "2025-04-09T11:46:33.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Easter hunt cog that provides a fun Easter-themed game where users can hunt for eggs, work for egg shards, give eggs to others or steal, and earn achievements.",
                 "tags": [
                     "easter",
@@ -31910,21 +31929,23 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used for the total user count in `[p]tosconfig acceptedcount`. Without it, the total only counts users the bot has already seen."
+                },
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-03-17T17:39:25.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Requires users to accept ToS and privacy policy before using any bot commands.",
                 "tags": [
                     "tos enforcement",
@@ -31944,21 +31965,23 @@
                 "end_user_data_statement": "This cog does not store any End User Data however, it does store some of the following user data for gameplay purposes: Discord user ID, heist cooldowns, active heist status, inventory of items, debt, jail status, equipped items, and heat counters for police and material drop chances. This data is stored to track player progress and game state. All data can be deleted upon request using the bot's data deletion commands.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Needed to find players when a heist finishes, including heists that finish after a bot restart."
+                },
                 "requirements": [],
                 "rx_added_at": "2025-09-14T13:14:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:39:03.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Commit daring heists to steal valuable items or currency, using tools to boost success and shields to reduce losses, but beware the risk of getting caught!",
                 "tags": [
                     "heist",
@@ -31977,23 +32000,23 @@
                 "end_user_data_statement": "This cog stores the timezone each user sets. Users can delete it with the bot's `[p]mydata forgetme` command.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/ltzmax/maxcogs-utils.git"
                 ],
                 "rx_added_at": "2025-02-27T11:09:05.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T14:18:25.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "A cog to display historical events for a given day in your timezone.",
                 "tags": [
                     "history",
@@ -32012,22 +32035,24 @@
                 "end_user_data_statement": "This cog saves Discord user IDs to add you to the games you participate in, but these IDs are deleted once the game concludes. It does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links",
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Needed to look up players when a game ends so winners are paid and eliminated players are charged."
+                },
                 "requirements": [],
                 "rx_added_at": "2025-01-06T16:11:16.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:02:04.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Play a Honeycombs challenge game.",
                 "tags": [
                     "honeycombs",
@@ -32045,21 +32070,21 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "manage_channels"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2024-05-09T13:31:42.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Let moderators lockdown a channel to prevent messages from being sent.",
                 "tags": [
                     "lockdown",
@@ -32077,13 +32102,15 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Lets the spoiler check see roles on edited messages, so automod-immune staff aren't affected."
+                },
                 "permissions": [
                     "manage_channels",
                     "manage_messages",
@@ -32091,10 +32118,12 @@
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Needed to detect spoiler text and to check links and attachments in messages."
+                },
                 "requirements": [],
                 "rx_added_at": "2026-03-24T09:09:23.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:30:40.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "A unified message moderation cog combining spoiler blocking, attachment restriction, and forwarded message deletion.",
                 "tags": [
                     "restrict posts",
@@ -32115,23 +32144,23 @@
                 "end_user_data_statement": "This cog stores Discord IDs for the count of each actions from any roleplay commands used. No privately informations is stored about users.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Lets users be targeted by name or nickname in commands like `hug` and `pat`. Mentions and IDs work without it."
+                },
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
-                "requirements": [
-                    "orjson"
-                ],
+                "required_privileged_intents": {},
+                "requirements": [],
                 "rx_added_at": "2022-08-05T13:00:30.000000+00:00",
-                "rx_last_updated_at": "2026-08-03T09:07:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Random Nekos.best images + RolePlay Commands.",
                 "tags": [
                     "images",
@@ -32152,19 +32181,19 @@
                 "end_user_data_statement": "This cog stores your Discord user ID per server together with your pet's data (name, species, stats and a short list of past pets). You can request deletion of this data at any time.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-12-08T13:31:46.650068+00:00",
-                "rx_last_updated_at": "2026-12-09T09:39:03.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Adopt a pet and care for it. Feed it, walk it, dress it up, teach it tricks and earn badges while it levels up with you.",
                 "tags": [
                     "pets",
@@ -32185,22 +32214,24 @@
                 "end_user_data_statement": "This cog stores data on users based off their interactions within the game. Examples of such data are their 'health state' (healthy or infected) or their 'game role' (user, doctor, plaguebearer).",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Lets commands find players by partial or fuzzy name, and lets the infected-in-this-server list show everyone. Mentions and IDs work without it."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "unidecode",
                     "rapidfuzz"
                 ],
                 "rx_added_at": "2023-10-16T13:27:40.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Infect users with the plague!",
                 "tags": [
                     "fun",
@@ -32225,15 +32256,15 @@
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2024-07-16T10:26:35.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:02:04.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Play a game of Who's That Pok\u00e9mon or Fetch Pok\u00e9mon cards based on Pok\u00e9mon Trading Card Game.",
                 "tags": [
                     "pokemon",
@@ -32253,23 +32284,23 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {
                     "shell": "https://github.com/Jackenmen/JackCogs"
                 },
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-09-10T12:34:56.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Update your bot to latest dev version of red.",
                 "tags": [
                     "botupdate",
@@ -32286,21 +32317,21 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-04-04T10:24:03.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Slash Help Menu Cog that provides a help menu for slash commands only.",
                 "tags": [
                     "slash commands",
@@ -32318,24 +32349,24 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.13",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "feedparser",
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2026-02-06T15:07:03.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:31:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Auto posts new articles from Wccftech to a specified channel in your server.",
                 "tags": [
                     "technews",
@@ -32357,23 +32388,23 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     11,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "manage_webhooks"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/ltzmax/maxcogs-utils.git"
                 ],
                 "rx_added_at": "2023-07-11T21:04:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T09:39:03.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "Search for movies and TV shows from themoviedb.org.",
                 "tags": [
                     "movies",
@@ -32393,19 +32424,19 @@
                 "end_user_data_statement": "This cog does not store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.21",
+                "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-02-06T17:14:01.000000+00:00",
-                "rx_last_updated_at": "2026-05-13T09:00:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
                 "short": "This will allow you to self-timeout yourself, similar to Twitch's timeout command from streamelemets and fossabot.",
                 "tags": [
                     "self-timeout",
