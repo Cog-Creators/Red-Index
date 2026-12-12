@@ -9184,15 +9184,17 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "The message content intent is required to allow the bot to see messages sent by users. This cog requires ship coordinates to be entered as message content. While it is possible to have these words be entered through a modal or a bot command, it would add friction to playing the game. For that reason, the cog is not designed to function without this intent."
+                },
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2018-11-12T01:07:42.000000+00:00",
-                "rx_last_updated_at": "2024-01-29T19:09:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play battleship with a friend.",
                 "tags": [
                     "fun",
@@ -9216,15 +9218,17 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "This cog can be configured to automatically deepfry images that are sent in a particular server. Attachments can only be viewed for arbitrary messages when this intent is enabled or when the bot is mentioned. When this intent is missing, only command based deepfries can be performed using a mention prefix or by mentioning the bot."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2018-11-10T04:56:43.000000+00:00",
-                "rx_last_updated_at": "2024-03-25T21:03:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Deepfry or nuke images.",
                 "tags": [
                     "fun",
@@ -9280,13 +9284,15 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "presences": "The presences intent is required to allow the bot to see the activity status of users. This cog is designed to assign roles to users based on their activity status, which is not possible to do without this intent."
+                },
                 "requirements": [],
                 "rx_added_at": "2019-04-08T01:45:53.000000+00:00",
-                "rx_last_updated_at": "2023-11-28T23:09:16.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Grant roles when a user is playing a specific game.",
                 "tags": [
                     "utility",
@@ -9300,7 +9306,7 @@
                 ],
                 "description": "Create first come, first serve key giveaways. The command [p]giftaway can be used used with the name of a game and a list of keys to generate an embed that allows users to click a button to be granted one of the listed keys. The keys are given immediately to the first users that request them, they are not raffled off. If an IGDB api key is set, the embed will contain a description of the game and its box art.",
                 "disabled": false,
-                "end_user_data_statement": "",
+                "end_user_data_statement": "This cog stores the discord user ids of users who create gifts to associate ownership.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0.dev1",
@@ -9309,13 +9315,15 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "When the cog is reloaded without this intent, it will fail to find the creator of existing gifts and will wipe those gifts from its memory."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-01-12T19:53:48.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Create first come, first serve key giveaways.",
                 "tags": [
                     "utility"
@@ -9337,13 +9345,15 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "The message content intent is required to allow the bot to see messages sent by users. This cog requires letter guesses to be entered as message content. While it is possible to have these words be entered through a modal or a bot command, it would add friction to playing the game. For that reason, the cog is not designed to function without this intent."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-11-11T20:24:52.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play hangman with the bot.",
                 "tags": [
                     "fun",
@@ -9367,13 +9377,13 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-05-14T04:00:06.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Hide commands from users in help.",
                 "tags": [
                     "utility"
@@ -9395,15 +9405,18 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "The cog is currently not designed to maintain member state during the game. Games will quickly end when the cog attempts to get an updated representation of the member and will assume that member has left the guild.",
+                    "message_content": "The message content intent is required to allow the bot to see messages sent by users. Message content is currently needed to handle a few critical actions such as entering bids and determining trade information. At some point in the future these may be reworked to not require this intent."
+                },
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2018-11-12T04:41:22.000000+00:00",
-                "rx_last_updated_at": "2025-09-17T23:35:39.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play a game of monopoly.",
                 "tags": [
                     "fun",
@@ -9427,13 +9440,16 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "For an unknown reason, users appear offline without this intent even when directly fetched.",
+                    "presences": "The presences intent is required to allow the bot to see the online status of users. This cog is designed to allow viewing the per-device online status of individual users and of all users in a server, which is not possible to do without this intent."
+                },
                 "requirements": [],
                 "rx_added_at": "2019-03-17T18:05:04.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "View information about whether users on your server are using discord on desktop or mobile.",
                 "tags": [
                     "utility",
@@ -9456,13 +9472,17 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Without the members intent, this cog will sometimes fail to print the name of a user and will fallback to using their ID."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "The message content intent is required to allow the bot to see messages sent by users. This cog focuses on having users find words based on certain criteria. While it is possible to have these words be entered through a modal or a bot command, it would add friction to playing the game. For that reason, the cog is not designed to function without this intent."
+                },
                 "requirements": [],
                 "rx_added_at": "2019-04-06T01:25:15.000000+00:00",
-                "rx_last_updated_at": "2025-02-17T20:30:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Chat games focused on coming up with words from 3 letters.",
                 "tags": [
                     "fun",
@@ -9486,13 +9506,13 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-05-04T06:08:49.000000+00:00",
-                "rx_last_updated_at": "2024-12-30T00:15:36.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Battle in a Pokemon Duel with another member of your server.",
                 "tags": [
                     "fun",
@@ -9516,13 +9536,13 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-04-18T16:50:12.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Simply send embeds.",
                 "tags": [
                     "utility",
@@ -9546,13 +9566,15 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "This cog features a leaderboard of the total value of stock owned by all users. Without the members intent, the bot is unable to determine the username of any users and falls back to displaying just their user id."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-03-20T18:32:38.000000+00:00",
-                "rx_last_updated_at": "2023-07-05T23:34:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Buy and sell stocks with bot currency.",
                 "tags": [
                     "utility",
@@ -9575,13 +9597,13 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-07-06T00:40:08.000000+00:00",
-                "rx_last_updated_at": "2025-03-30T17:55:28.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play ultimate tic tac toe against another member of your server.",
                 "tags": [
                     "fun",
@@ -9608,13 +9630,17 @@
                     6,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "This cog features leaderboards of the number of words each user has spoken. Without the members intent, the bot is unable to determine the username of any users and falls back to displaying just their user id."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "The message content intent is required to allow the bot to see the words spoken by users. This cog is designed to generate statistics about the different words spoken by users, which is not possible to do without this intent."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-11-10T22:06:14.000000+00:00",
-                "rx_last_updated_at": "2024-12-15T17:16:49.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Tracks commonly used words.",
                 "tags": [
                     "fun",
@@ -22759,10 +22785,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-12-20T04:39:28.000000+00:00",
-                "rx_last_updated_at": "2026-04-04T16:21:19.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Get the number of banned members in the server",
                 "tags": [
                     "amount",
@@ -22790,10 +22816,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to look up the member an action targets (from the user or message context menu) so it can check role hierarchy and mod/admin status and carry out kicks, timeouts, mutes and warnings, and to show their member info. Without it, members aren't cached, so most targets look like they've left the server and only bans (by user ID) work."
+                },
                 "requirements": [],
                 "rx_added_at": "2026-11-15T21:46:56.680168+00:00",
-                "rx_last_updated_at": "2026-12-06T03:48:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "(LTS) Warn, mute, kick, ban and view users from the Apps menu of messages and users.",
                 "tags": [
                     "moderation",
@@ -22823,13 +22851,15 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to look up the checked user as a server member for their display name, flags (listflag) and Defender's message history. Without it, users missing from the cache are shown as \"Unknown User\" and their flags are skipped; the user info lookup and modlog cases still work."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-12-20T04:39:28.000000+00:00",
-                "rx_last_updated_at": "2026-11-20T21:26:54.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Mod-Check a user",
                 "tags": [
                     "members",
@@ -22857,15 +22887,17 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used by `[p]cv2 download` to read the text, embeds and components of a linked message so it can be converted into an editable layout. Without it, this only works for messages the bot sent itself (such as layouts it posted); every other command works without it."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "PyYAML"
                 ],
                 "rx_added_at": "2026-02-26T19:55:39.000000+00:00",
-                "rx_last_updated_at": "2026-11-19T03:40:42.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Send, store and export Discord Components V2 messages from YAML or JSON.",
                 "tags": [
                     "components",
@@ -22898,10 +22930,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-02-23T23:48:01.000000+00:00",
-                "rx_last_updated_at": "2026-10-12T18:20:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Monitor and manage Discord Rich Presence game invites",
                 "tags": [
                     "gaming",
@@ -22926,10 +22958,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to load the server's member list (guild chunking) so the command can search every member, not only those already cached. Without it, the command can't run.",
+                    "presences": "Used to read members' current activities (the game, app or music they're using) to find the ones matching the search. Without it, Discord sends no activities and the command never finds anyone."
+                },
                 "requirements": [],
                 "rx_added_at": "2026-10-09T19:46:01.784964+00:00",
-                "rx_last_updated_at": "2026-10-22T03:06:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Find members by their current activity.",
                 "tags": [
                     "activity",
@@ -22953,10 +22988,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Used to count the lines in each message (and edited message) sent in the channels where a line limit is set, to delete messages over the limit and post them to the mod log. Without it, messages arrive with empty text and nothing is ever removed."
+                },
                 "requirements": [],
                 "rx_added_at": "2026-08-27T20:48:53.134178+00:00",
-                "rx_last_updated_at": "2026-10-09T15:12:39.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "linelimit",
                 "tags": [],
                 "type": "COG"
@@ -22979,10 +23016,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-10-22T06:47:54.834418+00:00",
-                "rx_last_updated_at": "2026-11-19T01:32:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Privileged access management: time-boxed role checkout with audit logging.",
                 "tags": [
                     "roles",
@@ -23011,10 +23048,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-11-14T01:49:03.137202+00:00",
-                "rx_last_updated_at": "2026-12-08T01:36:58.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Live Components V2 status embeds for Plutonium T4/T5/T6/IW5 gameservers.",
                 "tags": [
                     "plutonium",
@@ -23042,10 +23079,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to load the server's member list (guild chunking) so the command can check every member's displayed server tag. Without it, the command can't run."
+                },
                 "requirements": [],
                 "rx_added_at": "2026-10-05T22:00:21.019050+00:00",
-                "rx_last_updated_at": "2026-10-22T02:56:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Look up server tags.",
                 "tags": [
                     "utility",
@@ -23067,10 +23106,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-12-20T04:39:28.000000+00:00",
-                "rx_last_updated_at": "2026-10-12T18:20:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Manage sticker posting permissions",
                 "tags": [
                     "stickers",
@@ -31710,6 +31749,44 @@
         "rx_branch": "",
         "rx_category": "approved",
         "rx_cogs": {
+            "achievements": {
+                "author": [
+                    "max"
+                ],
+                "description": "Setup server achievements that members earn by reaching levels in the LevelUp cog by vrt-cogs.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores Discord user IDs together with the achievements they earned in each server and when. You can delete this data with a data deletion request.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.25",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": {},
+                "permissions": [
+                    "send_messages"
+                ],
+                "required_cogs": {
+                    "Levelup": "https://github.com/vertyco/vrt-cogs"
+                },
+                "required_privileged_intents": {
+                    "members": "Needed to find members in the server when giving out achievements they already qualify for."
+                },
+                "requirements": [
+                    "git+https://github.com/ltzmax/maxcogs-utils.git"
+                ],
+                "rx_added_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "short": "Setup server achievements that members earn by reaching levels in the LevelUp cog by vrt-cogs.",
+                "tags": [
+                    "achievements",
+                    "levelup",
+                    "leveling"
+                ],
+                "type": "COG"
+            },
             "afk": {
                 "author": [
                     "max"
@@ -31811,7 +31888,7 @@
                     "emoji>=2.0.0"
                 ],
                 "rx_added_at": "2024-09-11T11:47:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Count from 1 to infinity! with some customizable settings.",
                 "tags": [
                     "counting",
@@ -31981,7 +32058,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2025-09-14T13:14:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Commit daring heists to steal valuable items or currency, using tools to boost success and shields to reduce losses, but beware the risk of getting caught!",
                 "tags": [
                     "heist",
@@ -32032,7 +32109,7 @@
                 ],
                 "description": "Play a Honeycombs challenge game.",
                 "disabled": false,
-                "end_user_data_statement": "This cog saves Discord user IDs to add you to the games you participate in, but these IDs are deleted once the game concludes. It does not store any End User Data.",
+                "end_user_data_statement": "This cog keeps Discord user IDs in memory only while a game is running, to track who joined. They are never saved to disk and are discarded when the game ends. It does not persistently store any End User Data.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.25",
@@ -32048,11 +32125,11 @@
                 ],
                 "required_cogs": {},
                 "required_privileged_intents": {
-                    "members": "Needed to look up players when a game ends so winners are paid and eliminated players are charged."
+                    "members": "Needed to look up players when a game ends so passing players can be paid and refunded and results can be sent."
                 },
                 "requirements": [],
                 "rx_added_at": "2025-01-06T16:11:16.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play a Honeycombs challenge game.",
                 "tags": [
                     "honeycombs",
@@ -32123,7 +32200,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2026-03-24T09:09:23.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "A unified message moderation cog combining spoiler blocking, attachment restriction, and forwarded message deletion.",
                 "tags": [
                     "restrict posts",
@@ -32264,7 +32341,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2024-07-16T10:26:35.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
                 "short": "Play a game of Who's That Pok\u00e9mon or Fetch Pok\u00e9mon cards based on Pok\u00e9mon Trading Card Game.",
                 "tags": [
                     "pokemon",
@@ -35592,6 +35669,33 @@
                     "based",
                     "when",
                     "tetris"
+                ],
+                "type": ""
+            },
+            "bwoink": {
+                "author": [
+                    "Space Wizards"
+                ],
+                "description": "Moderators open a thread linked to a user's DMs. Everything said in the thread is relayed to the user, and their replies come back to the thread. Closing the thread ends the conversation.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores the Discord IDs of users in open conversations and of the moderator who opened them, until the conversation is closed. Message contents are relayed but not stored.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.0",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "short": "Private two-way conversations between staff and a user's DMs.",
+                "tags": [
+                    "Moderation",
+                    "Modmail",
+                    "DM",
+                    "Relay"
                 ],
                 "type": ""
             },
