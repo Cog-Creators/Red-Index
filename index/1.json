@@ -13171,8 +13171,8 @@
                     0
                 ],
                 "optional_privileged_intents": {
-                    "members": "Users can bypass AutoRoom bans by leaving and rejoining the server. Having the Members intent will prevent this bypass.",
-                    "presences": "Needed if you want to use the users currently playing game for naming new AutoRooms."
+                    "members": "Protects against users bypassing AutoRoom bans by leaving and rejoining the server.",
+                    "presences": "Allows for using the users currently playing game for naming new AutoRooms."
                 },
                 "permissions": [],
                 "required_cogs": {},
@@ -13182,7 +13182,7 @@
                     "jinja2"
                 ],
                 "rx_added_at": "2020-08-22T22:04:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Automatic voice channel management.",
                 "tags": [
                     "audio",
@@ -13202,7 +13202,7 @@
                 "description": "This cog allows server admins to check their members against multiple external ban lists. It can also automatically check new members that join the server, and optionally ban them if they appear in a list.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
-                "hidden": false,
+                "hidden": true,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": [
@@ -13211,14 +13211,14 @@
                     0
                 ],
                 "optional_privileged_intents": {
-                    "members": "If you want to automatically check users when they join a server, you need this."
+                    "members": "Allows for automatically checking users when they join a server."
                 },
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-01-19T23:42:08.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Automatically check users against multiple global ban lists.",
                 "tags": [
                     "auto",
@@ -13287,11 +13287,11 @@
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": {
-                    "message_content": "This is an old cog, it reads every message to look for decodable binary."
+                    "message_content": "This cog reads every message to look for decodable binary. Useless otherwise."
                 },
                 "requirements": [],
                 "rx_added_at": "2019-01-17T23:17:44.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Automatically decode binary strings in chat.",
                 "tags": [
                     "auto",
@@ -13427,14 +13427,14 @@
                     0
                 ],
                 "optional_privileged_intents": {
-                    "message_content": "Without this, every message will be treated as text, meaning you can't filter out images or commands from being reacted to."
+                    "message_content": "Allows for selectively reacting to messages based on content (images, commands, or text)."
                 },
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-10-23T23:40:00.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Per-channel automatic reaction tools.",
                 "tags": [
                     "auto",
@@ -13532,14 +13532,14 @@
                     0
                 ],
                 "optional_privileged_intents": {
-                    "message_content": "Without this, you can only uwu your own text (can't use previous message nor replied message)."
+                    "message_content": "Allows for acting on the previous message or a replied message."
                 },
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-09-25T02:17:32.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Uwuize messages.",
                 "tags": [
                     "fun",
@@ -13970,7 +13970,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2026-09-27T19:09:40.356953+00:00",
-                "rx_last_updated_at": "2026-10-01T06:07:09.000000+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Play retro console games in Discord",
                 "tags": [
                     "games",
@@ -15040,9 +15040,9 @@
                 "author": [
                     "SickProdigy"
                 ],
-                "description": "A nostalgic catching RPG with activity encounters, battles, progression, retro scenes, a modular interactive Pokedex, Kanto Gyms, and persistent badges.",
+                "description": "A nostalgic catching RPG with 649 Pokemon, cumulative server region limits, 40 regional Gyms, persistent badges, trading, and retro battle scenes.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores Discord user IDs, globally owned Pokemon, party selections, inventory counts, persistent Pokemon health/status, badges, healing-item counts, catch provenance, Pokedex and trainer-card display preferences, active battles, restart-safe trade journals, and guild/channel spawn and Pokemon Center configuration. User deletion removes the requesting user\u2019s collection and active encounters, cancels pending trade offers, and preserves any already-completed transfer.",
+                "end_user_data_statement": "This cog stores Discord user IDs, globally owned Pokemon, party selections, inventory counts, persistent Pokemon health/status, friendship, held items, saved special-move effects, IVs/EVs/natures/abilities, Pay Day Mart credit, Day Care parents and pre-rolled Eggs with hatching progress, badges, original starter choice, selected Gym region, League runs/team reservations and Hall of Fame records, healing-item counts, catch provenance, Pokedex and trainer-card display preferences, active battles, restart-safe trade journals, and guild/channel spawn and Pokemon Center configuration. User deletion removes the requesting user\u2019s collection and active encounters, cancels pending trade offers, and preserves any already-completed transfer.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -15062,7 +15062,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-05T20:03:39.000000+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
@@ -18826,7 +18826,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T21:48:17.000000+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Trigger events via Regular Expressions!",
                 "tags": [
                     "trigger",
@@ -42027,7 +42027,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2023-06-18T17:31:32.000000+00:00",
-                "rx_last_updated_at": "2026-12-10T15:44:27.889931+00:00",
+                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
                 "short": "Human-like user behavior powered by LLMs.",
                 "tags": [
                     "openai",
