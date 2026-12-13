@@ -15240,7 +15240,7 @@
                     "filetype>=1.2,<2"
                 ],
                 "rx_added_at": "2026-09-20T18:19:36.570709+00:00",
-                "rx_last_updated_at": "2026-10-23T01:24:52.000000+00:00",
+                "rx_last_updated_at": "2026-12-13T20:33:27.230533+00:00",
                 "short": "Publish RSS and Atom feed updates",
                 "tags": [
                     "rss",
