@@ -26455,10 +26455,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-06-23T06:03:32.637454+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Live audio player with buttons for the audio cog.",
                 "tags": [
                     "crab",
@@ -26489,10 +26489,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-07-10T01:14:51.636728+00:00",
-                "rx_last_updated_at": "2026-10-19T04:23:41.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Restores the current audio track progress when the bot restarts.",
                 "tags": [
                     "crab",
@@ -26522,12 +26522,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "yt-dlp"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Audio cog commands in the form of slash commands, with YouTube and playlist autocomplete.",
                 "tags": [
                     "crab",
@@ -26550,15 +26550,17 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Necessary for the feature where the bot reacts to certain patterns in a message."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "emoji"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-10-19T04:24:25.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Make the bot react along with everyone else.",
                 "tags": [
                     "crab",
@@ -26588,13 +26590,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "Pillow",
                     "opencv_python_headless"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Fun image filters and an avatar context menu.",
                 "tags": [
                     "crab",
@@ -26624,12 +26626,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "googletrans-py"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Translate messages using Google Translate for free. Supports context menu commands.",
                 "tags": [
                     "crab",
@@ -26657,10 +26659,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-10-14T03:40:50.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Adds slash commands for the economy cog and a configurable bonus for the payday command.",
                 "tags": [
                     "crab",
@@ -26684,13 +26686,15 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Stealing an emote with the text command instead of the application command may require access to the content of the message being quoted."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T21:52:24.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Steals emotes and stickers sent by other people.",
                 "tags": [
                     "crab",
@@ -26720,10 +26724,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "presences": "Requires access to the activities of users in the server in order to trigger the game alert."
+                },
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-10-19T04:24:25.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Send a message when someone is playing a game for some time.",
                 "tags": [
                     "crab",
@@ -26750,12 +26756,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "expiringdict"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Searches images on Gelbooru with slash command and tag completion support.",
                 "tags": [
                     "crab",
@@ -26781,10 +26787,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2025-10-12T14:10:06.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Simulates Genshin Impact gacha pulls.",
                 "tags": [
                     "crab",
@@ -26811,13 +26817,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "openai==1.109.1",
                     "pydantic==2.11.5"
                 ],
                 "rx_added_at": "2026-06-23T06:03:32.637454+00:00",
-                "rx_last_updated_at": "2026-10-29T05:52:32.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Use OpenAI's reasoning models",
                 "tags": [
                     "crab",
@@ -26849,14 +26855,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "openai==1.109.1",
                     "pydantic==2.11.5",
                     "pillow"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-10-25T21:57:31.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Generate images with OpenAI",
                 "tags": [
                     "crab",
@@ -26889,13 +26895,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "openai==1.109.1",
                     "pydantic==2.11.5"
                 ],
                 "rx_added_at": "2026-06-23T06:03:32.637454+00:00",
-                "rx_last_updated_at": "2026-10-19T04:24:25.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Uses AI to give a unique welcome message for each new user.",
                 "tags": [
                     "crab",
@@ -26924,10 +26930,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Requires access to image attachments to log them."
+                },
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-10-19T04:24:25.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Logs deleted images for moderation purposes.",
                 "tags": [
                     "crab",
@@ -26957,13 +26965,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Requires access to image attachments to scan their metadata."
+                },
                 "requirements": [
                     "Pillow",
                     "expiringdict"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-10-25T21:58:23.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Scans images for AI generation metadata.",
                 "tags": [
                     "crab",
@@ -26992,12 +27002,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Requires access to the contents of messages to determine if an URL inside them may be fixed."
+                },
                 "requirements": [
                     "regex"
                 ],
                 "rx_added_at": "2026-03-23T20:03:18.000000+00:00",
-                "rx_last_updated_at": "2026-10-25T21:58:54.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Sends modified links to embed content from popular social media sites.",
                 "tags": [
                     "crab",
@@ -27029,12 +27041,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "aiofiles"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Owner cog to show the latest logs.",
                 "tags": [
                     "crab",
@@ -27060,16 +27072,18 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Optionally used in order to remove a user from the whitelist when they leave the server."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "aio-mc-rcon",
                     "mcstatus"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Manage a Minecraft server from within Discord.",
                 "tags": [
                     "crab",
@@ -27094,10 +27108,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-10-06T22:10:31.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Play Connect 4 and Tic-Tac-Toe against your friends or the bot, with economy support.",
                 "tags": [
                     "crab",
@@ -27129,10 +27143,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-06-23T06:03:32.637454+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Generate and remix images with Google's NanoBanana.",
                 "tags": [
                     "holo",
@@ -27159,13 +27173,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "novelai-api",
                     "Pillow"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Generate anime images with NovelAI v3.",
                 "tags": [
                     "crab",
@@ -27191,10 +27205,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "A few fun commands involving randomness: [p]rate, [p]pp, [p]donut",
                 "tags": [
                     "crab",
@@ -27222,13 +27236,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "aiofiles",
                     "dataclasses-json"
                 ],
                 "rx_added_at": "2025-10-18T16:34:23.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Gambling minigames for your economy bot: Poker, Blackjack, and an improved Slots.",
                 "tags": [
                     "crab",
@@ -27260,13 +27274,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pydraughts",
                     "Wand"
                 ],
                 "rx_added_at": "2025-10-09T03:41:01.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:10:30.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Play Checkers against your friends or the bot, with economy support.",
                 "tags": [
                     "crab",
@@ -27298,13 +27312,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "chess",
                     "Wand"
                 ],
                 "rx_added_at": "2025-10-07T21:48:02.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Play Chess against your friends or the bot, with economy support.",
                 "tags": [
                     "crab",
@@ -27331,12 +27345,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Scans the contents of messages to create markov chains."
+                },
                 "requirements": [
                     "aiosqlite"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-04-09T23:27:53.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Simulates messages from your friend group.",
                 "tags": [
                     "crab",
@@ -27365,13 +27381,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "gtts",
                     "googletrans-py"
                 ],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Plays text to speech in voice chat. Briefly interrupts music.",
                 "tags": [
                     "crab",
@@ -27399,10 +27415,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-07-18T03:27:59.873011+00:00",
-                "rx_last_updated_at": "2026-07-18T03:27:59.873011+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Lets all cogs work normally even if \"bot is typing...\" breaks on Discord's end.",
                 "tags": [
                     "crab",
@@ -27429,10 +27445,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-07-10T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
                 "short": "Logs users joining and leaving a VC, inside the VC chat itself.",
                 "tags": [
                     "crab",
