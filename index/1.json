@@ -14476,7 +14476,7 @@
                 ],
                 "description": "Private live Codex allowance status and low-usage notifications through per-user ChatGPT device-code connections.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores each participating Discord user's notification preferences, bounded allowance observations, last reported banked-reset count, deduplication keys, and a private Codex authentication home containing renewable ChatGPT authorization. Credentials are isolated per user and are never shown in Discord or stored in Red Config. Disconnect and Red user-data deletion remove the user's local credentials and configuration after attempting remote logout.",
+                "end_user_data_statement": "This cog stores each participating Discord user's notification preferences, bounded allowance observations, replenishment confirmations and reset estimates, daily-reminder preferences and delivery times, last reported banked-reset count, deduplication keys, and a private Codex authentication home containing renewable ChatGPT authorization. Credentials are isolated per user and are never shown in Discord or stored in Red Config. Disconnect and Red user-data deletion remove the user's local credentials and configuration after attempting remote logout.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -14491,8 +14491,8 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-05T22:00:21.019050+00:00",
-                "rx_last_updated_at": "2026-10-26T16:25:00.000000+00:00",
-                "short": "Live Codex usage milestones and reset notifications.",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
+                "short": "Private Codex allowance, reset estimates and daily reminders.",
                 "tags": [
                     "codex",
                     "openai",
@@ -14805,9 +14805,9 @@
                 "author": [
                     "SickProdigy"
                 ],
-                "description": "Publish official Icarus Steam announcements as cards or article-style posts with configurable categories and role notifications.",
+                "description": "Publish official Icarus Steam announcements as cards or article-style posts with configurable categories and role notifications, plus public guild game-server connection details.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores guild announcement settings and bounded Steam announcement IDs. It does not persistently store user data or metadata.",
+                "end_user_data_statement": "This cog stores guild announcement settings, bounded Steam announcement IDs, and an optional manually configured game-server address. It does not persistently store user data or metadata.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -14827,7 +14827,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-07T05:52:52.571535+00:00",
-                "rx_last_updated_at": "2026-11-11T15:17:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
                 "short": "Official Icarus Steam announcements",
                 "tags": [
                     "icarus",
@@ -15036,6 +15036,43 @@
                 ],
                 "type": "COG"
             },
+            "palworld": {
+                "author": [
+                    "SickProdigy"
+                ],
+                "description": "Publish official Palworld Steam announcements as cards or article-style posts with configurable categories and role notifications. Share manually configured game-server connection details with Discord members.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores guild announcement settings, bounded Steam announcement IDs, a manually configured game-server address. An optional game-server password is stored in a guild-scoped Red shared API-token namespace. It does not persistently store individual user data or metadata.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.0",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [
+                    "embed_links",
+                    "attach_files"
+                ],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "Pillow>=13.0.0,<14"
+                ],
+                "rx_added_at": "2026-12-15T06:32:33.088264+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
+                "short": "Official Palworld Steam announcements",
+                "tags": [
+                    "palworld",
+                    "steam",
+                    "updates",
+                    "notifications",
+                    "games"
+                ],
+                "type": "COG"
+            },
             "pokemon": {
                 "author": [
                     "SickProdigy"
@@ -15062,7 +15099,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
@@ -22036,7 +22073,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-12-02T17:19:56.760504+00:00",
-                "rx_last_updated_at": "2026-12-02T18:00:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
                 "short": "Restart autoplay after Audio killed the player",
                 "tags": [
                     "audio",
@@ -32286,7 +32323,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-12-08T13:31:46.650068+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
                 "short": "Adopt a pet and care for it. Feed it, walk it, dress it up, teach it tricks and earn badges while it levels up with you.",
                 "tags": [
                     "pets",
@@ -42043,7 +42080,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2023-06-18T17:31:32.000000+00:00",
-                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
+                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
                 "short": "Human-like user behavior powered by LLMs.",
                 "tags": [
                     "openai",

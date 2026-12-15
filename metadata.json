@@ -4506,9 +4506,9 @@
                 "added_at": 1791237621.01905,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "a3db4b76e7359c9ffbc5400a34e340c4e2ef67addc40e268a53188f4b2a02db9"
+                    "sha256": "273a011af1694fdd719f24c5086c757e68c0620942575a169402bc8dd670270e"
                 },
-                "last_updated_at": 1793031900.0
+                "last_updated_at": 1797316353.088264
             },
             "cryptowallet": {
                 "added_at": 1789928376.570709,
@@ -4586,9 +4586,9 @@
                 "added_at": 1791352372.571535,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "6c4620b17d43bd8a7a8ad1c18985f20cfd737fb6f156eae30d4d2e90feb1132a"
+                    "sha256": "f9c9d3454b909c2a7f2e9803335a60ce40f4d32bb9356ccfa70d0de8a7126690"
                 },
-                "last_updated_at": 1794410242.0
+                "last_updated_at": 1797316353.088264
             },
             "imagine": {
                 "added_at": 1790008930.340972,
@@ -4638,13 +4638,21 @@
                 },
                 "last_updated_at": 1791680298.0
             },
+            "palworld": {
+                "added_at": 1797316353.088264,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "103e08b5ab45d9fa2a34bd2635333f286e96ee441a92254bc7faf0b2c44b6ff0"
+                },
+                "last_updated_at": 1797316353.088264
+            },
             "pokemon": {
                 "added_at": 1791671418.776878,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "2eb90aa86649185a8ff15a3618e6373299f0e4f5891e9840f300a8df1294f145"
+                    "sha256": "aa26c70d90f0fa7fe99d771555824a666efe97c86785f29713657d37880fe013"
                 },
-                "last_updated_at": 1797141408.263265
+                "last_updated_at": 1797316353.088264
             },
             "predictions": {
                 "added_at": 1790033797.078497,
@@ -6777,9 +6785,9 @@
                 "added_at": 1796231996.760504,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "6b1f3ecaf4de15fc33bd0eacb6281e396edaf06c50736125f507f83e7be0750c"
+                    "sha256": "6a1a96aa6123d3d643d0108a2ef9bb91fe6b11e9668264d80fdbede6e4de77f8"
                 },
-                "last_updated_at": 1796234407.0
+                "last_updated_at": 1797316353.088264
             },
             "bandcamp": {
                 "added_at": 1793165678.198682,
@@ -10238,9 +10246,9 @@
                 "added_at": 1796736706.650068,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "be3c99d87aba94c0ce865c05718beef1fe04341ddeaad46e61af14ee802c7022"
+                    "sha256": "693f808747ea07bca5ba9f9f95301727ebde8e5500df64a84b9ff7d10cf1781b"
                 },
-                "last_updated_at": 1796975310.179937
+                "last_updated_at": 1797316353.088264
             },
             "plaguegame": {
                 "added_at": 1697462860.0,
@@ -13129,9 +13137,9 @@
                 "added_at": 1687109492.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "bd6b5db61410b211abdcb76fd770b6dbbe73a4c312b814009fe8f049312f0000"
+                    "sha256": "a01871801b073118500c80f85a6e115e0fb5c49eeae5f49171344958b001b892"
                 },
-                "last_updated_at": 1797141408.263265
+                "last_updated_at": 1797316353.088264
             },
             "bittensorimg": {
                 "added_at": 1738441628.0,
