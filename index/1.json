@@ -32483,18 +32483,18 @@
                 "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
-                    10,
+                    11,
                     0
                 ],
                 "optional_privileged_intents": {},
-                "permissions": [
-                    "embed_links"
-                ],
+                "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": {},
-                "requirements": [],
+                "requirements": [
+                    "git+https://github.com/ltzmax/maxcogs-utils.git"
+                ],
                 "rx_added_at": "2026-04-04T10:24:03.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-16T21:57:19.431386+00:00",
                 "short": "Slash Help Menu Cog that provides a help menu for slash commands only.",
                 "tags": [
                     "slash commands",
