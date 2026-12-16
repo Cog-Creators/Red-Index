@@ -32121,9 +32121,9 @@
                 "author": [
                     "max"
                 ],
-                "description": "A game where players commit heists to steal valuable items or currency, using tools to boost success and shields to reduce losses, with a risk of getting caught by police.",
+                "description": "A crime game with a day and night cycle. Plan heists, make split-second decisions while they run, shop at a night-only black market, ride out random city events and climb a seasonal ranked ladder.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not store any End User Data however, it does store some of the following user data for gameplay purposes: Discord user ID, heist cooldowns, active heist status, inventory of items, debt, jail status, equipped items, and heat counters for police and material drop chances. This data is stored to track player progress and game state. All data can be deleted upon request using the bot's data deletion commands.",
+                "end_user_data_statement": "This cog does not store any End User Data however, it does store some of the following user data for gameplay purposes: Discord user ID, heist cooldowns, active heist status, inventory of items, debt, jail status, equipped items, heat counters, heist statistics, level, XP, ranked rating, win streak and unclaimed season rewards. This data is stored to track player progress and game state. All data can be deleted upon request using the bot's data deletion commands.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.25",
@@ -32142,13 +32142,15 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2025-09-14T13:14:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
-                "short": "Commit daring heists to steal valuable items or currency, using tools to boost success and shields to reduce losses, but beware the risk of getting caught!",
+                "rx_last_updated_at": "2026-12-16T13:44:45.726786+00:00",
+                "short": "Plan heists, make decisions mid-job, use the night-only black market and climb the seasonal ranked ladder.",
                 "tags": [
                     "heist",
-                    "commit crimes",
                     "crime",
-                    "steal"
+                    "steal",
+                    "ranked",
+                    "black market",
+                    "economy"
                 ],
                 "type": "COG"
             },
