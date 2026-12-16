@@ -4064,9 +4064,9 @@
                 "added_at": 1547941328.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "97ca131aee40d7e61854de9119dbf7f882795dbb3308b7a1137f11a8b6f23078"
+                    "sha256": "5b8dd0afaba828efad1260227fc3d343123727b51a2305d6181f993fbd0a97cd"
                 },
-                "last_updated_at": 1797141408.263265
+                "last_updated_at": 1797388764.308031
             },
             "bansync": {
                 "added_at": 1684594036.0,
@@ -8545,9 +8545,9 @@
                 "added_at": 1782194612.637454,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "550e29200e71cebd1521b2f719f0c1140c6a2c905dc269159b445842052903e1"
+                    "sha256": "be3d613cf8700434d1d962f7b9a85425132926bd796f61cd1e2ec1cc17a121f4"
                 },
-                "last_updated_at": 1797239305.600049
+                "last_updated_at": 1797388764.308031
             },
             "audioreconnect": {
                 "added_at": 1783646091.636728,
@@ -8792,9 +8792,9 @@
                 "added_at": 1782179977.382731,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "6647302c0af03491769b5cb7c2d13b2681fc1061df0e62437d606c2e4006ee97"
+                    "sha256": "e1ca08be586834c6a5f31343e78cc48bbb29c57bebeb9a454385ab27aad579ac"
                 },
-                "last_updated_at": 1792867420.0
+                "last_updated_at": 1797388764.308031
             },
             "aimage": {
                 "added_at": 1775778886.0,
@@ -8808,9 +8808,9 @@
                 "added_at": 1782179977.382731,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "51a9bee7845ef05a2a9e23d52d652b0cd2e6eb175cd2cc4124caa0362c28d7ce"
+                    "sha256": "9fcda79c5d972c6ed7671162e0d6e9bc3e209173d97f7e2675544b446e9b339f"
                 },
-                "last_updated_at": 1793250780.0
+                "last_updated_at": 1797388764.308031
             },
             "audioplayer": {
                 "added_at": 1748485830.0,
@@ -8819,6 +8819,14 @@
                     "sha256": "d0c2a38fb77106e4b1e8c5fe4086fa19b561c78bcabb0351c9482d1997a66057"
                 },
                 "last_updated_at": 1782172130.719216
+            },
+            "fastupdate": {
+                "added_at": 1797388764.308031,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "a66a22321658cd30bca32df12792b2045ae1a7e1a6ae78540c0f8390e92461ab"
+                },
+                "last_updated_at": 1797388764.308031
             },
             "gpthink": {
                 "added_at": 1749350955.0,

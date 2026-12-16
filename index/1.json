@@ -13202,7 +13202,7 @@
                 "description": "This cog allows server admins to check their members against multiple external ban lists. It can also automatically check new members that join the server, and optionally ban them if they appear in a list.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
-                "hidden": true,
+                "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": [
@@ -13218,7 +13218,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-01-19T23:42:08.000000+00:00",
-                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
+                "rx_last_updated_at": "2026-12-16T02:39:24.308031+00:00",
                 "short": "Automatically check users against multiple global ban lists.",
                 "tags": [
                     "auto",
@@ -26495,7 +26495,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-06-23T06:03:32.637454+00:00",
-                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
+                "rx_last_updated_at": "2026-12-16T02:39:24.308031+00:00",
                 "short": "Live audio player with buttons for the audio cog.",
                 "tags": [
                     "crab",
@@ -27515,10 +27515,10 @@
                 ],
                 "description": "A custom-made conversational agent for Discord, tailored for small self-hosted communities. More than just a chat bot, it's designed with division of work (sub-agents), it features text-based memories, and has access to many tools like web search, image generation, and voice generation. Highly customizable, but the bot owner becomes responsible for user data and monetary cost.",
                 "disabled": false,
-                "end_user_data_statement": "This cog sends recent messages in a channel to chosen LLM providers. It may also store text-based memories containing information about users and past conversations, in certain conditions defined by the bot owner.",
+                "end_user_data_statement": "This cog sends recent messages in a channel to chosen LLM providers. It may also store text-based memories containing information about users and past conversations, in certain conditions defined by the bot owner. Optional utility tools can store the requesting user's birthday or reminders in their installed utility cogs.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.0",
+                "min_bot_version": "3.5.24",
                 "min_python_version": [
                     3,
                     10,
@@ -27527,7 +27527,9 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Requires access to all messages in chat for the LLM to respond to."
+                },
                 "requirements": [
                     "openai==1.109.1",
                     "pydantic==2.11.5",
@@ -27541,7 +27543,7 @@
                     "tavily-python"
                 ],
                 "rx_added_at": "2026-06-23T01:59:37.382731+00:00",
-                "rx_last_updated_at": "2026-10-24T18:43:40.000000+00:00",
+                "rx_last_updated_at": "2026-12-16T02:39:24.308031+00:00",
                 "short": "A custom-built conversational agent for Discord",
                 "tags": [
                     "holo",
@@ -27565,7 +27567,7 @@
                 "end_user_data_statement": "This cog does not store user data.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.0",
+                "min_bot_version": "3.5.24",
                 "min_python_version": [
                     3,
                     10,
@@ -27574,7 +27576,7 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow",
                     "rapidfuzz",
@@ -27582,13 +27584,42 @@
                     "expiringdict"
                 ],
                 "rx_added_at": "2026-06-23T01:59:37.382731+00:00",
-                "rx_last_updated_at": "2026-10-29T05:13:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-16T02:39:24.308031+00:00",
                 "short": "Generates an image with the Arc en Ciel API. Not really useful for public use but here it is.",
                 "tags": [
                     "ai",
                     "image",
                     "arcenciel",
                     "stable diffusion"
+                ],
+                "type": ""
+            },
+            "fastupdate": {
+                "author": [
+                    "hollowstrawberry"
+                ],
+                "description": "Adds an update command that is more efficient and prettier than the default, although less stable. Cogs that failed to update will be retried next time. Does not reinstall dependecies each time, which fits a fast development environment. You can limit this command to specific repos you want.",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store user data.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.24",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": {},
+                "requirements": [],
+                "rx_added_at": "2026-12-16T02:39:24.308031+00:00",
+                "rx_last_updated_at": "2026-12-16T02:39:24.308031+00:00",
+                "short": "Adds an update command that is more efficient and prettier than the default, although less stable.",
+                "tags": [
+                    "update",
+                    "dev"
                 ],
                 "type": ""
             }
