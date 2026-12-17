@@ -17806,15 +17806,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to accurately detect whether a user is allowed to run commands based on allowlist/blocklist.",
+                    "message_content": "Message content intent is required for this cog to function as aliases for posting image files."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-05-24T16:59:40.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Add images for direct upload per guild and globally.",
                 "tags": [],
                 "type": "COG"
@@ -17834,15 +17837,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "This cog works better with the members intent allowing users to individually sign up for alerts without relying on roles. Without the intent they won't be pinged except via roles."
+                },
                 "permissions": [],
                 "required_cogs": {
                     "adventure": "https://github.com/aikaterna/gobcog/"
                 },
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-05-16T17:10:07.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T21:35:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Receive notifications from adventure activities!",
                 "tags": [
                     "fun",
@@ -17865,17 +17870,19 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to get user avatars and names to display the image."
+                },
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2024-12-02T20:09:26.000000+00:00",
-                "rx_last_updated_at": "2024-12-02T19:59:49.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Create an alignment chart!",
                 "tags": [
                     "fun",
@@ -17901,15 +17908,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "manage_messages"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Message content intent is required to scan messages for animated PNG files."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-12-19T23:30:24.000000+00:00",
-                "rx_last_updated_at": "2023-05-10T16:18:49.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Automatically filter animated PNG's.",
                 "tags": [
                     "utility"
@@ -17931,13 +17940,13 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-07-09T19:46:43.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Discord Automod",
                 "tags": [
                     "automod",
@@ -17961,17 +17970,21 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "presences": "Presences is used to display a users status on the badge. Without the intent users will always display Inactive."
+                },
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to get member info to fill out the badge including their name and avatar."
+                },
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Create your own badge!",
                 "tags": [],
                 "type": "COG"
@@ -17991,17 +18004,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2023-05-04T06:08:49.000000+00:00",
-                "rx_last_updated_at": "2025-02-10T04:36:58.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Play Bingo!",
                 "tags": [
                     "fun",
@@ -18028,15 +18041,17 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to track who is playing the game."
+                },
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2023-05-07T19:47:18.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Cards Against Humanity\u00ae",
                 "tags": [
                     "cah",
@@ -18062,17 +18077,17 @@
                     8,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow"
                 ],
                 "rx_added_at": "2023-07-09T19:46:43.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Create your own PapersPlease citation!",
                 "tags": [
                     "fun",
@@ -18097,15 +18112,19 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Message content intent is recommended since it can cause confusion using the bot's mention as a prefix as well as enabling cleverbot to respond to mentions. However, it should only respond if a command is not valid on mention."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to restrict who and where a user is allowed to interact with cleverbot."
+                },
                 "requirements": [
                     "charset-normalizer"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-11-12T17:47:20.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Talk with Cleverbot!",
                 "tags": [
                     "cleverbot"
@@ -18129,13 +18148,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-05-10T16:18:49.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Compliment people in a creative way",
                 "tags": [],
                 "type": "COG"
@@ -18155,15 +18174,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Conversions for currencies, crypto-currencies, and stocks.",
                 "tags": [],
                 "type": "COG"
@@ -18185,18 +18204,18 @@
                     8,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "moviepy>=2.0.0",
                     "yt-dlp"
                 ],
                 "rx_added_at": "2019-02-24T06:43:20.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Make Crab rave videos, in discord!",
                 "tags": [
                     "fun"
@@ -18218,17 +18237,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tabulate"
                 ],
                 "rx_added_at": "2019-01-24T23:25:01.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T21:39:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Destiny 2 information",
                 "tags": [
                     "destiny",
@@ -18252,17 +18271,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "mendeleev"
                 ],
                 "rx_added_at": "2019-02-02T08:21:35.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Periodic table of elements",
                 "tags": [
                     "science",
@@ -18285,13 +18304,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-15T21:47:12.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Encode messages into various types of encoding.",
                 "tags": [
                     "encoding",
@@ -18315,19 +18334,21 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links",
                     "add_reactions"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required for this cog to function fully."
+                },
                 "requirements": [
                     "python-dateutil",
                     "pytz"
                 ],
                 "rx_added_at": "2019-04-08T19:12:49.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Admin approved announcments/events",
                 "tags": [
                     "events"
@@ -18350,15 +18371,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members intent is recommended to get events related to members joining/leaving the server or receiving and removing roles and other various parameters.",
+                    "message_content": "Message content intent is recommended to receive message edit events."
+                },
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-07T17:58:16.000000+00:00",
-                "rx_last_updated_at": "2026-10-02T17:22:11.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "ExtendedModLog, track changes made in the server.",
                 "tags": [
                     "mod",
@@ -18382,16 +18406,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members intent is recommended to fully utilize some features of this cog."
+                },
                 "permissions": [
                     "ban_members",
                     "kick_members"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2019-03-22T03:52:34.000000+00:00",
-                "rx_last_updated_at": "2023-05-23T18:21:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Give users the option to kick, ban, or insult themselves via reactions.",
                 "tags": [],
                 "type": "COG"
@@ -18412,15 +18438,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "add_reactions"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2024-10-22T07:11:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Various fun commands like react, textflip, and regional",
                 "tags": [],
                 "type": "COG"
@@ -18440,14 +18466,16 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members intent is recommended to play pickems."
+                },
                 "permissions": [
                     "embed_links",
                     "manage_messages",
                     "manage_channels"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pytz",
                     "tabulate",
@@ -18455,7 +18483,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-04T02:05:36.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Hockey commands",
                 "tags": [
                     "hockey",
@@ -18478,13 +18506,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-05-23T18:21:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Control your philips hue lights with redbot!",
                 "tags": [],
                 "type": "COG"
@@ -18507,12 +18535,14 @@
                     8,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Some functionality may not work without members intent."
+                },
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pillow",
                     "opencv-python",
@@ -18520,7 +18550,7 @@
                     "unidecode"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-18T01:44:11.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Create your own feels!",
                 "tags": [
                     "fun",
@@ -18545,13 +18575,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-06-28T19:24:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Recreation of Red v1 meme generator",
                 "tags": [
                     "meme",
@@ -18577,13 +18607,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2024-12-14T22:16:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Insult people in a creative way",
                 "tags": [
                     "fun",
@@ -18606,15 +18636,18 @@
                     8,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required for this cog to recognize users and roles allowed to post certain invite links.",
+                    "message_content": "Message content intent is required for this cog to scan messages for invites and determine their location and whether to delete them."
+                },
                 "requirements": [],
                 "rx_added_at": "2020-09-16T06:26:09.000000+00:00",
-                "rx_last_updated_at": "2025-01-11T18:43:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Block or Allow invite links based on guild ID. Accepts invite links to extract guild ID's.",
                 "tags": [],
                 "type": "COG"
@@ -18634,13 +18667,13 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-08-25T13:02:03.000000+00:00",
-                "rx_last_updated_at": "2026-02-20T05:24:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Developer commands",
                 "tags": [],
                 "type": "COG"
@@ -18650,9 +18683,9 @@
                     "Draper",
                     "TrustyJAID"
                 ],
-                "description": "This cog allows ping the bot to see the prefixes available.",
+                "description": "This cog allows you to ping the bot to see the prefixes available.",
                 "disabled": false,
-                "end_user_data_statement": "This cog allows ping the bot to see the prefixes available.",
+                "end_user_data_statement": "This cog allows you to ping the bot to see the prefixes available.",
                 "hidden": false,
                 "max_bot_version": "0.0.0",
                 "min_bot_version": "3.5.0",
@@ -18661,13 +18694,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-08-22T16:26:25.000000+00:00",
-                "rx_last_updated_at": "2023-05-23T18:21:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "This cog allows ping the bot to see the prefixes available.",
                 "tags": [
                     "help"
@@ -18689,15 +18722,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-05-23T18:21:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Mock another user!",
                 "tags": [
                     "fun",
@@ -18720,17 +18753,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "skyfield"
                 ],
                 "rx_added_at": "2023-05-04T06:08:49.000000+00:00",
-                "rx_last_updated_at": "2026-11-22T15:49:01.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Cog for getting info from NASA's API",
                 "tags": [
                     "NASA",
@@ -18754,12 +18787,14 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Some functionality may be limited without Members intent."
+                },
                 "permissions": [
                     "attach_files"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pyfiglet",
                     "numpy",
@@ -18769,7 +18804,7 @@
                     "unidecode"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Some working commands from NotSoBot",
                 "tags": [
                     "fun",
@@ -18793,16 +18828,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Some functionality may be limited without members intent."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "reactivepy>=1.9.0.dev0",
                     "git+https://github.com/TrustyJAID/aPRAW@setup-fix"
                 ],
                 "rx_added_at": "2020-08-05T01:59:30.000000+00:00",
-                "rx_last_updated_at": "2023-05-23T18:21:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "A cog to post updates from reddit.",
                 "tags": [
                     "reddit",
@@ -18825,15 +18862,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Get REKT",
                 "tags": [
                     "rekt"
@@ -18855,15 +18892,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to restrict Triggers from acting on members with certain roles.",
+                    "message_content": "Message Content intent is required to scan messages with regex to perform the triggers."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-13T05:56:48.263265+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Trigger events via Regular Expressions!",
                 "tags": [
                     "trigger",
@@ -18886,15 +18926,17 @@
                     0,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members is recommended to allow full functionality. Without Members intent roles on join and sticky roles will not work."
+                },
                 "permissions": [
                     "manage_roles"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-10-29T02:50:53.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Various role related tools.",
                 "tags": [
                     "utility",
@@ -18917,19 +18959,19 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tabulate",
                     "pytz",
                     "matplotlib"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T21:50:41.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Show your Runescape stats in discord!",
                 "tags": [
                     "runescape",
@@ -18954,13 +18996,16 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members intent is recommended to use the whois command. Without it you may only see basic information about the user and no shared guilds.",
+                    "presences": "Presences intent is recommended to display information about user status and their activities within the server."
+                },
                 "permissions": [
                     "read_message_history",
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "unidecode",
                     "pytz",
@@ -18968,7 +19013,7 @@
                     "rapidfuzz"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "A plethora of potentially useful commands for any bot owner.",
                 "tags": [
                     "stats"
@@ -18991,17 +19036,19 @@
                     8,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "presences": "Presence intent is recommended to use the ability to see a person's Spotify status on discord."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tekore",
                     "tabulate",
                     "httpx>=0.15,<0.25"
                 ],
                 "rx_added_at": "2020-09-27T18:25:58.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Control Spotify through Discord!",
                 "tags": [
                     "spotify"
@@ -19023,15 +19070,18 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to restrict what roles are allowed to star on the starboard.",
+                    "message_content": "Message Content intent is required to copy message data from starred messages to the starboard channel."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Starboard",
                 "tags": [
                     "starboard",
@@ -19054,15 +19104,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "General commands",
                 "tags": [
                     "fun",
@@ -19085,13 +19135,13 @@
                     9,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2023-07-09T19:46:43.000000+00:00",
-                "rx_last_updated_at": "2026-03-10T23:18:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Discord Timestamp Generator",
                 "tags": [
                     "timestamp",
@@ -19116,13 +19166,16 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Members intent is recommended to restrict automatic flag reactions to certain users or roles.",
+                    "message_content": "Message content intent is recommended to enable reaction translations."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Translate messages using google translate!",
                 "tags": [
                     "utility",
@@ -19146,17 +19199,17 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tweepy[async]>=4.10.0"
                 ],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2023-05-28T17:12:10.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Cog for getting info from Twitter",
                 "tags": [
                     "twitter",
@@ -19179,15 +19232,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-04-02T19:58:15.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Get basic twitch account information.",
                 "tags": [
                     "twitch",
@@ -19211,15 +19264,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Show the current weather in specified locations!",
                 "tags": [
                     "weather",
@@ -19243,13 +19296,15 @@
                     7,
                     2
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Members intent is required to see when a new member joins the server."
+                },
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-03-22T01:48:37.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Welcome new users to the server",
                 "tags": [
                     "welcome",
@@ -32124,13 +32179,13 @@
                 ],
                 "description": "Requires users to accept ToS and privacy policy before using any bot commands.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not store any End User Data.",
+                "end_user_data_statement": "This cog stores your Discord user ID, whether you accepted the Terms of Service and when you accepted them.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.25",
                 "min_python_version": [
                     3,
-                    10,
+                    11,
                     0
                 ],
                 "optional_privileged_intents": {
@@ -32143,7 +32198,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-03-17T17:39:25.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
                 "short": "Requires users to accept ToS and privacy policy before using any bot commands.",
                 "tags": [
                     "tos enforcement",
