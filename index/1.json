@@ -38958,7 +38958,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-08T17:34:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T19:26:54.531259+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
@@ -40548,7 +40548,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-12T17:02:31.607390+00:00",
-                "rx_last_updated_at": "2026-11-05T19:32:34.000000+00:00",
+                "rx_last_updated_at": "2026-12-17T19:26:54.531259+00:00",
                 "short": "A falling-sand sandbox for ActivityHub",
                 "tags": [
                     "activity",
