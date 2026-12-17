@@ -22368,6 +22368,43 @@
                 ],
                 "type": "COG"
             },
+            "kartoffel": {
+                "author": [
+                    "cens0r3d"
+                ],
+                "description": "German text-to-speech that runs on the CPU only: Kartoffel-TinyVoca-v0.1 is a 6.8M-parameter, 26 MB model with 74 German voices (f01-f32, m02-m32, s01-s23) and no metallic ringing. `[p]ktts <text>` posts a native Discord voice message (ogg/opus), `[p]kttsfile <text>` posts an mp3 attachment. Nothing is played in a voice channel. A voice code in front of the text (like `m10` or `f29`) picks the voice for one message; `[p]kttsvoice` sets your own default, `[p]kttsguildvoice` the server default. The model is downloaded into the cog's data directory on first use; German grapheme-to-phoneme comes from the bundled dizione package, so espeak-ng is not needed.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores each user's chosen default voice (a short code like 'f29') and an optional per-guild default voice in Red's Config. Nothing else about users is stored; generated audio is sent and never written to disk.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.0",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "safetensors",
+                    "soundfile",
+                    "huggingface_hub",
+                    "numpy"
+                ],
+                "rx_added_at": "2026-12-17T07:59:24.625542+00:00",
+                "rx_last_updated_at": "2026-12-17T07:59:24.625542+00:00",
+                "short": "German text-to-speech on the CPU with Kartoffel-TinyVoca (74 voices).",
+                "tags": [
+                    "voice",
+                    "tts",
+                    "speech",
+                    "german",
+                    "audio"
+                ],
+                "type": "COG"
+            },
             "kickalerts": {
                 "author": [
                     "cens0r3d"

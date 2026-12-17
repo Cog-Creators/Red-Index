@@ -6853,6 +6853,14 @@
                 },
                 "last_updated_at": 1793277066.0
             },
+            "kartoffel": {
+                "added_at": 1797494364.625542,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "9c6a3c5537f6bc6143f2284f3cb5ff1b153d19f9d2d470cccfad62a586976463"
+                },
+                "last_updated_at": 1797494364.625542
+            },
             "kickalerts": {
                 "added_at": 1792478245.867224,
                 "deleted_at": null,
