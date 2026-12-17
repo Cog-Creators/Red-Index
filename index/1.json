@@ -18051,7 +18051,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2023-05-07T19:47:18.000000+00:00",
-                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
+                "rx_last_updated_at": "2026-12-17T22:56:26.891332+00:00",
                 "short": "Cards Against Humanity\u00ae",
                 "tags": [
                     "cah",
@@ -18512,7 +18512,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
+                "rx_last_updated_at": "2026-12-17T22:56:26.891332+00:00",
                 "short": "Control your philips hue lights with redbot!",
                 "tags": [],
                 "type": "COG"
@@ -18903,7 +18903,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2018-12-06T04:10:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
+                "rx_last_updated_at": "2026-12-17T22:56:26.891332+00:00",
                 "short": "Trigger events via Regular Expressions!",
                 "tags": [
                     "trigger",
@@ -22427,7 +22427,7 @@
                 "author": [
                     "cens0r3d"
                 ],
-                "description": "German text-to-speech that runs on the CPU only: Kartoffel-TinyVoca-v0.1 is a 6.8M-parameter, 26 MB model with 74 German voices (f01-f32, m02-m32, s01-s23) and no metallic ringing. `[p]ktts <text>` posts a native Discord voice message (ogg/opus), `[p]kttsfile <text>` posts an mp3 attachment. Nothing is played in a voice channel. A voice code in front of the text (like `m10` or `f29`) picks the voice for one message; `[p]kttsvoice` sets your own default, `[p]kttsguildvoice` the server default. The model is downloaded into the cog's data directory on first use; German grapheme-to-phoneme comes from the bundled dizione package, so espeak-ng is not needed.",
+                "description": "German text-to-speech that runs on the CPU only: Kartoffel-TinyVoca-v0.4 (31.5M parameters, 60 MB fp16, Conformer-RoPE + 2-step rectified flow) with 73 German voices (f01-f32, m02-m32, s01-s23, f04 removed). `[p]ktts <text>` posts a native Discord voice message (ogg/opus), `[p]kttsfile <text>` posts an mp3 attachment. Nothing is played in a voice channel. A voice code in front of the text (like `m10` or `f29`) picks the voice for one message; `[p]kttsvoice` sets your own default, `[p]kttsguildvoice` the server default. Results, voice lists, status and errors are Discord embeds. The model is downloaded into the cog's data directory on first use; German grapheme-to-phoneme comes from the bundled dizione package, so espeak-ng is not needed.",
                 "disabled": false,
                 "end_user_data_statement": "This cog stores each user's chosen default voice (a short code like 'f29') and an optional per-guild default voice in Red's Config. Nothing else about users is stored; generated audio is sent and never written to disk.",
                 "hidden": false,
@@ -22449,8 +22449,8 @@
                     "numpy"
                 ],
                 "rx_added_at": "2026-12-17T07:59:24.625542+00:00",
-                "rx_last_updated_at": "2026-12-17T07:59:24.625542+00:00",
-                "short": "German text-to-speech on the CPU with Kartoffel-TinyVoca (74 voices).",
+                "rx_last_updated_at": "2026-12-17T22:56:26.891332+00:00",
+                "short": "German text-to-speech on the CPU with Kartoffel-TinyVoca (73 voices).",
                 "tags": [
                     "voice",
                     "tts",
