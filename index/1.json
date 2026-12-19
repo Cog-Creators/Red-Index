@@ -16567,7 +16567,7 @@
                     "PyYAML>=6.0"
                 ],
                 "rx_added_at": "2026-07-13T03:55:27.323624+00:00",
-                "rx_last_updated_at": "2026-09-04T20:23:35.000000+00:00",
+                "rx_last_updated_at": "2026-12-19T01:40:50.840742+00:00",
                 "short": "Create, store, send, edit, and visually build embeds and Components V2 messages.",
                 "tags": [
                     "components v2",
