@@ -15079,7 +15079,7 @@
                 ],
                 "description": "A nostalgic catching RPG with 649 Pokemon, cumulative server region limits, 40 regional Gyms, persistent badges, trading, and retro battle scenes.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores Discord user IDs, globally owned Pokemon, party selections, inventory counts, persistent Pokemon health/status, friendship, held items, saved special-move effects, IVs/EVs/natures/abilities, Pay Day Mart credit, Day Care parents and pre-rolled Eggs with hatching progress, badges, original starter choice, selected Gym region, League runs/team reservations and Hall of Fame records, healing-item counts, catch provenance, Pokedex and trainer-card display preferences, active battles, restart-safe trade journals, and guild/channel spawn and Pokemon Center configuration. User deletion removes the requesting user\u2019s collection and active encounters, cancels pending trade offers, and preserves any already-completed transfer.",
+                "end_user_data_statement": "This cog stores Discord user IDs, globally owned Pokemon, party selections, inventory counts, persistent Pokemon health/status, friendship, held items, saved special-move effects, IVs/EVs/natures/abilities, Pay Day Mart credit, Day Care parents and pre-rolled Eggs with hatching progress, badges, original starter choice, selected Gym region, League runs/team reservations and Hall of Fame records, healing-item counts, catch provenance, Pokedex and trainer-card display preferences, active battles, restart-safe trade journals, and guild/channel spawn and Pokemon Center configuration. User deletion removes the requesting user\u2019s collection and active encounters, cancels pending trade offers, and preserves any already-completed transfer. Stores opt-in announcement channel IDs, delivery markers, and the latest 20 bot-owner Pok\u00e9mon announcements.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -15099,7 +15099,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-15T06:32:33.088264+00:00",
+                "rx_last_updated_at": "2026-12-19T20:24:14.167920+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
@@ -15353,26 +15353,29 @@
                     "SickProdigy",
                     "TrustyJAID"
                 ],
-                "description": "Welcome new users to the server or say goodbye when they leave.",
+                "description": "Welcome members with text, classic embeds or composed avatar cards and a guided setup.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog stores guild welcome settings and the last greeting/goodbye message IDs. Member avatars and names are processed transiently to render cards and are not retained as separate image files. Custom background images may be cached temporarily in memory.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": [
                     3,
-                    7,
-                    2
+                    11,
+                    0
                 ],
                 "optional_privileged_intents": null,
                 "permissions": [
-                    "embed_links"
+                    "embed_links",
+                    "attach_files"
                 ],
                 "required_cogs": {},
                 "required_privileged_intents": null,
-                "requirements": [],
+                "requirements": [
+                    "Pillow>=13.0.0,<14"
+                ],
                 "rx_added_at": "2026-09-20T18:19:36.570709+00:00",
-                "rx_last_updated_at": "2026-09-20T18:19:36.570709+00:00",
+                "rx_last_updated_at": "2026-12-19T20:24:14.167920+00:00",
                 "short": "Welcome new users to the server",
                 "tags": [
                     "welcome",
