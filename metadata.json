@@ -746,6 +746,21 @@
         },
         "deleted_at": null
     },
+    "https://github.com/AnOblongBox/celebdeaths-cog": {
+        "added_at": 1797773861.386015,
+        "approved_at": null,
+        "cogs": {
+            "celebdeaths": {
+                "added_at": 1797773861.386015,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "caffbbed48dac1654946b91c68b9b9949a1b42a2892b44b425829579fe54b40c"
+                },
+                "last_updated_at": 1797773861.386015
+            }
+        },
+        "deleted_at": null
+    },
     "https://github.com/Avexiis/xeon_cogs": {
         "added_at": 1721505885.0,
         "approved_at": null,
@@ -10134,9 +10149,9 @@
                 "added_at": 1797036920.406569,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "249bda222a4ba3a8448f6a4894aa7a18670cd54a416a89773e3e71697eb26042"
+                    "sha256": "d9ae8e11d99731e2511f11b57f38042ed99ddc90df65e84a7207ac77e2d97483"
                 },
-                "last_updated_at": 1797036920.406569
+                "last_updated_at": 1797773861.386015
             },
             "afk": {
                 "added_at": 1778668884.590389,
@@ -10158,9 +10173,9 @@
                 "added_at": 1726055250.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "a93e02a36ebc08d89dc6707a30f507e78931ca5dd38fa4f427f500488f4dbc57"
+                    "sha256": "f7af793cf8252ad391bee349e5bda9e1e61928c9fcfa09476b062e29f45e0c49"
                 },
-                "last_updated_at": 1797036920.406569
+                "last_updated_at": 1797773861.386015
             },
             "currency": {
                 "added_at": 1742221894.0,
@@ -10222,9 +10237,9 @@
                 "added_at": 1736179876.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "a8e12705ad058707642b69c9b5f35fc2fb70b45af19cd360cac02816120f9404"
+                    "sha256": "fe8fa54d0137e0543715242f56f6c75709916a71bf36e63e403078f0d26b3900"
                 },
-                "last_updated_at": 1797036920.406569
+                "last_updated_at": 1797773861.386015
             },
             "lockdown": {
                 "added_at": 1715261502.0,
@@ -10238,9 +10253,9 @@
                 "added_at": 1774343363.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "1154c720be2d50c4d6216be5ac30c95c1f3538aece373d967d0e1f503c732f13"
+                    "sha256": "f6cc0704524bd6226a917f7f109233f7257589a0dde14f78a2af4580b9912951"
                 },
-                "last_updated_at": 1797036920.406569
+                "last_updated_at": 1797773861.386015
             },
             "nba": {
                 "added_at": 1728225422.0,

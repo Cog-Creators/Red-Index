@@ -3162,6 +3162,46 @@
         },
         "short": "Many cogs for Red-DiscordBot!"
     },
+    "https://github.com/AnOblongBox/celebdeaths-cog": {
+        "author": [
+            "AnOblongBox"
+        ],
+        "description": "A custom cog for Red-DiscordBot.",
+        "name": "celebdeaths-cog",
+        "rx_added_at": "2026-12-20T13:37:41.386015+00:00",
+        "rx_approved_at": null,
+        "rx_branch": "",
+        "rx_category": "unapproved",
+        "rx_cogs": {
+            "celebdeaths": {
+                "author": [
+                    "acauseforconcern"
+                ],
+                "description": "Monitors Wikipedia's current 'Deaths in [Month] [Year]' API endpoint and posts new entries to a configured channel.",
+                "disabled": false,
+                "end_user_data_statement": "",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2026-12-20T13:37:41.386015+00:00",
+                "rx_last_updated_at": "2026-12-20T13:37:41.386015+00:00",
+                "short": "Posts alerts from Wikipedia's monthly Deaths page.",
+                "tags": [
+                    "news",
+                    "alerts",
+                    "wikipedia"
+                ],
+                "type": ""
+            }
+        },
+        "short": "Custom Red-DiscordBot cogs."
+    },
     "https://github.com/Avexiis/xeon_cogs": {
         "author": [
             "@xeon.__"
@@ -31957,7 +31997,7 @@
                     "git+https://github.com/ltzmax/maxcogs-utils.git"
                 ],
                 "rx_added_at": "2026-12-12T00:55:20.406569+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-20T13:37:41.386015+00:00",
                 "short": "Setup server achievements that members earn by reaching levels in the LevelUp cog by vrt-cogs.",
                 "tags": [
                     "achievements",
@@ -32067,7 +32107,7 @@
                     "emoji>=2.0.0"
                 ],
                 "rx_added_at": "2024-09-11T11:47:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-20T13:37:41.386015+00:00",
                 "short": "Count from 1 to infinity! with some customizable settings.",
                 "tags": [
                     "counting",
@@ -32310,7 +32350,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2025-01-06T16:11:16.000000+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-20T13:37:41.386015+00:00",
                 "short": "Play a Honeycombs challenge game.",
                 "tags": [
                     "honeycombs",
@@ -32381,7 +32421,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2026-03-24T09:09:23.000000+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
+                "rx_last_updated_at": "2026-12-20T13:37:41.386015+00:00",
                 "short": "A unified message moderation cog combining spoiler blocking, attachment restriction, and forwarded message deletion.",
                 "tags": [
                     "restrict posts",
