@@ -128,6 +128,7 @@ unapproved:
   - https://github.com/BenCos17/activityhub-stuff
   - https://github.com/Desearch-ai/desearch-red-cog
   - https://github.com/AnOblongBox/celebdeaths-cog
+  - https://github.com/SycoJack/Warren-Cogs
 
 # List of flagged cogs
 # Cogs present in this list will be ignored by the indexer
