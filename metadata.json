@@ -9666,9 +9666,9 @@
                 "added_at": 1666613821.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "aaedf4b8299edf72bde8ef07ffcb350b9a6294d6622f4c9cbadec8ab453fba9d"
+                    "sha256": "738de83d6f85545f7d0468b13d33253d186a256873ecca4ed98495d666676438"
                 },
-                "last_updated_at": 1796833270.0
+                "last_updated_at": 1797750991.622814
             },
             "netdataalerts": {
                 "added_at": 1734315702.0,
