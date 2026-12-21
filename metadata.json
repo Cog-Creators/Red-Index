@@ -4838,6 +4838,29 @@
         },
         "deleted_at": null
     },
+    "https://github.com/SycoJack/Warren-Cogs": {
+        "added_at": 1797811220.949161,
+        "approved_at": null,
+        "cogs": {
+            "autosync": {
+                "added_at": 1797811220.949161,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "2b575b65edd65c48c797fa8104a0761c96c23e7275d8415f21cb1927ad6a8b83"
+                },
+                "last_updated_at": 1797811220.949161
+            },
+            "batch": {
+                "added_at": 1797811220.949161,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "5564207fcb68ed4173bbe8963e0a3246c2d539200c821d84494081bc78f0da66"
+                },
+                "last_updated_at": 1797811220.949161
+            }
+        },
+        "deleted_at": null
+    },
     "https://github.com/T14D3/T14D3-Cogs": {
         "added_at": 1692380787.0,
         "approved_at": null,

@@ -15715,6 +15715,83 @@
         },
         "short": "Cogs by Skylark95."
     },
+    "https://github.com/SycoJack/Warren-Cogs": {
+        "author": [
+            "Warren Productions"
+        ],
+        "description": "Deploy and admin utilities for Red-DiscordBot by Warren Productions. AutoSync enables and syncs slash/hybrid commands on startup when the build changes, preserving commands the owner deliberately disabled and previewing before it enables anything new. Batch runs several commands from one message, one per line, through Red's full dispatch as the invoking user, with adverse mod actions excluded by default and a --dry-run preview. Install either or both; they are independent. Requires Red 3.5.25+. MIT licensed, no third-party dependencies.",
+        "name": "Warren-Cogs",
+        "rx_added_at": "2026-12-21T00:00:20.949161+00:00",
+        "rx_approved_at": null,
+        "rx_branch": "",
+        "rx_category": "unapproved",
+        "rx_cogs": {
+            "autosync": {
+                "author": [
+                    "Warren Productions"
+                ],
+                "description": "Deploy unification for Red-DiscordBot (AutoSync 1.5.0): on startup, if the version stamp (AUTOSYNC_VERSION or cog version + git HEAD + selected package set + hash of the selected command definitions + enable policy) changed since the last verified sync, syncs the app-command tree (hybrid roots included). Safe by default: commands the owner deliberately disabled are preserved, new commands are auto-enabled only after the owner opts in with [p]autosync set enable_new true, and the first run is a preview that DMs the owner the proposed list. Fresh config (no baseline): before the first write, the exact remote-minus-outgoing removal set is previewed and the sync refuses, writing nothing, until the owner confirms with allow_global_removal \u2014 a loaded-but-disabled command cannot be told apart from a missing enablement record. Journals each sync before mutating and reconciles local/remote state after partial failure or cancellation; refuses a global sync that would remove enabled commands whose cog is not loaded or commands existing only on Discord (published set fetched and compared; fetch failure refuses too; allow_global_removal opts in). The success record and journal clear are one atomic write with no awaited cleanup after it: once committed, cancellation propagates with no rollback, and an ambiguous commit is verified by re-reading the durable record before any rollback decision. Status shows recovery state and removal warnings first, paginates details in full, labels unreadable inputs unknown, and interaction commands defer ephemerally before slow work. Host logs record phase and error class only; host log retention is separate from the cog's bounded sanitized error history. Verifies the expected command set before saving the stamp, retains the stamp on failure so the next restart retries, rate-limits auto-syncs with in-process retry, and DMs the owner the result. Owner commands: [p]autosync status/now/include/exclude/set.",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store end user data. It stores only the last sync stamp, timestamp and result text, the names/types of app commands it has seen (so owner-disabled commands stay disabled), owner package filters and enable-policy settings, a transient sync journal (command names/types only, cleared after each sync), and the last five sanitized sync error records (phase, error class, redacted message). Host logs record phase and error class only, never exception text; host log retention is governed by the host/Red logging setup and is separate from the cog's bounded error history.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.25",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2026-12-21T00:00:20.949161+00:00",
+                "rx_last_updated_at": "2026-12-21T00:00:20.949161+00:00",
+                "short": "Enable + sync slash commands on startup when the build changes.",
+                "tags": [
+                    "slash commands",
+                    "hybrid commands",
+                    "deploy",
+                    "sync",
+                    "utility"
+                ],
+                "type": "COG"
+            },
+            "batch": {
+                "author": [
+                    "Warren Productions"
+                ],
+                "description": "Batch commands for Red-DiscordBot: [p]batch then one command per line (cap configurable, default 10; blank/# lines ignored; optional prefix per line). Each line runs through Red's full dispatch as the invoking user \u2014 permissions, checks, cooldowns, and guild disabled-command lists apply exactly as if typed alone; batch grants no extra authority. Adverse mod actions are excluded by default (owner-configurable by qualified name, checked again on the resolved command so aliases cannot slip through; subcommand resolution mirrors Group.invoke word semantics \u2014 a quoted trigger such as mod \"kick\" runs the parent fallback, not the child, and is judged as that parent \u2014 with per-group case_insensitive rules, and timeout, external cancellation, and absorbed callback cancellation (command_failed) never count as success or emit command_completion) so confirmation flows are never steamrolled. [p]batch --dry-run previews resolution and checks without executing. Summary reply shows per-line success/failure; one failure never aborts the batch. Prefix-only (slash has no multiline input). Batch itself is cooldown-limited per user (configurable, default 30s).",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store end user data. It stores only owner configuration (batch cap, cooldown, per-line timeout, excluded command names). Per-user cooldown timestamps are kept in memory only.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.25",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2026-12-21T00:00:20.949161+00:00",
+                "rx_last_updated_at": "2026-12-21T00:00:20.949161+00:00",
+                "short": "Run several commands from one message: [p]batch, one per line, --dry-run preview.",
+                "tags": [
+                    "batch",
+                    "utility",
+                    "commands",
+                    "admin"
+                ],
+                "type": "COG"
+            }
+        },
+        "short": "Red-DiscordBot deploy/admin cogs: AutoSync (slash sync on deploy) + Batch (many commands, one message)."
+    },
     "https://github.com/T14D3/T14D3-Cogs": {
         "author": [
             "T14D3"
