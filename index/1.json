@@ -401,7 +401,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Play a random match of Acrononym game, with Modals!",
+                "description": "Play a random match of Acronym game, with Modals! Find the best meaning for a random acronym, then vote for your favorite answer.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -415,14 +415,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "prettytable"
                 ],
                 "rx_added_at": "2023-04-28T08:33:47.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Play a random match of Acrononym game, with Modals!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Play a random match of Acronym game, with Modals!",
                 "tags": [
                     "acronym",
                     "game"
@@ -433,9 +433,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Work in december only...",
+                "description": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Members open one box per day until Christmas, and you can see the stats and remind the members who haven't opened today's box yet. Works in December only...",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the days on which each member opened the Advent Calendar of the server. They are only deleted when Discord or the bot owner asks, so that the rewards cannot be claimed twice.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.3",
@@ -444,18 +444,20 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to find the members to remind about the Advent Calendar, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
                     "plotly"
                 ],
                 "rx_added_at": "2024-10-05T12:48:19.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T18:38:39.000000+00:00",
-                "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Work in december only...",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only...",
                 "tags": [
                     "advent",
                     "calendar",
@@ -471,7 +473,7 @@
                 ],
                 "description": "Have you ever dreamed of preventing a nuke by automatically removing all the permissions of someone who removes a channel from your server? Then this cog is for you! Personally, I would advise you to set your permissions, rather than trusting this cog. Trust those who have them.",
                 "disabled": false,
-                "end_user_data_statement": "This cog records the number of times the user has performed an action that may be considered dangerous (e.g. deleting a channel).",
+                "end_user_data_statement": "This cog records the number of times the user has performed an action that may be considered dangerous (e.g. deleting a channel), and their roles before they were removed.",
                 "hidden": true,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -483,13 +485,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "TagScript"
                 ],
                 "rx_added_at": "2021-12-01T17:37:50.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to remove all permissions from a person who deletes a channel!",
                 "tags": [
                     "nuke",
@@ -518,12 +520,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-24T11:23:03.000000+00:00",
-                "rx_last_updated_at": "2026-04-23T16:50:42.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to display the error traceback of a command automatically after the error!",
                 "tags": [
                     "error",
@@ -551,12 +553,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the words sent by the players in the game channel."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-21T15:32:43.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play the Black Tea game, in multiple languages!",
                 "tags": [
                     "black",
@@ -584,12 +588,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the messages sent by the players to check if they did what the bot says."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-23T21:33:59.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated!",
                 "tags": [
                     "bot",
@@ -603,7 +609,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to do simple calculations without leaving Discord with buttons? Then this cog is for you!",
+                "description": "Have you ever wanted to do simple calculations without leaving Discord with buttons? Then this cog is for you! The bot can also calculate automatically the expressions sent in the chat, or react to them.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users. The calculation history is temporary and deleted as soon as the cog is reloaded.",
                 "hidden": false,
@@ -614,16 +620,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to detect the expressions sent in the chat, if the automatic or reaction calculations are enabled."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "expr.py"
                 ],
                 "rx_added_at": "2022-02-07T08:30:47.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to do simple calculations from Discord with buttons!",
                 "tags": [
                     "calculation",
@@ -637,7 +645,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to delete all messages of a channel? Then this cog is for you!",
+                "description": "Have you ever wanted to delete all messages of a channel? Then this cog is for you! The channel is cloned and then deleted, after a confirmation, and a custom message can be sent in the new channel.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -651,12 +659,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-11-28T09:03:13.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to delete ALL messages of a channel!",
                 "tags": [
                     "cleanup",
@@ -670,7 +678,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to send commands to the bot and get a result in the channel of your choice? Then this cog is for you! It allows you to hide the author of the command and to do as if you had sent the command in the specified channel, by the specified user... It is up to the owner of a server to activate the option and to choose a channel for the logs.",
+                "description": "Have you ever wanted to send commands to the bot and get a result in the channel of your choice? Then this cog is for you! With `[p]cmdchannel`, `[p]cmduser` and `[p]cmduserchannel`, you can hide the author of the command and act as if the command had been sent in the specified channel, by the specified user... It is up to the owner of a server to enable these commands and to choose a channel for the logs.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -681,15 +689,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used by `[p]cmduserchannel` to check that you are a member of the server of the target channel."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-10-29T16:44:11.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T10:43:10.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to send the result of a command to another channel!",
                 "tags": [
                     "command",
@@ -702,7 +712,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL, in configured channels.",
+                "description": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin URL! Use the command, or let the bot detect these URLs automatically in the configured channels.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -713,15 +723,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to detect the code URLs automatically in the messages sent in the configured channels."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-04-28T08:47:28.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin!",
                 "tags": [
                     "code",
@@ -737,7 +749,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to allow a user to execute a command by clicking on a button? Then this cog is for you!",
+                "description": "Have you ever wanted to allow a user to execute a command by clicking on a button? Then this cog is for you! Add buttons to a message, each one with its own emoji, label, style and command, executed as if the user had typed it.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -751,13 +763,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2022-11-26T17:24:44.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to allow a user to execute a command by clicking on a button!",
                 "tags": [
                     "command",
@@ -785,13 +797,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "colorama"
                 ],
                 "rx_added_at": "2023-07-02T13:32:01.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!",
                 "tags": [
                     "error",
@@ -821,12 +833,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-27T10:08:55.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Revert some actions in servers, from the audit logs!",
                 "tags": [
                     "revert",
@@ -852,16 +864,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used by `[p]ctxvar parsemarkdown` to read the content of another user's message."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "discord-markdown-ast-parser"
                 ],
                 "rx_added_at": "2022-02-09T14:51:19.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to list and display the contents of all sub-functions of `ctx`!",
                 "tags": [
                     "ctx",
@@ -887,10 +901,13 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the number of members, humans and bots of the servers on the dashboard.",
+                    "presences": "Used to display the number of members by status (online, idle, dnd, offline) on the dashboard."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "fernet",
@@ -901,7 +918,7 @@
                     "itsdangerous"
                 ],
                 "rx_added_at": "2024-04-07T23:31:44.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Interact with your bot through a web Dashboard!",
                 "tags": [
                     "dashboard",
@@ -916,7 +933,7 @@
                     "Zephyrkul (Zephyrkul#1089)",
                     "AAA3A"
                 ],
-                "description": "Various development focused utilities.",
+                "description": "Various development focused utilities! Evaluate code with `[p]eval` and `[p]debug`, start a REPL session, run shell commands and get a richer environment than the core Dev cog.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -927,15 +944,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to read the code of the message you reply to, when no code is given to `[p]eval`, `[p]debug` or `[p]eshell`."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-07-08T10:28:05.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Various development focused utilities!",
                 "tags": [
                     "dev",
@@ -952,7 +971,7 @@
                     "PhenoM4n4n",
                     "AAA3A"
                 ],
-                "description": "Various development utilities!",
+                "description": "Various development utilities! Reinvoke a command, bypass the checks of a command, time its execution, make raw requests to the Discord API, and more.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -966,12 +985,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-18T16:29:28.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Various development utilities!",
                 "tags": [
                     "dev",
@@ -998,12 +1017,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-05-13T19:46:58.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T10:43:10.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to search an english term/word in the dictionary! Synonyms, antonyms, phonetics (with audio)...",
                 "tags": [
                     "dictionary",
@@ -1017,7 +1036,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to edit roles, text channels, voice channels, ...? Then this cog is for you! It simply allows you to use commands to change the settings of a default Discord object.",
+                "description": "Have you ever wanted to edit roles, text channels, voice channels, ...? Then this cog is for you! It simply allows you to use commands to create, edit, clone or delete guilds, roles, text channels, voice channels, threads and AutoMod rules.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1031,13 +1050,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2022-10-12T16:19:28.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to edit Discord default objects, like guilds, roles, text channels, voice channels, threads and AutoMod!",
                 "tags": [
                     "discord",
@@ -1054,7 +1073,7 @@
                 ],
                 "description": "Have you ever wanted to allow users to report a bug, for example by filling in a form with a graphical interface on Discord, after clicking on a button? Then this cog is for you!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. The answers to the forms are only sent in the configured channel.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1066,13 +1085,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "emoji",
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-03-26T11:24:30.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to use Discord Modals, forms with graphic interface!",
                 "tags": [
                     "discord",
@@ -1086,7 +1105,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to search a message on Discord? Then this cog is for you!",
+                "description": "Have you ever wanted to search a message on Discord? Then this cog is for you! Filter the messages of a channel by authors, mentions, dates, content, regex, pinned state, and embeds, files or links.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1100,13 +1119,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the content, embeds and attachments of the channel's messages to search in them."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "dateparser"
                 ],
                 "rx_added_at": "2022-06-19T16:56:50.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to search a message on Discord!",
                 "tags": [
                     "search",
@@ -1119,9 +1140,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Track votes on Disurl, assign roles to voters and remind them to vote!",
+                "description": "Track votes on Disurl, assign roles to voters and remind them to vote! The votes are received through Red-Web-Dashboard, with total and monthly leaderboards.",
                 "disabled": false,
-                "end_user_data_statement": "This cog records the timestamps of each member vote for a server for which the cog is configured.",
+                "end_user_data_statement": "This cog records the timestamps of each member's votes, for the servers where the cog is configured.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1132,13 +1153,17 @@
                 ],
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_cogs": {
+                    "dashboard": "https://github.com/AAA3A-AAA3A/AAA3A-cogs"
+                },
+                "required_privileged_intents": {
+                    "members": "Used to find the voters in the server, to give them the voter role and remind them to vote."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-07-20T23:32:19.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Track votes on Disurl, assign roles to voters and remind them to vote!",
                 "tags": [
                     "disurl",
@@ -1154,7 +1179,7 @@
                     "WitherredAway",
                     "AAA3A"
                 ],
-                "description": "A cog to make pixel arts on Discord!",
+                "description": "A cog to make pixel arts on Discord! Draw on a board with buttons, pick colors and tools, and start from an image or from an existing message.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1165,10 +1190,12 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to read the colors, cells and texts you send in the chat while drawing."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "numpy",
@@ -1176,7 +1203,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2023-05-08T13:25:36.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to make pixel arts on Discord!",
                 "tags": [
                     "draw",
@@ -1190,7 +1217,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to have dropdowns-text? Then this cog is for you!",
+                "description": "Have you ever wanted to have dropdowns-texts? Then this cog is for you! Add a dropdown to a message, where each option sends its own text or embed to the user who chooses it.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1201,16 +1228,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to copy the content and embed of a message, to use them as the text of a dropdown option."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2022-09-29T19:31:59.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to have dropdowns-texts!",
                 "tags": [
                     "dropdown",
@@ -1223,7 +1252,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to get a file and replace it from its path from Discord? Then this cog is for you!",
+                "description": "Have you ever wanted to get a file and replace it from its path from Discord? Then this cog is for you! You can also rename or delete a file, list a directory, display its tree and find the path of a cog.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1237,12 +1266,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-21T14:29:47.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to get a file and replace it from its path from Discord!",
                 "tags": [
                     "file",
@@ -1256,9 +1285,9 @@
                     "PhenoM4n4n",
                     "AAA3A"
                 ],
-                "description": "Create, send, and store rich embeds, from Red-Web-Dashboard too!",
+                "description": "Create, send, and store rich embeds, from Red-Web-Dashboard too! Build messages from JSON or YAML, from a file or from an existing message, edit them, and download them to reuse them later.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog stores the embeds saved globally and in each server, with the ID of the user who saved them. This ID is removed when the data of the user is deleted, but the embeds are kept.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1267,15 +1296,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to read the content and the embeds of a message that you want to copy, edit or download."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-22T01:38:26.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Create, send, and store rich embeds, from Red-Web-Dashboard too!",
                 "tags": [
                     "embed",
@@ -1293,7 +1324,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to combine two emojis into one? Now you can from your Discord server!",
+                "description": "Have you ever wanted to combine two emojis into one? Now you can from your Discord server, thanks to Google's Emoji Kitchen!",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1307,12 +1338,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-01-27T21:09:20.000000+00:00",
-                "rx_last_updated_at": "2026-04-23T16:50:42.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Mix and match emojis to create new ones, from Google's Emoji Kitchen!",
                 "tags": [
                     "emoji",
@@ -1328,7 +1359,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to export all or a part of the messages of a channel in an html file? Then this cog is for you!\nRemember that exporting other users' messages from Discord does not respect the TOS.",
+                "description": "Have you ever wanted to export all or a part of the messages of a channel in an html file? Then this cog is for you! Export a number of messages, the messages before, after or between two messages, or only those of a user.\nRemember that exporting other users' messages from Discord does not respect the TOS.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1342,13 +1373,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the content, embeds and attachments of the channel's messages to export them."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "chat-exporter"
                 ],
                 "rx_added_at": "2022-06-06T13:57:26.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to export all or a part of the messages of a channel in an html file!",
                 "tags": [
                     "export",
@@ -1375,14 +1408,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "mimesis",
                     "pycountry"
                 ],
                 "rx_added_at": "2024-12-24T18:48:54.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Generate random and fake identities, including names, addresses, emails, and phone numbers!",
                 "tags": [
                     "identity",
@@ -1399,9 +1432,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Play to click on the right button as fast as you can!",
+                "description": "Play to click on the right button as fast as you can! Play alone or in a duel, with a leaderboard and Red bank rewards.",
                 "disabled": false,
-                "end_user_data_statement": "This cog saves levels and XP of users.",
+                "end_user_data_statement": "This cog records the score of each member in each server, for the leaderboard.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1410,16 +1443,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the members in the leaderboard, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "prettytable"
                 ],
                 "rx_added_at": "2024-08-04T21:32:51.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play to click on the right button as fast as you can!",
                 "tags": [
                     "fast",
@@ -1434,7 +1469,7 @@
                     "AAA3A",
                     "amyrinbot"
                 ],
-                "description": "A cog to get and display some documentations in Discord! Only `discord.py`, `redbot`, `python`, `aiohttp`, `requests`, `gitpython`, `phentags`, `pylav`, `discordapi`, `git`, `psutil`, `pillow`, `numpy`, `matplotlib`, `asyncpg`, `sqlite`, `websockets`, `mango`, `redis`, `aiomysql`, `flask`, `motor`, `sphinx`, and `starlite`.",
+                "description": "A cog to get and display some documentations in Discord! Search in `discord.py`, `redbot`, `python`, `aiohttp`, `pillow`, `numpy`, the Discord API and many more, with buttons to browse the attributes, parameters and examples. Use `[p]listsources` to get a list of all the available sources.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1448,7 +1483,7 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "sphobjinv",
@@ -1459,8 +1494,8 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-02-12T22:47:35.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "A cog to get and display some documentations in Discord! Only `discord.py`, `redbot`, `python`, `aiohttp`, `requests`, `gitpython`, `slashtags`, `pylav`, `discordapi`, `git`, `psutil`, `pillow`, `numpy`, `matplotlib`, `asyncpg`, `sqlite`, `websockets`, `mango`, `redis`, `aiomysql`, `flask`, `motor`, `sphinx`, and `starlite`.",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources.",
                 "tags": [
                     "dev",
                     "coding",
@@ -1480,7 +1515,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to display information about a location based on its address or geographical coordinates? Then this cog is for you!",
+                "description": "Have you ever wanted to display information about a location based on its address or geographical coordinates? Then this cog is for you! The cog also draws the location on a map.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1494,7 +1529,7 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "geopy",
@@ -1503,7 +1538,7 @@
                     "numpy"
                 ],
                 "rx_added_at": "2022-06-06T11:24:25.000000+00:00",
-                "rx_last_updated_at": "2026-04-23T16:50:42.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to display information about a location based on its address or geographical coordinates!",
                 "tags": [
                     "localisation",
@@ -1530,13 +1565,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "git+https://github.com/WitherredAway/gists.py"
                 ],
                 "rx_added_at": "2023-04-28T08:47:28.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to create new Gists and edit/delete existing ones!",
                 "tags": [
                     "dev",
@@ -1565,12 +1600,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-09-29T20:08:54.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Recognise the correct candy as fast as you can!",
                 "tags": [
                     "guess",
@@ -1584,9 +1619,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
+                "description": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities! Members, channels, categories and activities can be ignored, and each member can stop being tracked with `[p]guildstats ignoreme`.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records, for each member, the number of messages sent and the time spent in each channel, and the time spent on each activity. Each member can stop being tracked and delete this data with `[p]guildstats ignoreme`.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.3",
@@ -1595,10 +1630,14 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "presences": "Used to track the activities of members (games, music...) for the activities stats."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to generate the stats of members, roles and servers from the member cache."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
@@ -1608,7 +1647,7 @@
                     "fonttools"
                 ],
                 "rx_added_at": "2023-07-27T09:47:13.000000+00:00",
-                "rx_last_updated_at": "2026-11-16T18:38:39.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
                 "tags": [
                     "stats",
@@ -1636,15 +1675,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to show the content of the message sent in the honeypot channel, in the logs."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-26T18:47:14.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Create a channel at the top of the server to attract self bots/scammers and notify/mute/kick/ban them immediately!",
                 "tags": [
                     "channel",
@@ -1671,12 +1712,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-10-29T16:44:11.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to get the ip address of the bot's host machine!",
                 "tags": [
                     "ip",
@@ -1692,7 +1733,7 @@
                 ],
                 "description": "Get a leaderboard of Karuta drops in your server!",
                 "disabled": false,
-                "end_user_data_statement": "This cog saves levels and XP of users.",
+                "end_user_data_statement": "This cog records the number of Karuta drops of each member and the dates of their last drops, for the leaderboard.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1701,15 +1742,19 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the members in the leaderboard, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the messages of the Karuta bot to detect the drops."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-18T10:47:30.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Get a leaderboard of Karuta drops in your server!",
                 "tags": [
                     "karuta",
@@ -1723,9 +1768,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Track donations, subscriptions and shop orders on KoFi!",
+                "description": "Track donations, subscriptions and shop orders on Ko-fi!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. The Ko-fi notifications are only sent in the configured channels.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1736,14 +1781,16 @@
                 ],
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_cogs": {
+                    "dashboard": "https://github.com/AAA3A-AAA3A/AAA3A-cogs"
+                },
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-07-22T21:24:07.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Track donations, subscriptions and shop orders on KoFi!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Track donations, subscriptions and shop orders on Ko-fi!",
                 "tags": [
                     "kofi",
                     "tracker",
@@ -1759,9 +1806,9 @@
                     "AAA3A",
                     "evanroby"
                 ],
-                "description": "Check the last mentions you received easily and get your or server statistics!",
+                "description": "Check the last mentions you received easily and get your or server statistics! Each member can ignore some members or channels, or stop being tracked with `[p]lastmentions ignoreme`.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the last mentions received by each member (author, channel, content and date of the message), and the dates of all their mentions for the statistics. Each member can stop being tracked with `[p]lastmentions ignoreme`.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1770,17 +1817,19 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to store and show the content of the messages that mention you."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
                     "plotly"
                 ],
                 "rx_added_at": "2025-08-18T11:40:16.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Check the last mentions you received easily and get your or server statistics!",
                 "tags": [
                     "mentions",
@@ -1793,7 +1842,7 @@
                     "PhenoM4n4n",
                     "AAA3A"
                 ],
-                "description": "Quote any Discord message from its link!",
+                "description": "Quote any Discord message from its link! Use the command, or let the bot quote automatically the message links sent in the chat, with the content, embeds, attachments and stickers of the message.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -1807,12 +1856,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the messages to detect message links, and the content of the quoted messages."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-21T12:36:07.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Quote any Discord message from its link!",
                 "tags": [
                     "quote",
@@ -1829,7 +1880,7 @@
                 ],
                 "description": "A cog to lint a code from Discord, with Flake8, PyLint, MyPy, Bandit, Black, Isort, Yapf, AutoFlake8, PyRight and Ruff!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users. Please note: all the code you run is stored on the wandbox.org server, even if you need a code to access it. To my knowledge, there is no way to request a deletion.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. The code is linted on the bot's machine, in a temporary file deleted right after.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1841,7 +1892,7 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "colorama",
                     "autopep8",
@@ -1857,7 +1908,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-06-20T15:46:56.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to lint a code from Discord, with Flake8, PyLint, MyPy, Bandit, Black, Isort, Yapf, AutoFlake8, PyRight and Ruff!",
                 "tags": [
                     "dev",
@@ -1872,7 +1923,7 @@
                 ],
                 "description": "Play the Mafia game, with many roles (Mafia/Villagers/Neutral), modes (including Random and Custom), anomalies...!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the wins, games and achievements of each user, and their default dying message. It also records the temporary bans from the game, for each server, which are only deleted when Discord or the bot owner asks.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1884,13 +1935,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "chat-exporter"
                 ],
                 "rx_added_at": "2025-01-03T23:25:24.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play the Mafia game, with many roles (Mafia/Villagers/Neutral), modes (including Random and Custom), anomalies...!",
                 "tags": [
                     "game",
@@ -1924,14 +1975,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "beautifulsoup4",
                     "lxml"
                 ],
                 "rx_added_at": "2022-05-01T09:47:42.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "This cog will only work on x server and therefore cannot be used by the general public!",
                 "tags": [],
                 "type": ""
@@ -1940,9 +1991,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to allow a member to choose custom prefixes, just for them? Then this cog is for you!",
+                "description": "Have you ever wanted to allow a member to choose custom prefixes, just for them? Then this cog is for you! The server and global prefixes can still be used too, if the bot owner allows it.",
                 "disabled": false,
-                "end_user_data_statement": "This cog only records the different prefixes chosen by each member.",
+                "end_user_data_statement": "This cog only records the custom prefixes chosen by each member.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1954,12 +2005,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-18T18:06:58.000000+00:00",
-                "rx_last_updated_at": "2026-04-23T16:50:42.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to allow a member to choose custom prefixes, just for them!",
                 "tags": [
                     "prefix",
@@ -1972,9 +2023,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Play to Memory game, with buttons, leaderboard and Red bank!",
+                "description": "Play the Memory game, with buttons, leaderboard and Red bank! Find all the pairs of emojis in as few attempts as possible.",
                 "disabled": false,
-                "end_user_data_statement": "This cog saves levels and XP of users.",
+                "end_user_data_statement": "This cog records the score of each member in each server, for the leaderboard.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -1983,17 +2034,19 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the members in the leaderboard, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "prettytable"
                 ],
                 "rx_added_at": "2023-03-15T17:05:54.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Play to Memory game, with buttons, leaderboard and Red bank!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Play the Memory game, with buttons, leaderboard and Red bank!",
                 "tags": [
                     "memory",
                     "game",
@@ -2005,7 +2058,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "A cog to display informations about Minecraft Java users and servers, and notify for each change of a server!",
+                "description": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server! Follow the status and, optionally, the players of a server in a channel.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2019,14 +2072,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "mcstatus>=9.3.1"
                 ],
                 "rx_added_at": "2023-05-09T17:50:00.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "A cog to display informations about Minecraft Java users and servers, and notify for each change of a server!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server!",
                 "tags": [
                     "minecraft",
                     "game",
@@ -2042,7 +2095,7 @@
                 ],
                 "description": "Give One Piece's bounties to your members, based on their time in the server, their level and their roles, then generate their wanted posters, and also welcome them when they join!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the bounty bonus given to each member and, if set, their real join date in the server.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2051,16 +2104,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to welcome the new members and to display the bounty leaderboard."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "one-piece-wanted-poster"
                 ],
                 "rx_added_at": "2025-04-29T21:27:37.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Give One Piece's bounties to your members, based on their time in the server, their level and their roles, then generate their wanted posters, and also welcome them when they join!",
                 "tags": [
                     "one",
@@ -2078,9 +2133,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster!",
+                "description": "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster! Three game modes are available: Classic, Devil Fruit and Wanted Poster.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the number of wins and games of each member.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2092,7 +2147,9 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the guesses sent by the players in the chat."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "fuzzywuzzy",
@@ -2100,8 +2157,8 @@
                     "pillow"
                 ],
                 "rx_added_at": "2025-04-20T17:28:31.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Guess One Piece characters from their characteristics, their devil fruit, or their blury wanted poster!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster!",
                 "tags": [
                     "one",
                     "piece",
@@ -2130,12 +2187,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-25T15:07:54.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Only allow users to execute specific commands or commands from specific cogs, on specific servers! If nothing is set in a server, all cogs/commands are permitted.",
                 "tags": [
                     "only",
@@ -2149,9 +2206,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Generate random and possibly easier to remind passwords with specific requirements!",
+                "description": "Generate random and possibly easier to remember passwords with specific requirements! The strength of each password is also checked.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. The generated passwords are not stored.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2163,15 +2220,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "passwordgenerator",
                     "password-strength"
                 ],
                 "rx_added_at": "2024-12-23T19:32:58.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Generate random and possibly easier to remind passwords with specific requirements!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Generate random and possibly easier to remember passwords with specific requirements!",
                 "tags": [
                     "passwords",
                     "generator",
@@ -2186,7 +2243,7 @@
                 ],
                 "description": "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!",
                 "disabled": false,
-                "end_user_data_statement": "This cog records your user ID and the settings you set.",
+                "end_user_data_statement": "This cog records, for each member, the reactions and settings they set (custom trigger, ignored bots...).",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2195,16 +2252,20 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to find the members whose user ID is in a message, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the content of the messages to react to your user ID or to your custom trigger."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2024-08-13T19:07:37.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!",
                 "tags": [
                     "personal",
@@ -2226,7 +2287,7 @@
                 ],
                 "description": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
                 "disabled": false,
-                "end_user_data_statement": "This cog store the differents statuses (presence) of the users, with the starting date-time (last 100 days maximum).",
+                "end_user_data_statement": "This cog stores the different statuses (presence) of the users, with their start date and time (last 100 days maximum). Each user can stop being tracked and delete this data with `[p]presencechart ignoreme`.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2238,7 +2299,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to get the statuses of all the members of a role or a server.",
+                    "presences": "Tracks the status changes of the members to make the charts."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
@@ -2246,7 +2310,7 @@
                     "kaleido"
                 ],
                 "rx_added_at": "2023-10-31T22:46:32.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
                 "tags": [
                     "presence",
@@ -2275,12 +2339,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to count the members of the roles who can see the channels."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-07-20T13:41:37.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Check the reach of ping roles in specific channels and find the closest ping roles for the number of members you want to ping!",
                 "tags": [
                     "reach",
@@ -2295,7 +2361,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to allow a user to execute a command by clicking on a reaction? Then this cog is for you!",
+                "description": "Have you ever wanted to allow a user to execute a command by clicking on a reaction? Then this cog is for you! Add reactions to a message, each one executing a command as if the user had typed it.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2306,16 +2372,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to find the member who removed a reaction, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2022-02-16T15:32:56.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to allow a user to execute a command by clicking on a reaction!",
                 "tags": [
                     "react",
@@ -2342,14 +2410,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "beautifulsoup4",
                     "lxml"
                 ],
                 "rx_added_at": "2023-05-11T21:19:59.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to search and show a cooking recipe!",
                 "tags": [
                     "recipe",
@@ -2364,7 +2432,7 @@
                 ],
                 "description": "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands scheduler, say scheduler... With 'Me Too', snooze and buttons. You can migrate reminders from RemindMe by PhasecoreX.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does store users reminders, who are deleted when triggered. The content of the 5 next user's reminders can be communicated to OpenAI if the user requests information on their own existing reminders using the Vert's Assistant cog.",
+                "end_user_data_statement": "This cog stores the reminders of users, which are deleted when triggered (unless they repeat), and the timezone each user chooses. The content of the next 5 reminders of a user can be sent to OpenAI if the user requests information about their own reminders using Vertyco's Assistant cog.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2376,7 +2444,7 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pytz",
@@ -2389,7 +2457,7 @@
                     "recurrent"
                 ],
                 "rx_added_at": "2023-05-28T19:16:53.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands scheduler, say scheduler... With 'Me Too', snooze and buttons.",
                 "tags": [
                     "remind",
@@ -2408,7 +2476,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to have roles-buttons? Then this cog is for you!",
+                "description": "Have you ever wanted to have roles-buttons? Then this cog is for you! Add buttons to a message to give or remove roles, with four modes: add or remove, add only, remove only, and replace.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2422,13 +2490,13 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji"
                 ],
                 "rx_added_at": "2022-02-24T14:46:20.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to have roles-buttons!",
                 "tags": [
                     "role",
@@ -2441,9 +2509,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Play a match of Rollout game, with buttons!",
+                "description": "Play a match of Rollout game, with buttons! Includes a leaderboard and Red bank rewards.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the score, wins and games of each member in each server, for the leaderboard.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2452,16 +2520,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the members in the leaderboard, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "prettytable"
                 ],
                 "rx_added_at": "2024-07-28T13:09:30.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play a match of Rollout game, with buttons!",
                 "tags": [
                     "rollout",
@@ -2488,12 +2558,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the embeds of the Rumble Royale bot's messages to detect when a rumble starts."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-09-06T19:21:40.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Ping a role when a rumble starts, and let members subscribe or unsubscribe from the notifications!",
                 "tags": [
                     "rumble",
@@ -2506,7 +2578,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Allow Rumble Royale players to check easely if they are alive or not and ping the host when a Rumble Royale ends!",
+                "description": "Allow Rumble Royale players to check easily if they are alive or not and ping the host when a Rumble Royale ends!",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2517,16 +2589,20 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to find the host of a rumble from their name, to ping them."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the embeds of the Rumble Royale bot's messages to follow the rumbles."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-18T16:33:27.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
-                "short": "Allow Rumble Royale players to check easely if they are alive or not and ping the host when a Rumble Royale ends!",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "short": "Allow Rumble Royale players to check easily if they are alive or not and ping the host when a Rumble Royale ends!",
                 "tags": [
                     "rumble",
                     "royale",
@@ -2543,7 +2619,7 @@
                 ],
                 "description": "A cog to compile and run codes in some languages! Use `[p]setruncode listlanguages` to get a list of all the available languages.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users. Please note: all the code you run is stored on the wandbox.org server, even if you need a code to access it. To my knowledge, there is no way to request a deletion.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. Please note: all the code you run is stored on the wandbox.org server, even if a code is needed to access it. To my knowledge, there is no way to request its deletion.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2555,14 +2631,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "humanfriendly",
                     "fuzzywuzzy"
                 ],
                 "rx_added_at": "2023-03-05T19:20:21.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to compile and run codes in some languages!",
                 "tags": [
                     "dev",
@@ -2589,12 +2665,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-23T21:33:59.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play the Russian Roulette game!",
                 "tags": [
                     "russian",
@@ -2612,7 +2688,7 @@
                 ],
                 "description": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records, for each member, their whitelist settings, whether they are quarantined (with their roles before the quarantine), and the Dank Memer payouts they made. It also keeps a modlog of the actions taken by its modules on members. The member data is only deleted when Discord or the bot owner asks, as it is needed against abuse, and the logs are kept.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.22",
@@ -2621,10 +2697,15 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used by the Auto Mod, Message Analysis, Image Checking, Dank Pool Protection and Logging modules to check and log the messages.",
+                    "presences": "Used by the Sentinel Relay module to know if the main bot is online."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used by many modules (Anti Raid, Join Gate, Verification, Lockdown, Logging, Anti Impersonation, Protected Roles...) to act on member joins, leaves and updates."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "onetimepass",
@@ -2638,7 +2719,7 @@
                     "imagehash"
                 ],
                 "rx_added_at": "2025-06-08T21:08:48.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T15:42:45.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
                 "tags": [
                     "security",
@@ -2654,7 +2735,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to check when a member/role/channel/category/user/guild was last active? Then this cog is for you!",
+                "description": "Have you ever wanted to check when a member/role/channel/category/user/guild was last active? Then this cog is for you! Messages, edits and reactions are tracked, with a Seen Board for members, roles, channels, categories and more, and each user can stop being tracked with `[p]seen ignoreme`.",
                 "disabled": false,
                 "end_user_data_statement": "This cog records the time the user last participated and the message they acted on (sending a message, modifying a message in the cache, adding a reaction for a message in the cache and deleting a reaction for a message in the cache). The user can at any time issue the command `[p]seen ignoreme` to cause this cog to ignore all its next actions and delete the previously stored data.",
                 "hidden": false,
@@ -2665,15 +2746,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to display the members in the leaderboard, from the member cache."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-08-05T12:11:38.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to check when a member/role/channel/category/user/guild was last active!",
                 "tags": [
                     "seen",
@@ -2700,12 +2783,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to check the server tag and the status of all the members, and to track the member and user updates.",
+                    "presences": "Reads the custom status of the members to find a server invite link in it."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-06-19T22:11:20.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Track and give roles to supporters, members using the server tag or having a server invite link in their status!",
                 "tags": [
                     "server",
@@ -2719,7 +2805,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to have a simple message with buttons to quickly choose the right sanction for a particular member? Then this cog is for you! It allows you to use the buttons on a message to select a sanction and choose the thumbnail of the embed, and many other settings...",
+                "description": "Have you ever wanted to have a simple message with buttons to quickly choose the right sanction for a particular member? Then this cog is for you! It allows you to use the buttons on a message to select a sanction (warn, mute, kick, ban...), with the duration and the reason, and to choose the thumbnail of the embed, and many other settings...",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2730,15 +2816,17 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to read the duration and the reason of a sanction, when you send them in the chat."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-01-01T13:46:17.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to sanction members, with buttons!",
                 "tags": [
                     "sanction",
@@ -2754,9 +2842,9 @@
                     "epic guy",
                     "AAA3A"
                 ],
-                "description": "Bulk sniping deleted and edited messages, for moderation purpose!",
+                "description": "Bulk sniping deleted and edited messages, for moderation purpose! Filter them by member or by mentions, and browse them with buttons.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users. The deleted and edited messages are only kept in memory, and lost when the cog is reloaded.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2768,12 +2856,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the content of the deleted and edited messages to show them."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-22T18:46:33.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Bulk sniping deleted and edited messages, for moderation purpose!",
                 "tags": [
                     "snipe",
@@ -2802,12 +2892,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-06-04T13:05:26.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to play a match of SplitOrSteal game!",
                 "tags": [
                     "split",
@@ -2822,7 +2912,7 @@
                     "Draper",
                     "jack1142 (Jackenmen#6607)"
                 ],
-                "description": "Have you ever wanted to allow bot owners to be normal users in terms of permissions? Then this cog is for you!",
+                "description": "Have you ever wanted to allow bot owners to be normal users in terms of permissions? Then this cog is for you! Use `[p]su` to get your owner rights back, `[p]unsu` to drop them, `[p]sudo` for a single command, and `[p]sutimeout` for a limited time.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -2836,12 +2926,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-13T19:31:34.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to allow bot owners to be normal users in terms of permissions!",
                 "tags": [
                     "sudo",
@@ -2856,7 +2946,7 @@
                 ],
                 "description": "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!",
                 "disabled": false,
-                "end_user_data_statement": "This cog records the hoster and winners of the events.",
+                "end_user_data_statement": "This cog records the teams of each server: their captain, vice captains and members, and the points given, with the member who earned them. When Discord or the bot owner asks to delete the data of a user, they are removed from the teams (but not as captain) and their points become anonymous.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2868,12 +2958,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to get the members of the teams and of the roles from the member cache."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-07-14T16:43:52.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!",
                 "tags": [
                     "team",
@@ -2889,9 +2981,9 @@
                     "AAA3A",
                     "Obi-Wan3"
                 ],
-                "description": "A cog to assign temporary roles to users, expiring after a set duration!",
+                "description": "A cog to assign temporary roles to users, expiring after a set duration! Temporary roles can also be given automatically with a role or when a member joins, and members can assign themselves the allowed ones.",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the temporary roles of each member, with their expiration date.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2903,12 +2995,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to give the temporary roles to new members and to members who get a role, and to remove them when they expire."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-07-14T09:46:55.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to assign temporary roles to users, expiring after a set duration!",
                 "tags": [
                     "roles",
@@ -2922,9 +3016,9 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Configure and manage a tickets system for your server!",
+                "description": "Configure and manage a tickets system for your server! Set up several profiles, open tickets from buttons or dropdowns with forms, in channels or forum threads, claim, lock, close and reopen them, and get their transcripts.",
                 "disabled": false,
-                "end_user_data_statement": "This cog records the hoster and winners of the events.",
+                "end_user_data_statement": "This cog records all the data needed to operate the tickets: the owner, reason and form answers of each ticket, the members added to it and those who claimed, closed, locked or deleted it, with the dates, and the number of tickets opened by each member. Only these numbers are deleted with the data of a member, the tickets are kept.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.22",
@@ -2933,17 +3027,21 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used to make the transcripts of the tickets, and to close a ticket automatically after a Dank Memer payout."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to get the owner and the members of the tickets from the member cache."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "emoji",
                     "chat-exporter"
                 ],
                 "rx_added_at": "2024-11-04T20:09:47.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Configure and manage a tickets system for your server!",
                 "tags": [
                     "tickets",
@@ -2961,7 +3059,7 @@
                 ],
                 "description": "Have you ever wanted to set up a Tickets system, with many options for the user and the support team, on your server? Then this cog is for you! It has many settings, buttons, a reaction to create the ticket, many commands working in the ticket channel, different roles with access to different options... There is also a system of panels!\n\n**Note: The Tickets cog on my repo is a rewrite of TicketTool with a better layout and new features, you should use it instead!**",
                 "disabled": false,
-                "end_user_data_statement": "This cog records all the data needed to operate the ticket system. It records the reason for the ticket, the open/close dates, the members who have opened/closed/claimed a ticket. Apart from deleting the ticket with `[p]ticket delete`, this cog is not configured to delete this operational data. The reason for a user's tickets can be communicated to OpenAI if the user requests informations about their own open tickets with the Vert's Assistant cog.",
+                "end_user_data_statement": "This cog records all the data needed to operate the ticket system. It records the reason for the ticket, the open/close dates, the members who have opened/closed/claimed a ticket. Apart from deleting the ticket with `[p]ticket delete`, this cog is not configured to delete this operational data. The reason of a user's tickets can be sent to OpenAI if the user requests information about their own open tickets using Vertyco's Assistant cog.",
                 "hidden": true,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -2970,17 +3068,20 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to add the members of the support roles to the ticket threads, and to close the tickets of the members who leave the server.",
+                    "message_content": "Used to make the transcripts of the tickets."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "chat-exporter",
                     "emoji"
                 ],
                 "rx_added_at": "2022-01-29T14:46:35.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to manage a Tickets system!",
                 "tags": [
                     "tickets",
@@ -2994,7 +3095,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "A cog to transfer messages from a channel to another channel, with many options!",
+                "description": "A cog to transfer messages from a channel to another channel, with many options! Transfer all the messages, a number of messages, those before, after or between two messages, or only those of a user or a bot, with embeds or webhooks.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -3008,12 +3109,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the content, embeds and attachments of the messages to transfer them."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-11-20T09:36:33.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to transfer messages from a channel to another channel, with many options!",
                 "tags": [
                     "transfer",
@@ -3028,7 +3131,7 @@
                 "author": [
                     "AAA3A"
                 ],
-                "description": "Have you ever wanted to have url-buttons? Then this cog is for you!",
+                "description": "Have you ever wanted to have url-buttons? Then this cog is for you! Add buttons to a message, each one opening a link, with its own emoji and label.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -3042,14 +3145,14 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "validators",
                     "emoji"
                 ],
                 "rx_added_at": "2022-07-17T22:06:09.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to have url-buttons!",
                 "tags": [
                     "url",
@@ -3075,12 +3178,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-14T13:04:29.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "A cog to display permissions for roles and members, at guild level or in a specified channel!",
                 "tags": [
                     "permissions",
@@ -3095,7 +3198,7 @@
                     "PhenoM4n4n",
                     "AAA3A"
                 ],
-                "description": "Various webhook commands to create and send messages along webhooks!",
+                "description": "Various webhook commands to create and send messages along webhooks! Speak as another member or with a custom name and avatar, start a webhook session in a channel, and list who can manage the webhooks.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -3106,15 +3209,18 @@
                     10,
                     0
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to list the members who can manage the webhooks.",
+                    "message_content": "Used to send your messages through the webhook during a webhook session."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-23T12:41:18.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Various webhook commands to create and send messages along webhooks!",
                 "tags": [
                     "webhook",
@@ -3128,7 +3234,7 @@
                 ],
                 "description": "Play a match of Wordle game, in multiple languages and lengths!",
                 "disabled": false,
-                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "end_user_data_statement": "This cog records the wins, games and guess distribution of each member.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -3140,13 +3246,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Reads the guesses sent by the players in the chat."
+                },
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow"
                 ],
                 "rx_added_at": "2025-03-15T16:10:21.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T11:05:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
                 "short": "Play a match of Wordle game, in multiple languages and lengths!",
                 "tags": [
                     "wordle",
