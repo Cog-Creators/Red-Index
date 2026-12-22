@@ -15247,7 +15247,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
@@ -19668,13 +19668,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2021-03-01T13:41:51.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Get all the information you could ever need about a command's aliases. IF YOU ARE TRYING TO *MAKE* ALIASES, JUST USE THE CORE 'alias` COG.",
                 "tags": [
                     "utility",
@@ -19697,15 +19697,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "tabulate"
                 ],
                 "rx_added_at": "2021-03-01T13:41:51.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Just another ping cog... But this one has fancy colours in an embed the bot owner can customise!",
                 "tags": [
                     "utility",
@@ -19729,13 +19729,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2024-06-30T17:48:18.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Automatically ping a user/role when a message is sent in a channel.",
                 "tags": [
                     "utility",
@@ -19759,13 +19759,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2021-04-11T14:45:12.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Beautify and minify JSON. Supports attachments, codeblocks and replies.",
                 "tags": [
                     "utility",
@@ -19788,17 +19788,17 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pandas",
                     "matplotlib",
                     "pillow"
                 ],
                 "rx_added_at": "2021-03-31T14:51:08.000000+00:00",
-                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "A better uptime command that tracks the bot's uptime as a percentage over the last 30 days, and has a new `downtime` command that shows when downtime happened.",
                 "tags": [
                     "utility",
@@ -19822,13 +19822,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Used to find server members who have set a birthday so the birthday role can be added on their birthday and removed afterwards, and to list upcoming birthdays. Without it, the bot does not know who is in the server, so can't announce birthdays."
+                },
                 "requirements": [],
                 "rx_added_at": "2022-02-05T17:46:20.000000+00:00",
-                "rx_last_updated_at": "2026-02-12T13:48:36.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Birthday cog with customisable roles, messages and times.",
                 "tags": [
                     "birthday",
@@ -19854,15 +19856,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "matplotlib"
                 ],
                 "rx_added_at": "2022-02-11T22:03:01.000000+00:00",
-                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "A poll in Discord, but with powered by buttons and with a pie chart at the end!",
                 "tags": [
                     "utility",
@@ -19886,16 +19888,18 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Used by the optional automatic calculation feature (`calcset autocal`), which reads messages to detect maths expressions and react to them. The `calculator` command works without it."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "expr.py",
                     "asyncache"
                 ],
                 "rx_added_at": "2022-02-07T20:46:48.000000+00:00",
-                "rx_last_updated_at": "2026-03-06T10:27:04.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Calculate simple mathematical expressions, right in Discord with buttons or automatically from sent messages.",
                 "tags": [
                     "utility",
@@ -19920,13 +19924,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2021-11-26T21:33:03.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Make all commands case insensitive.",
                 "tags": [
                     "utility",
@@ -19952,13 +19956,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2021-04-18T10:54:25.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Track who uses what commands, with the ability to search for a specific user, server command.",
                 "tags": [
                     "utility",
@@ -20004,13 +20008,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2022-04-14T15:10:33.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "View the live status of a FiveM server, in an auto updating Discord message.",
                 "tags": [
                     "status",
@@ -20034,15 +20038,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "gidgethub>=5.0.0"
                 ],
                 "rx_added_at": "2021-11-11T17:48:53.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Create, comment, labelify and close GitHub issues.",
                 "tags": [
                     "utility",
@@ -20088,17 +20092,17 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "plotly",
                     "plotly[kaleido]",
                     "pytrends"
                 ],
                 "rx_added_at": "2021-11-09T19:02:44.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Find out what the world is searching, right from Discord. Includes charts.",
                 "tags": [
                     "utility",
@@ -20123,13 +20127,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2021-06-07T14:57:00.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Translate something from English into a gazillion different languages then back to English. You'll get some funny responses! Uses an undocumented Google Translate API.",
                 "tags": [
                     "madtranslate",
@@ -20154,13 +20158,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Used to read messages sent in the role play channel so they can be deleted and re-sent anonymously by the bot."
+                },
                 "requirements": [],
                 "rx_added_at": "2022-04-09T11:31:16.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Create an anonymous role play in your sever.",
                 "tags": [
                     "secret",
@@ -20185,10 +20191,13 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "Used to count total, unique, human and bot users across all servers. Without it, member counts are incomplete or wrong.",
+                    "presences": "Used to count how many users are online, idle, do not disturb or offline. Without it, all status metrics will show users as offline."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "pandas>=1.1.0",
                     "psutil",
@@ -20196,7 +20205,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2021-06-02T19:17:53.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Stat tracking cog including ping, member counts and counts of commands/messages. View the data in Discord.",
                 "tags": [
                     "utility",
@@ -20221,17 +20230,17 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "markdownify",
                     "asyncache",
                     "tabulate"
                 ],
                 "rx_added_at": "2021-03-01T13:41:51.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Get automatic status updates from various services, and check the latest incidents on-demand. Includes Discord, GitHub and Cloudflare.",
                 "tags": [
                     "utility",
@@ -20255,16 +20264,16 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "psutil>=5.8.0",
                     "tabulate"
                 ],
                 "rx_added_at": "2021-03-01T13:41:51.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Check system metrics on the host device.",
                 "tags": [
                     "utility",
@@ -20309,15 +20318,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "rapidfuzz"
                 ],
                 "rx_added_at": "2021-05-01T10:53:55.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Get the time in different timezones in voice channels.",
                 "tags": [
                     "utility",
@@ -20342,15 +20351,15 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "asyncache"
                 ],
                 "rx_added_at": "2022-02-09T11:46:24.000000+00:00",
-                "rx_last_updated_at": "2026-12-10T01:30:33.536978+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "A cog which starts up a simple webserver whenever the cog is loaded, which can then be used by uptime monitoring services such as UptimeRobot, Pingdom, Uptime.com, or self-hosted ones like Uptime Kuma or Upptime.",
                 "tags": [
                     "webserver",
@@ -20379,16 +20388,16 @@
                     8,
                     1
                 ],
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {},
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "wakeonlan",
                     "tabulate"
                 ],
                 "rx_added_at": "2021-05-31T16:01:09.000000+00:00",
-                "rx_last_updated_at": "2025-10-02T11:34:22.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Use Wake on LAN from Discord! This cog sends magic packets on the local network.",
                 "tags": [
                     "utility",
@@ -39865,7 +39874,7 @@
                     "pandas"
                 ],
                 "rx_added_at": "2024-04-06T02:49:19.000000+00:00",
-                "rx_last_updated_at": "2026-05-07T10:35:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Extended bot currency economy features.",
                 "tags": [
                     "economy",
@@ -40244,7 +40253,7 @@
                     "jinja2"
                 ],
                 "rx_added_at": "2022-01-12T08:51:27.000000+00:00",
-                "rx_last_updated_at": "2026-10-23T19:43:00.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Discord leveling system",
                 "tags": [
                     "activity",
@@ -41117,9 +41126,9 @@
                 "author": [
                     "Vertyco"
                 ],
-                "description": "Texas Hold'em, slots, blackjack, craps and seven more casino games for ActivityHub, played inside Discord's Activity window in a Classic Vegas casino. Friends in the same voice channel share the tables, and every game still plays solo. At the Hold'em table players bet against each other, someone alone practices free against CPUs, and the casino's cut of each pot drains currency out of the economy. Slots grows a progressive jackpot from 2% of every bet while the house keeps about 5% of what's bet, so it works as a steady credit sink. Server admins tune each game's bets, payouts, cooldowns and access levels, design membership tiers, and hold big wins for review, from the casino's settings panel or with chat commands. Rebuilt for ActivityHub from Redjumpman's Casino: https://github.com/Redjumpman/Jumper-Plugins. Needs ActivityHub 0.13.0 or later.",
+                "description": "Texas Hold'em, slots, blackjack, craps and seven more casino games for ActivityHub, played inside Discord's Activity window in a Classic Vegas casino. Friends in the same voice channel share the tables, and every game still plays solo. At the Hold'em table players bet against each other, someone alone practices free against CPUs, and the casino's cut of each pot drains currency out of the economy. Slots grows a progressive jackpot from 2% of every bet while the house keeps about 5% of what's bet, so it works as a steady credit sink. An optional free daily spin of a prize wheel brings players back, and one number sets what it pays on average. Server admins tune each game's bets, payouts, cooldowns and access levels, design membership tiers, and hold big wins for review, from the casino's settings panel or with chat commands. Rebuilt for ActivityHub from Redjumpman's Casino: https://github.com/Redjumpman/Jumper-Plugins. Needs ActivityHub 0.13.0 or later.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores Discord user IDs with each player's casino stats, cooldowns, membership tier and any winnings held for review, and the credits a player has at a Hold'em table. It also keeps a 90-day log of every credit the casino moved for each player (bets, wins, refunds, held winnings, buy-ins, cash-outs and Hold'em hands, with balances before and after).",
+                "end_user_data_statement": "This cog stores Discord user IDs with each player's casino stats, cooldowns, membership tier, free daily spin and any winnings held for review, and the credits a player has at a Hold'em table. It also keeps a 90-day log of every credit the casino moved for each player (bets, wins, free spins, refunds, held winnings, buy-ins, cash-outs and Hold'em hands, with balances before and after).",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.3",
@@ -41138,7 +41147,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
+                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
                 "short": "Casino games for ActivityHub in a Vegas casino, rebuilt from Redjumpman's Casino",
                 "tags": [
                     "activity",
