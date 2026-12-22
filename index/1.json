@@ -15247,7 +15247,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-19T20:24:14.167920+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
@@ -37485,14 +37485,14 @@
                 "end_user_data_statement": "This cog stores user ids linked to corresponding external API user ids for the purpose of fetching their information from the API, and user preferences for the cog.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.5.24",
+                "min_bot_version": "3.5.26",
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "Red-DiscordBot>=3.5.24,<3.6",
+                    "Red-DiscordBot>=3.5.26,<3.6",
                     "dronefly-discord==0.2.4.dev4",
                     "dronefly-miner>=0.2.1.dev1",
                     "timeago>=1.0.15,<2.0.0",
@@ -37501,7 +37501,7 @@
                     "filelock>=3.13.3"
                 ],
                 "rx_added_at": "2019-09-18T20:17:10.000000+00:00",
-                "rx_last_updated_at": "2026-12-01T09:39:23.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "iNaturalist for Discord",
                 "tags": [
                     "inaturalist",
@@ -39186,7 +39186,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-20T01:55:48.632742+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
@@ -39539,7 +39539,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-11T14:01:25.825164+00:00",
-                "rx_last_updated_at": "2026-11-20T13:23:23.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "A Stone Age block-smashing puzzle for ActivityHub",
                 "tags": [
                     "activity",
@@ -40279,7 +40279,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-09T19:46:01.784964+00:00",
-                "rx_last_updated_at": "2026-11-20T13:23:23.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "A hungry-hippos style marble game for ActivityHub",
                 "tags": [
                     "activity",
@@ -40776,7 +40776,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-12T17:02:31.607390+00:00",
-                "rx_last_updated_at": "2026-12-17T19:26:54.531259+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "A falling-sand sandbox for ActivityHub",
                 "tags": [
                     "activity",
@@ -40976,7 +40976,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-10-10T02:35:40.620641+00:00",
-                "rx_last_updated_at": "2026-11-04T13:27:29.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "Turn-based artillery for ActivityHub, a remake of the Flash game Tanks",
                 "tags": [
                     "activity",
@@ -41138,7 +41138,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-02T18:15:59.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "Casino games for ActivityHub in a Vegas casino, rebuilt from Redjumpman's Casino",
                 "tags": [
                     "activity",
@@ -41263,7 +41263,7 @@
                     "httpx"
                 ],
                 "rx_added_at": "2021-07-27T01:02:34.000000+00:00",
-                "rx_last_updated_at": "2026-11-10T15:44:17.000000+00:00",
+                "rx_last_updated_at": "2026-12-22T17:01:24.259770+00:00",
                 "short": "Get Xbox Live Info and Player Stats.",
                 "tags": [
                     "fun",
