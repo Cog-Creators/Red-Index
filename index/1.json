@@ -6658,7 +6658,7 @@
                     "numpy"
                 ],
                 "rx_added_at": "2025-07-28T04:07:26.000000+00:00",
-                "rx_last_updated_at": "2026-09-01T02:12:06.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "AI Image Generation",
                 "tags": [
                     "AI",
@@ -6687,7 +6687,7 @@
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2023-11-12T15:31:43.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Anime news, info etc.",
                 "tags": [],
                 "type": ""
@@ -6747,7 +6747,7 @@
                     "Pillow"
                 ],
                 "rx_added_at": "2023-09-30T21:31:36.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Generates a bubble speech on images!",
                 "tags": [
                     "image",
@@ -6833,7 +6833,11 @@
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.3.10",
-                "min_python_version": "",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
@@ -6846,7 +6850,7 @@
                     "git+https://github.com/npc203/redbot-ext-menus-views"
                 ],
                 "rx_added_at": "2026-04-06T22:31:35.000000+00:00",
-                "rx_last_updated_at": "2026-04-06T22:10:46.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "A duckduckgo search cog with image support",
                 "tags": [
                     "fun",
@@ -6891,7 +6895,7 @@
                 "end_user_data_statement": "",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.50.0",
+                "min_bot_version": "3.5.0",
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
@@ -6902,7 +6906,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2026-03-08T21:38:24.000000+00:00",
-                "rx_last_updated_at": "2026-03-08T21:22:27.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Retro image degradation tool.",
                 "tags": [
                     "image",
@@ -6957,7 +6961,7 @@
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2023-11-01T06:27:34.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Obtains data from Hololive.wiki!",
                 "tags": [
                     "Hololive",
@@ -7053,7 +7057,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2026-10-05T15:03:01.171822+00:00",
-                "rx_last_updated_at": "2026-10-05T15:03:01.171822+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "LootAndWaifus API fetcher",
                 "tags": [
                     "lootandwaifus",
@@ -7144,7 +7148,7 @@
                     "rapidfuzz"
                 ],
                 "rx_added_at": "2023-03-23T19:48:03.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Make images from avatars!",
                 "tags": [
                     "image"
@@ -7199,7 +7203,7 @@
                     "regex"
                 ],
                 "rx_added_at": "2025-02-19T00:40:21.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Make epic quotes!.",
                 "tags": [
                     "image",
@@ -7230,12 +7234,13 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "rembg",
-                    "pillow"
+                    "rembg[cpu]",
+                    "pillow",
+                    "aiohttp"
                 ],
                 "rx_added_at": "2026-02-13T18:04:22.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:40:15.000000+00:00",
-                "short": "",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
+                "short": "Remove backgrounds from images using AI.",
                 "tags": [],
                 "type": "COG"
             },
@@ -7257,10 +7262,11 @@
                 "requirements": [
                     "pillow==9.5.0",
                     "rapidfuzz",
-                    "unidecode"
+                    "unidecode",
+                    "regex"
                 ],
                 "rx_added_at": "2023-08-19T01:24:35.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Makes a Proseka Sticker with custom text.",
                 "tags": [
                     "image",
@@ -7327,8 +7333,8 @@
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2025-08-18T02:53:59.000000+00:00",
-                "rx_last_updated_at": "2025-08-18T02:07:47.000000+00:00",
-                "short": "",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
+                "short": "Run ShindanMaker quizzes and tests in Discord.",
                 "tags": [],
                 "type": "COG"
             },
@@ -7411,14 +7417,18 @@
                 ],
                 "optional_privileged_intents": null,
                 "permissions": [
-                    "administrator"
+                    "send_messages",
+                    "embed_links",
+                    "attach_files"
                 ],
                 "required_cogs": {},
                 "required_privileged_intents": null,
-                "requirements": [],
+                "requirements": [
+                    "pillow"
+                ],
                 "rx_added_at": "2025-10-29T13:56:07.000000+00:00",
-                "rx_last_updated_at": "2025-10-30T01:19:29.000000+00:00",
-                "short": "",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
+                "short": "Generate random Trickcal character avatars.",
                 "tags": [],
                 "type": "COG"
             },
@@ -7499,7 +7509,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2023-03-23T19:48:03.000000+00:00",
-                "rx_last_updated_at": "2026-02-16T22:57:44.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Generates a random Watamelon image.",
                 "tags": [
                     "image",
@@ -7528,7 +7538,7 @@
                     "Pillow==9.5.0"
                 ],
                 "rx_added_at": "2023-03-24T14:25:54.000000+00:00",
-                "rx_last_updated_at": "2026-02-14T00:12:38.000000+00:00",
+                "rx_last_updated_at": "2026-12-23T07:59:05.152296+00:00",
                 "short": "Create comics from channel messages",
                 "tags": [],
                 "type": ""
