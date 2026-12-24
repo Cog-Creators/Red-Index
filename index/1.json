@@ -918,7 +918,7 @@
                     "itsdangerous"
                 ],
                 "rx_added_at": "2024-04-07T23:31:44.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-24T20:15:55.585280+00:00",
                 "short": "Interact with your bot through a web Dashboard!",
                 "tags": [
                     "dashboard",
