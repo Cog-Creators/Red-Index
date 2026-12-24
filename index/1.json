@@ -32563,6 +32563,46 @@
                 ],
                 "type": "COG"
             },
+            "imgwelcome": {
+                "author": [
+                    "max"
+                ],
+                "description": "Welcome and goodbye image cards using the member's banner and avatar, with an RGB, random or custom colour ring, 8 fonts, custom text and Components V2 support.",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store any End User Data.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.25",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
+                "optional_privileged_intents": {},
+                "permissions": [
+                    "send_messages",
+                    "attach_files"
+                ],
+                "required_cogs": {},
+                "required_privileged_intents": {
+                    "members": "Needed to know when members join and leave."
+                },
+                "requirements": [
+                    "Pillow"
+                ],
+                "rx_added_at": "2026-12-24T14:39:51.458393+00:00",
+                "rx_last_updated_at": "2026-12-24T14:39:51.458393+00:00",
+                "short": "Welcome and goodbye image cards using the member's banner and avatar, with an RGB, random or custom colour ring, 8 fonts, custom text and Components V2 support",
+                "tags": [
+                    "welcome",
+                    "goodbye",
+                    "leave",
+                    "image",
+                    "card",
+                    "banner"
+                ],
+                "type": "COG"
+            },
             "lockdown": {
                 "author": [
                     "max"

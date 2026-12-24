@@ -10264,6 +10264,14 @@
                 },
                 "last_updated_at": 1797773861.386015
             },
+            "imgwelcome": {
+                "added_at": 1798123191.458393,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "ebd5db18e23c0143ad5ec4494289ca8f68142289d917758e3675f229d1c17409"
+                },
+                "last_updated_at": 1798123191.458393
+            },
             "lockdown": {
                 "added_at": 1715261502.0,
                 "deleted_at": null,
