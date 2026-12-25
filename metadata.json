@@ -12331,9 +12331,9 @@
                 "added_at": 1791495541.949348,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "7d942c4fd1bc8ea70d22f3d2cb5a176c1b6be9fd7b6f7ce9a9bfbca617c3677b"
+                    "sha256": "7dd74db08ef88b2dd0eb73fec4362bf1816024456673601d6c3b9fb6c0c2aa1f"
                 },
-                "last_updated_at": 1798058972.894077
+                "last_updated_at": 1798225342.04184
             },
             "ageofwar": {
                 "added_at": 1791644497.406307,
@@ -12635,9 +12635,9 @@
                 "added_at": 1759008305.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "04dbbc9c60c574121f38b177cd27541d853e32f72f06234a2b01546703060e87"
+                    "sha256": "1e6c1ae6d3f91d12574a3f258abade5b3f7c1932b9882e28d62b8748021927d6"
                 },
-                "last_updated_at": 1791476716.0
+                "last_updated_at": 1798225342.04184
             },
             "miner": {
                 "added_at": 1756175004.0,

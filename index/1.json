@@ -39220,9 +39220,9 @@
                 "author": [
                     "Vertyco"
                 ],
-                "description": "A main menu for multiple Discord Activities within a single bot. ActivityHub turns your bot's one Activity into a main menu: every activity cog you install shows up in it by itself, and players pick what to open. 3rd party cogs add their own activities with one method and a folder of web files, while the hub handles the web server, the Discord login and launching. Snake, Brick Breaker and 2048 come built in, each with a per-server leaderboard. Games can pay players in the bot's currency for their scores, Neopets style, with each server setting the rate, a cap per cash-in and a few cash-ins a day. Server admins choose which activities their server can use, and players pick their own theme and menu order. Needs a public HTTPS address: see the README for setup and DEVELOPERS.md to build your own activity.",
+                "description": "A main menu for multiple Discord Activities within a single bot. ActivityHub turns your bot's one Activity into a main menu: every activity cog you install shows up in it by itself, and players pick what to open. 3rd party cogs add their own activities with one method and a folder of web files, while the hub handles the web server, the Discord login and launching. Snake, Brick Breaker and 2048 come built in, each with a per-server leaderboard. Games can pay players in the bot's currency for their scores, Neopets style, with each server setting the rate, a cap per cash-in and a few cash-ins a day. Server admins choose which activities their server can use, and players pick their own theme and arrange their own menu, with folders. If you turn it on, players can also log in and play from a normal web browser. Needs a public HTTPS address: see the README for setup and DEVELOPERS.md to build your own activity.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores each player's menu look and game order, and their best score in each included game per server. It also logs each game a player opens in the Activity: the server, the game, phone or computer, when it started and how long it lasted. Login sessions are kept in memory only and are lost when the bot restarts.",
+                "end_user_data_statement": "This cog stores each player's menu settings, game order, folders and hidden games, and their best score in each included game per server. It also logs each game a player opens in the Activity: the server, the game, phone or computer, when it started and how long it lasted. Login sessions are kept in memory only and are lost when the bot restarts.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
@@ -39245,7 +39245,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-23T20:49:32.894077+00:00",
+                "rx_last_updated_at": "2026-12-25T19:02:22.041840+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
@@ -40399,14 +40399,14 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "redbot-orm",
+                    "redbot-orm>=1.1.0",
                     "pytz",
                     "pandas",
                     "plotly",
                     "kaleido"
                 ],
                 "rx_added_at": "2025-09-27T21:25:05.000000+00:00",
-                "rx_last_updated_at": "2026-10-08T16:25:16.000000+00:00",
+                "rx_last_updated_at": "2026-12-25T19:02:22.041840+00:00",
                 "short": "Track and visualize server statistics over time.",
                 "tags": [
                     "economy",
