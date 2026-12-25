@@ -15257,7 +15257,7 @@
                     "Pillow>=13.0.0,<14"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-24T00:59:20.659826+00:00",
+                "rx_last_updated_at": "2026-12-25T00:13:38.697621+00:00",
                 "short": "Global Pokemon catching and wild battles",
                 "tags": [
                     "pokemon",
