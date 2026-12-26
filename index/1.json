@@ -421,7 +421,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-04-28T08:33:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play a random match of Acronym game, with Modals!",
                 "tags": [
                     "acronym",
@@ -456,7 +456,7 @@
                     "plotly"
                 ],
                 "rx_added_at": "2024-10-05T12:48:19.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only...",
                 "tags": [
                     "advent",
@@ -491,7 +491,7 @@
                     "TagScript"
                 ],
                 "rx_added_at": "2021-12-01T17:37:50.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to remove all permissions from a person who deletes a channel!",
                 "tags": [
                     "nuke",
@@ -525,7 +525,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-24T11:23:03.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to display the error traceback of a command automatically after the error!",
                 "tags": [
                     "error",
@@ -560,7 +560,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-21T15:32:43.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play the Black Tea game, in multiple languages!",
                 "tags": [
                     "black",
@@ -595,7 +595,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-23T21:33:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play the Bot Says... game, where the bot says something easy to do, and you have to do it to not be eliminated!",
                 "tags": [
                     "bot",
@@ -631,7 +631,7 @@
                     "expr.py"
                 ],
                 "rx_added_at": "2022-02-07T08:30:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to do simple calculations from Discord with buttons!",
                 "tags": [
                     "calculation",
@@ -664,7 +664,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-11-28T09:03:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to delete ALL messages of a channel!",
                 "tags": [
                     "cleanup",
@@ -699,7 +699,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-10-29T16:44:11.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to send the result of a command to another channel!",
                 "tags": [
                     "command",
@@ -733,7 +733,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-04-28T08:47:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin!",
                 "tags": [
                     "code",
@@ -769,7 +769,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-11-26T17:24:44.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to allow a user to execute a command by clicking on a button!",
                 "tags": [
                     "command",
@@ -803,7 +803,7 @@
                     "colorama"
                 ],
                 "rx_added_at": "2023-07-02T13:32:01.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to display the console logs, with buttons and filter options, and to send commands errors in configured channels!",
                 "tags": [
                     "error",
@@ -838,7 +838,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-27T10:08:55.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Revert some actions in servers, from the audit logs!",
                 "tags": [
                     "revert",
@@ -875,7 +875,7 @@
                     "discord-markdown-ast-parser"
                 ],
                 "rx_added_at": "2022-02-09T14:51:19.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to list and display the contents of all sub-functions of `ctx`!",
                 "tags": [
                     "ctx",
@@ -918,7 +918,7 @@
                     "itsdangerous"
                 ],
                 "rx_added_at": "2024-04-07T23:31:44.000000+00:00",
-                "rx_last_updated_at": "2026-12-24T20:15:55.585280+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Interact with your bot through a web Dashboard!",
                 "tags": [
                     "dashboard",
@@ -954,7 +954,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-07-08T10:28:05.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Various development focused utilities!",
                 "tags": [
                     "dev",
@@ -990,7 +990,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-18T16:29:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Various development utilities!",
                 "tags": [
                     "dev",
@@ -1022,7 +1022,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-05-13T19:46:58.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to search an english term/word in the dictionary! Synonyms, antonyms, phonetics (with audio)...",
                 "tags": [
                     "dictionary",
@@ -1056,7 +1056,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-10-12T16:19:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to edit Discord default objects, like guilds, roles, text channels, voice channels, threads and AutoMod!",
                 "tags": [
                     "discord",
@@ -1091,7 +1091,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-03-26T11:24:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to use Discord Modals, forms with graphic interface!",
                 "tags": [
                     "discord",
@@ -1127,7 +1127,7 @@
                     "dateparser"
                 ],
                 "rx_added_at": "2022-06-19T16:56:50.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to search a message on Discord!",
                 "tags": [
                     "search",
@@ -1163,7 +1163,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-07-20T23:32:19.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Track votes on Disurl, assign roles to voters and remind them to vote!",
                 "tags": [
                     "disurl",
@@ -1203,7 +1203,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2023-05-08T13:25:36.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to make pixel arts on Discord!",
                 "tags": [
                     "draw",
@@ -1239,7 +1239,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-09-29T19:31:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to have dropdowns-texts!",
                 "tags": [
                     "dropdown",
@@ -1271,7 +1271,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-21T14:29:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to get a file and replace it from its path from Discord!",
                 "tags": [
                     "file",
@@ -1306,7 +1306,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-22T01:38:26.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Create, send, and store rich embeds, from Red-Web-Dashboard too!",
                 "tags": [
                     "embed",
@@ -1343,7 +1343,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-01-27T21:09:20.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Mix and match emojis to create new ones, from Google's Emoji Kitchen!",
                 "tags": [
                     "emoji",
@@ -1381,7 +1381,7 @@
                     "chat-exporter"
                 ],
                 "rx_added_at": "2022-06-06T13:57:26.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to export all or a part of the messages of a channel in an html file!",
                 "tags": [
                     "export",
@@ -1415,7 +1415,7 @@
                     "pycountry"
                 ],
                 "rx_added_at": "2024-12-24T18:48:54.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Generate random and fake identities, including names, addresses, emails, and phone numbers!",
                 "tags": [
                     "identity",
@@ -1454,7 +1454,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2024-08-04T21:32:51.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play to click on the right button as fast as you can!",
                 "tags": [
                     "fast",
@@ -1494,7 +1494,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-02-12T22:47:35.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources.",
                 "tags": [
                     "dev",
@@ -1538,7 +1538,7 @@
                     "numpy"
                 ],
                 "rx_added_at": "2022-06-06T11:24:25.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to display information about a location based on its address or geographical coordinates!",
                 "tags": [
                     "localisation",
@@ -1571,7 +1571,7 @@
                     "git+https://github.com/WitherredAway/gists.py"
                 ],
                 "rx_added_at": "2023-04-28T08:47:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to create new Gists and edit/delete existing ones!",
                 "tags": [
                     "dev",
@@ -1605,7 +1605,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-09-29T20:08:54.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Recognise the correct candy as fast as you can!",
                 "tags": [
                     "guess",
@@ -1647,7 +1647,7 @@
                     "fonttools"
                 ],
                 "rx_added_at": "2023-07-27T09:47:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
                 "tags": [
                     "stats",
@@ -1685,7 +1685,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-26T18:47:14.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Create a channel at the top of the server to attract self bots/scammers and notify/mute/kick/ban them immediately!",
                 "tags": [
                     "channel",
@@ -1717,7 +1717,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-10-29T16:44:11.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to get the ip address of the bot's host machine!",
                 "tags": [
                     "ip",
@@ -1754,7 +1754,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-18T10:47:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Get a leaderboard of Karuta drops in your server!",
                 "tags": [
                     "karuta",
@@ -1789,7 +1789,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-07-22T21:24:07.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Track donations, subscriptions and shop orders on Ko-fi!",
                 "tags": [
                     "kofi",
@@ -1829,7 +1829,7 @@
                     "plotly"
                 ],
                 "rx_added_at": "2025-08-18T11:40:16.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Check the last mentions you received easily and get your or server statistics!",
                 "tags": [
                     "mentions",
@@ -1863,7 +1863,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-21T12:36:07.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Quote any Discord message from its link!",
                 "tags": [
                     "quote",
@@ -1908,7 +1908,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-06-20T15:46:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to lint a code from Discord, with Flake8, PyLint, MyPy, Bandit, Black, Isort, Yapf, AutoFlake8, PyRight and Ruff!",
                 "tags": [
                     "dev",
@@ -1941,7 +1941,7 @@
                     "chat-exporter"
                 ],
                 "rx_added_at": "2025-01-03T23:25:24.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play the Mafia game, with many roles (Mafia/Villagers/Neutral), modes (including Random and Custom), anomalies...!",
                 "tags": [
                     "game",
@@ -1982,7 +1982,7 @@
                     "lxml"
                 ],
                 "rx_added_at": "2022-05-01T09:47:42.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "This cog will only work on x server and therefore cannot be used by the general public!",
                 "tags": [],
                 "type": ""
@@ -2010,7 +2010,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-18T18:06:58.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to allow a member to choose custom prefixes, just for them!",
                 "tags": [
                     "prefix",
@@ -2045,7 +2045,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-03-15T17:05:54.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play the Memory game, with buttons, leaderboard and Red bank!",
                 "tags": [
                     "memory",
@@ -2078,7 +2078,7 @@
                     "mcstatus>=9.3.1"
                 ],
                 "rx_added_at": "2023-05-09T17:50:00.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server!",
                 "tags": [
                     "minecraft",
@@ -2115,7 +2115,7 @@
                     "one-piece-wanted-poster"
                 ],
                 "rx_added_at": "2025-04-29T21:27:37.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Give One Piece's bounties to your members, based on their time in the server, their level and their roles, then generate their wanted posters, and also welcome them when they join!",
                 "tags": [
                     "one",
@@ -2157,7 +2157,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2025-04-20T17:28:31.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Guess One Piece characters from their characteristics, their devil fruit, or their blurry wanted poster!",
                 "tags": [
                     "one",
@@ -2192,7 +2192,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-08-25T15:07:54.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Only allow users to execute specific commands or commands from specific cogs, on specific servers! If nothing is set in a server, all cogs/commands are permitted.",
                 "tags": [
                     "only",
@@ -2227,7 +2227,7 @@
                     "password-strength"
                 ],
                 "rx_added_at": "2024-12-23T19:32:58.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Generate random and possibly easier to remember passwords with specific requirements!",
                 "tags": [
                     "passwords",
@@ -2265,7 +2265,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2024-08-13T19:07:37.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Make the bot react to messages with your mention, reply, your user ID or a custom trigger, based on roles perks!",
                 "tags": [
                     "personal",
@@ -2310,7 +2310,7 @@
                     "kaleido"
                 ],
                 "rx_added_at": "2023-10-31T22:46:32.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
                 "tags": [
                     "presence",
@@ -2346,7 +2346,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-07-20T13:41:37.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Check the reach of ping roles in specific channels and find the closest ping roles for the number of members you want to ping!",
                 "tags": [
                     "reach",
@@ -2383,7 +2383,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-02-16T15:32:56.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to allow a user to execute a command by clicking on a reaction!",
                 "tags": [
                     "react",
@@ -2417,7 +2417,7 @@
                     "lxml"
                 ],
                 "rx_added_at": "2023-05-11T21:19:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to search and show a cooking recipe!",
                 "tags": [
                     "recipe",
@@ -2457,7 +2457,7 @@
                     "recurrent"
                 ],
                 "rx_added_at": "2023-05-28T19:16:53.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands scheduler, say scheduler... With 'Me Too', snooze and buttons.",
                 "tags": [
                     "remind",
@@ -2496,7 +2496,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-02-24T14:46:20.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to have roles-buttons!",
                 "tags": [
                     "role",
@@ -2531,7 +2531,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2024-07-28T13:09:30.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play a match of Rollout game, with buttons!",
                 "tags": [
                     "rollout",
@@ -2565,7 +2565,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2024-09-06T19:21:40.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Ping a role when a rumble starts, and let members subscribe or unsubscribe from the notifications!",
                 "tags": [
                     "rumble",
@@ -2601,7 +2601,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-18T16:33:27.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Allow Rumble Royale players to check easily if they are alive or not and ping the host when a Rumble Royale ends!",
                 "tags": [
                     "rumble",
@@ -2638,7 +2638,7 @@
                     "fuzzywuzzy"
                 ],
                 "rx_added_at": "2023-03-05T19:20:21.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to compile and run codes in some languages!",
                 "tags": [
                     "dev",
@@ -2670,7 +2670,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-05-23T21:33:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play the Russian Roulette game!",
                 "tags": [
                     "russian",
@@ -2719,7 +2719,7 @@
                     "imagehash"
                 ],
                 "rx_added_at": "2025-06-08T21:08:48.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
                 "tags": [
                     "security",
@@ -2756,7 +2756,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-08-05T12:11:38.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to check when a member/role/channel/category/user/guild was last active!",
                 "tags": [
                     "seen",
@@ -2791,7 +2791,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-06-19T22:11:20.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Track and give roles to supporters, members using the server tag or having a server invite link in their status!",
                 "tags": [
                     "server",
@@ -2826,7 +2826,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-01-01T13:46:17.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to sanction members, with buttons!",
                 "tags": [
                     "sanction",
@@ -2863,7 +2863,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-22T18:46:33.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Bulk sniping deleted and edited messages, for moderation purpose!",
                 "tags": [
                     "snipe",
@@ -2897,7 +2897,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-06-04T13:05:26.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to play a match of SplitOrSteal game!",
                 "tags": [
                     "split",
@@ -2931,7 +2931,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2022-02-13T19:31:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to allow bot owners to be normal users in terms of permissions!",
                 "tags": [
                     "sudo",
@@ -2965,7 +2965,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2025-07-14T16:43:52.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Manage teams with captains, vice captains and members, and points, leaderboard and contributor leaderboard!",
                 "tags": [
                     "team",
@@ -3002,7 +3002,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-07-14T09:46:55.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to assign temporary roles to users, expiring after a set duration!",
                 "tags": [
                     "roles",
@@ -3041,7 +3041,7 @@
                     "chat-exporter"
                 ],
                 "rx_added_at": "2024-11-04T20:09:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Configure and manage a tickets system for your server!",
                 "tags": [
                     "tickets",
@@ -3081,7 +3081,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-01-29T14:46:35.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to manage a Tickets system!",
                 "tags": [
                     "tickets",
@@ -3116,7 +3116,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2021-11-20T09:36:33.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to transfer messages from a channel to another channel, with many options!",
                 "tags": [
                     "transfer",
@@ -3152,7 +3152,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-07-17T22:06:09.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to have url-buttons!",
                 "tags": [
                     "url",
@@ -3183,7 +3183,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-14T13:04:29.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "A cog to display permissions for roles and members, at guild level or in a specified channel!",
                 "tags": [
                     "permissions",
@@ -3220,7 +3220,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-10-23T12:41:18.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Various webhook commands to create and send messages along webhooks!",
                 "tags": [
                     "webhook",
@@ -3254,7 +3254,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2025-03-15T16:10:21.000000+00:00",
-                "rx_last_updated_at": "2026-12-21T20:27:55.320520+00:00",
+                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
                 "short": "Play a match of Wordle game, in multiple languages and lengths!",
                 "tags": [
                     "wordle",
