@@ -24478,15 +24478,18 @@
                 ],
                 "description": "Advanced tools for iNaturalist Discord communities.",
                 "disabled": false,
-                "end_user_data_statement": "This cog stores user ids linked to corresponding external API user ids for the purpose of fetching their information from the API, and user preferences for the cog.",
+                "end_user_data_statement": "This cog stores user ids linked to corresponding external API user ids for the purpose of fetching their information from the API, and user preferences for the cog. It requests two optional privileged intents: Guild Members, used to check whether users recorded in the cog's configuration are still members of the server and to show their status in user lists, and Message Content, used by the optional autoobs and dot_taxon listeners to read message text for iNaturalist links and taxonomy mentions. Nothing from either intent is stored beyond the user ids and preferences described here, and the cog works without them with those features unavailable.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.24",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "members": "The bot checks whether the Discord users recorded in its configuration are still members of this server, so it can show their current membership status in user lists. Without this intent the rest of the cog still works, but membership status is unavailable.",
+                    "message_content": "The bot reads message text for iNaturalist observation and taxon links or mentions so it can reply with details, powering the optional autoobs and dot_taxon listener features. Without this intent the rest of the cog still works, but those listeners stay inactive."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "Red-DiscordBot>=3.5.24,<3.6",
                     "dronefly-discord==0.2.4.dev4",
@@ -24497,7 +24500,7 @@
                     "filelock>=3.13.3"
                 ],
                 "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
-                "rx_last_updated_at": "2026-12-27T15:30:50.931345+00:00",
+                "rx_last_updated_at": "2026-12-27T16:24:44.241880+00:00",
                 "short": "iNaturalist for Discord",
                 "tags": [
                     "inaturalist",
