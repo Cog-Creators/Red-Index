@@ -24431,6 +24431,84 @@
         },
         "short": "Cogs by ThinkAdrian inspired by many."
     },
+    "https://github.com/dronefly-garden/dronefly@legacy-0.6": {
+        "author": [
+            "SyntheticBee"
+        ],
+        "description": "Red V3 Cogs for naturalists by SyntheticBee",
+        "name": "dronefly",
+        "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
+        "rx_approved_at": "2026-12-27T15:30:50.931345+00:00",
+        "rx_branch": "legacy-0.6",
+        "rx_category": "approved",
+        "rx_cogs": {
+            "ebirdcog": {
+                "author": [
+                    "SyntheticBee"
+                ],
+                "description": "Commands using the eBird API 2.0 (https://api.ebird.org/v2).",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store end user data.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.4.1",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "ebird-api"
+                ],
+                "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
+                "rx_last_updated_at": "2026-12-27T15:30:50.931345+00:00",
+                "short": "Commands using the eBird API 2.0.",
+                "tags": [
+                    "ebird",
+                    "bird",
+                    "birder",
+                    "naturalist",
+                    "nature"
+                ],
+                "type": ""
+            },
+            "inatcog": {
+                "author": [
+                    "SyntheticBee"
+                ],
+                "description": "Advanced tools for iNaturalist Discord communities.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores user ids linked to corresponding external API user ids for the purpose of fetching their information from the API, and user preferences for the cog.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.24",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "Red-DiscordBot>=3.5.24,<3.6",
+                    "dronefly-discord==0.2.4.dev4",
+                    "dronefly-miner>=0.2.1.dev1",
+                    "timeago>=1.0.15,<2.0.0",
+                    "aiolimiter>=1.0.0,<2.0.0",
+                    "aiohttp-retry>=2.4.5,<3.0.0",
+                    "filelock>=3.13.3"
+                ],
+                "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
+                "rx_last_updated_at": "2026-12-27T15:30:50.931345+00:00",
+                "short": "iNaturalist for Discord",
+                "tags": [
+                    "inaturalist",
+                    "naturalist",
+                    "nature"
+                ],
+                "type": ""
+            }
+        },
+        "short": "Red V3 Cogs for naturalists by SyntheticBee"
+    },
     "https://github.com/dualmoon/Cogs.v3": {
         "author": [
             "luna"
@@ -37493,87 +37571,6 @@
             }
         },
         "short": "General cogs."
-    },
-    "https://github.com/synrg/dronefly": {
-        "author": [
-            "SyntheticBee"
-        ],
-        "description": "Red V3 Cogs for naturalists by SyntheticBee",
-        "name": "dronefly",
-        "rx_added_at": "2020-04-04T08:08:50.936000+00:00",
-        "rx_approved_at": "2020-04-04T08:08:50.936000+00:00",
-        "rx_branch": "",
-        "rx_category": "approved",
-        "rx_cogs": {
-            "ebirdcog": {
-                "author": [
-                    "SyntheticBee"
-                ],
-                "description": "Commands using the eBird API 2.0 (https://api.ebird.org/v2).",
-                "disabled": false,
-                "end_user_data_statement": "This cog does not store end user data.",
-                "hidden": false,
-                "max_bot_version": "",
-                "min_bot_version": "3.4.1",
-                "min_python_version": "",
-                "optional_privileged_intents": null,
-                "permissions": [],
-                "required_cogs": {},
-                "required_privileged_intents": null,
-                "requirements": [
-                    "ebird-api"
-                ],
-                "rx_added_at": "2019-09-01T19:55:10.000000+00:00",
-                "rx_last_updated_at": "2026-12-27T09:25:53.697769+00:00",
-                "short": "Commands using the eBird API 2.0.",
-                "tags": [
-                    "ebird",
-                    "bird",
-                    "birder",
-                    "naturalist",
-                    "nature"
-                ],
-                "type": ""
-            },
-            "inatcog": {
-                "author": [
-                    "SyntheticBee"
-                ],
-                "description": "Advanced tools for iNaturalist Discord communities.",
-                "disabled": false,
-                "end_user_data_statement": "This cog stores user ids linked to corresponding external API user ids for the purpose of fetching their information from the API, and user preferences for the cog. It requests two optional privileged intents: Guild Members, used to check whether users recorded in the cog's configuration are still members of the server and to show their status in participant lists, and Message Content, used by the optional autoobs and dot_taxon listeners to read message text for iNaturalist links and taxonomy mentions. Nothing from either intent is stored beyond the user ids and preferences described here, and the cog works without them with those features unavailable.",
-                "hidden": false,
-                "max_bot_version": "",
-                "min_bot_version": "3.5.26",
-                "min_python_version": "",
-                "optional_privileged_intents": {
-                    "members": "The bot checks whether the Discord users recorded in its configuration are still members of this server, so it can show their current membership status in participant and member lists. Without this intent the rest of the cog still works, but membership status is unavailable.",
-                    "message_content": "The bot reads message text for iNaturalist observation and taxon links or mentions so it can reply with details, powering the optional autoobs and dot_taxon listener features. Without this intent the rest of the cog still works, but those listeners stay inactive."
-                },
-                "permissions": [],
-                "required_cogs": {},
-                "required_privileged_intents": {},
-                "requirements": [
-                    "Red-DiscordBot>=3.5.26,<4",
-                    "dronefly-discord==0.7.0.dev1",
-                    "dronefly-miner>=0.7.0.dev1",
-                    "filelock>=4.3.2,<5",
-                    "timeago>=1.0.15,<2",
-                    "aiolimiter>=1.0.0,<2",
-                    "aiohttp-retry>=2.4.5,<3"
-                ],
-                "rx_added_at": "2019-09-18T20:17:10.000000+00:00",
-                "rx_last_updated_at": "2026-12-27T09:25:53.697769+00:00",
-                "short": "iNaturalist for Discord",
-                "tags": [
-                    "inaturalist",
-                    "naturalist",
-                    "nature"
-                ],
-                "type": ""
-            }
-        },
-        "short": "Red V3 Cogs for naturalists by SyntheticBee"
     },
     "https://github.com/thedataleek/eris-cogs": {
         "author": [

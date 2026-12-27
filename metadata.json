@@ -7441,6 +7441,29 @@
         },
         "deleted_at": null
     },
+    "https://github.com/dronefly-garden/dronefly@legacy-0.6": {
+        "added_at": 1798385450.931345,
+        "approved_at": 1798385450.931345,
+        "cogs": {
+            "ebirdcog": {
+                "added_at": 1798385450.931345,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "736c2daf4ad6240184e7514cb85de7a7a27e81887099f239040905605e3a63db"
+                },
+                "last_updated_at": 1798385450.931345
+            },
+            "inatcog": {
+                "added_at": 1798385450.931345,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "01f50c419c4f6382d66ff1f4e29a50fe096350c3de331eb27e7f7b752edbb62a"
+                },
+                "last_updated_at": 1798385450.931345
+            }
+        },
+        "deleted_at": null
+    },
     "https://github.com/dualmoon/Cogs.v3": {
         "added_at": 1549058625.302,
         "approved_at": 1549058625.302,
@@ -11756,7 +11779,7 @@
         "cogs": {
             "ebirdcog": {
                 "added_at": 1567367710.0,
-                "deleted_at": null,
+                "deleted_at": 1798385450.931345,
                 "hashes": {
                     "sha256": "a01b14c890ea38440d7615c564dd49456b34250734d4bbb33286d2cfa4a93b3e"
                 },
@@ -11764,14 +11787,14 @@
             },
             "inatcog": {
                 "added_at": 1568837830.0,
-                "deleted_at": null,
+                "deleted_at": 1798385450.931345,
                 "hashes": {
                     "sha256": "b2a67fb3366926b369e9d764d20f2f38f76610b957f76e1f655321ac480cc1cc"
                 },
                 "last_updated_at": 1798363553.697769
             }
         },
-        "deleted_at": null
+        "deleted_at": 1798385450.931345
     },
     "https://github.com/thedataleek/eris-cogs": {
         "added_at": 1618957583.0,
