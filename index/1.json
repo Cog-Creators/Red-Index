@@ -346,6 +346,46 @@
         },
         "short": "Various cogs for Red, by cswimr"
     },
+    "https://codeberg.org/jakjakob/jak-cogs": {
+        "author": [
+            "jakjakob"
+        ],
+        "description": "Various cogs made by Jakob for the discord.red Discord bot",
+        "name": "jak-cogs",
+        "rx_added_at": "2024-07-24T22:21:41.000000+00:00",
+        "rx_approved_at": null,
+        "rx_branch": "",
+        "rx_category": "unapproved",
+        "rx_cogs": {
+            "songshare": {
+                "author": [
+                    "jakjakob"
+                ],
+                "description": "Easily share music thanks to universally translated links",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store any end user data, but remember that it interacts with the Songlink API.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.3",
+                "min_python_version": 3.8,
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2024-07-24T22:27:43.000000+00:00",
+                "rx_last_updated_at": "2024-07-24T16:28:18.000000+00:00",
+                "short": "Share music with every music service",
+                "tags": [
+                    "music",
+                    "songlink",
+                    "odesli"
+                ],
+                "type": ""
+            }
+        },
+        "short": "Jakob's cogs for discord.red"
+    },
     "https://github.com/AAA3A-AAA3A/AAA3A-cogs": {
         "author": [
             "AAA3A"
@@ -381,7 +421,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-04-28T08:33:47.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "Play a random match of Acronym game, with Modals!",
                 "tags": [
                     "acronym",
@@ -693,7 +733,7 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git"
                 ],
                 "rx_added_at": "2023-04-28T08:47:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to send code content from a GitHub/Gist/GitLab/BitBucket/Pastebin/Hastebin!",
                 "tags": [
                     "code",
@@ -835,7 +875,7 @@
                     "discord-markdown-ast-parser"
                 ],
                 "rx_added_at": "2022-02-09T14:51:19.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to list and display the contents of all sub-functions of `ctx`!",
                 "tags": [
                     "ctx",
@@ -1016,7 +1056,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2022-10-12T16:19:28.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to edit Discord default objects, like guilds, roles, text channels, voice channels, threads and AutoMod!",
                 "tags": [
                     "discord",
@@ -1087,7 +1127,7 @@
                     "dateparser"
                 ],
                 "rx_added_at": "2022-06-19T16:56:50.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to search a message on Discord!",
                 "tags": [
                     "search",
@@ -1163,7 +1203,7 @@
                     "emoji"
                 ],
                 "rx_added_at": "2023-05-08T13:25:36.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to make pixel arts on Discord!",
                 "tags": [
                     "draw",
@@ -1454,7 +1494,7 @@
                     "prettytable"
                 ],
                 "rx_added_at": "2023-02-12T22:47:35.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to get and display some documentations in Discord! Use `[p]listsources` to get a list of all the available sources.",
                 "tags": [
                     "dev",
@@ -1607,7 +1647,7 @@
                     "fonttools"
                 ],
                 "rx_added_at": "2023-07-27T09:47:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
                 "tags": [
                     "stats",
@@ -1789,7 +1829,7 @@
                     "plotly"
                 ],
                 "rx_added_at": "2025-08-18T11:40:16.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "Check the last mentions you received easily and get your or server statistics!",
                 "tags": [
                     "mentions",
@@ -2038,7 +2078,7 @@
                     "mcstatus>=9.3.1"
                 ],
                 "rx_added_at": "2023-05-09T17:50:00.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to display information about Minecraft Java users and servers, and notify for each change of a server!",
                 "tags": [
                     "minecraft",
@@ -2377,7 +2417,7 @@
                     "lxml"
                 ],
                 "rx_added_at": "2023-05-11T21:19:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to search and show a cooking recipe!",
                 "tags": [
                     "recipe",
@@ -2598,7 +2638,7 @@
                     "fuzzywuzzy"
                 ],
                 "rx_added_at": "2023-03-05T19:20:21.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "A cog to compile and run codes in some languages!",
                 "tags": [
                     "dev",
@@ -2679,7 +2719,7 @@
                     "imagehash"
                 ],
                 "rx_added_at": "2025-06-08T21:08:48.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
                 "tags": [
                     "security",
@@ -24393,9 +24433,9 @@
     },
     "https://github.com/dronefly-garden/dronefly@legacy-0.6": {
         "author": [
-            "SyntheticBee"
+            "Dronefly Project team"
         ],
-        "description": "Red V3 Cogs for naturalists by SyntheticBee",
+        "description": "Dronefly Project cogs for iNaturalist and eBird on Discord.",
         "name": "dronefly",
         "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
         "rx_approved_at": "2026-12-27T15:30:50.931345+00:00",
@@ -24404,7 +24444,7 @@
         "rx_cogs": {
             "ebirdcog": {
                 "author": [
-                    "SyntheticBee"
+                    "Dronefly Project team"
                 ],
                 "description": "Commands using the eBird API 2.0 (https://api.ebird.org/v2).",
                 "disabled": false,
@@ -24421,7 +24461,7 @@
                     "ebird-api"
                 ],
                 "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
-                "rx_last_updated_at": "2026-12-27T15:30:50.931345+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "Commands using the eBird API 2.0.",
                 "tags": [
                     "ebird",
@@ -24434,7 +24474,7 @@
             },
             "inatcog": {
                 "author": [
-                    "SyntheticBee"
+                    "Dronefly Project team"
                 ],
                 "description": "Advanced tools for iNaturalist Discord communities.",
                 "disabled": false,
@@ -24460,7 +24500,7 @@
                     "filelock>=3.13.3"
                 ],
                 "rx_added_at": "2026-12-27T15:30:50.931345+00:00",
-                "rx_last_updated_at": "2026-12-27T16:24:44.241880+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "iNaturalist for Discord",
                 "tags": [
                     "inaturalist",
@@ -24470,7 +24510,7 @@
                 "type": ""
             }
         },
-        "short": "Red V3 Cogs for naturalists by SyntheticBee"
+        "short": "iNaturalist and eBird cogs for Discord"
     },
     "https://github.com/dualmoon/Cogs.v3": {
         "author": [
@@ -35280,7 +35320,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2025-12-19T03:53:54.000000+00:00",
-                "rx_last_updated_at": "2026-09-21T13:15:26.000000+00:00",
+                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
                 "short": "Create and manage party signups",
                 "tags": [
                     "party",
