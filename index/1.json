@@ -22345,7 +22345,7 @@
         "author": [
             "cens0r3d"
         ],
-        "description": "Red-DiscordBot cogs by cens0r3d: vcstatus keeps voice channel statuses in sync with member counts, micwatch moves members who leave their microphone open for too long, kickalerts posts Kick.com livestream announcements, voicesay sends audio attachments as native Discord voice messages, naminter enumerates usernames across 700+ sites with the WhatsMyName dataset, osint answers passive questions about IPs, domains, ASN, URLs and files from key-free public sources, idlerpg turns a server into an idle RPG in the spirit of idlerpg.net, discogs searches releases, artists and labels, bandcamp searches releases, tracks, artists and lyrics with a tracklist view and an optional link preview, and dbd answers Dead by Daylight questions about killers, survivors, perks, items, offerings and maps, psychonaut answers dosage, duration, effect and interaction questions from PsychonautWiki, and quoter turns a message into a quote card - gradient with an avatar ring, or the wide split layout with a photo and a text panel - with optional watermark. sherlockosint is an archived fork of an uncredited cog that looks a username up across the site list of the Sherlock project, and twitterfixer is an archived fork of tombly's deleted cog that turns Twitter and X links into vxtwitter embeds with ffmpeg-re-encoded media, diskinfo reports the bot host's disk usage as an embed with an optional PNG chart, and autoplayguard restarts a 24/7 autoplay channel after Red's Audio cog closed the player because of repeated track errors.",
+        "description": "Red-DiscordBot cogs by cens0r3d: vcstatus keeps voice channel statuses in sync with member counts, micwatch moves members who leave their microphone open for too long, kickalerts posts Kick.com livestream announcements, voicesay sends audio attachments as native Discord voice messages, naminter enumerates usernames across 700+ sites with the WhatsMyName dataset, osint answers passive questions about IPs, domains, ASN, URLs and files from key-free public sources, idlerpg turns a server into an idle RPG in the spirit of idlerpg.net, discogs searches releases, artists and labels, bandcamp searches releases, tracks, artists and lyrics with a tracklist view and an optional link preview, and dbd answers Dead by Daylight questions about killers, survivors, perks, items, offerings and maps, psychonaut answers dosage, duration, effect and interaction questions from PsychonautWiki, and quoter turns a message into a quote card - gradient with an avatar ring, or the wide split layout with a photo and a text panel - with optional watermark. sherlockosint is an archived fork of an uncredited cog that looks a username up across the site list of the Sherlock project, and twitterfixer is an archived fork of tombly's deleted cog that turns Twitter and X links into vxtwitter embeds with ffmpeg-re-encoded media, diskinfo reports the bot host's disk usage as an embed with an optional PNG chart, and autoplayguard restarts a 24/7 autoplay channel after Red's Audio cog closed the player because of repeated track errors, stealsticker grabs stickers, images and custom emojis from messages and uploads them as server stickers and emojis.",
         "name": "freak-cogs",
         "rx_added_at": "2026-10-20T06:37:25.867224+00:00",
         "rx_approved_at": null,
@@ -22975,6 +22975,42 @@
                 ],
                 "type": "COG"
             },
+            "stealsticker": {
+                "author": [
+                    "cens0r3d"
+                ],
+                "description": "Reply to a message with `[p]stealsticker` (alias `[p]ss`) to grab whatever is on it: a sticker becomes a server sticker, an image becomes a server sticker, a custom emoji becomes a server emoji. Messages with several candidates get a select menu. `[p]ss sticker` and `[p]ss emoji` force the result type, a message link or id reaches other channels, pasted custom emoji markup works directly, and text after the source becomes the name. Images are scaled to Discord's limits with Pillow - 320x320 PNG/APNG/GIF up to 512 KiB for stickers, 128x128 PNG/GIF up to 256 KiB for emojis - animations are kept, trimmed to five seconds or dropped to a still frame when they do not fit. `[p]ss list` shows the server's stickers and emojis with the free slots, `[p]ss settings access` limits the commands to Manage Server or Expressions holders.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores no user data. It keeps a single per-guild setting (who may use the commands) in Red's Config.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.0",
+                "min_python_version": [
+                    3,
+                    9,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [
+                    "embed_links"
+                ],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "pillow>=10.0"
+                ],
+                "rx_added_at": "2026-12-29T16:40:16.539701+00:00",
+                "rx_last_updated_at": "2026-12-29T16:40:16.539701+00:00",
+                "short": "Steal stickers, images and custom emojis from messages into this server.",
+                "tags": [
+                    "stickers",
+                    "emojis",
+                    "expressions",
+                    "utility",
+                    "server"
+                ],
+                "type": "COG"
+            },
             "tiktokwatch": {
                 "author": [
                     "cens0r3d"
@@ -23133,7 +23169,7 @@
                 "type": ""
             }
         },
-        "short": "Red-DiscordBot cogs: voice status, mic watch, stream alerts, voice messages, username OSINT, passive OSINT, an idle RPG, a Discogs browser, a Bandcamp browser, Dead by Daylight info, a PsychonautWiki substance reference and a quote-card generator, plus an archived fork of a Sherlock username search and a fork of the deleted TwitterFixer embed cog, a disk usage report for the bot's host"
+        "short": "Red-DiscordBot cogs: voice status, mic watch, stream alerts, voice messages, username OSINT, passive OSINT, an idle RPG, a Discogs browser, a Bandcamp browser, Dead by Daylight info, a PsychonautWiki substance reference and a quote-card generator, plus an archived fork of a Sherlock username search and a fork of the deleted TwitterFixer embed cog, a disk usage report for the bot's host, and a sticker and emoji stealer"
     },
     "https://github.com/codzombies/Codz-Cogs": {
         "author": [
