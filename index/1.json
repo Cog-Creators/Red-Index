@@ -13728,7 +13728,7 @@
                     "python-dateutil"
                 ],
                 "rx_added_at": "2019-01-21T15:03:59.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-29T01:16:06.688006+00:00",
                 "short": "Look up articles on Wikipedia.",
                 "tags": [
                     "information",
@@ -41455,17 +41455,27 @@
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
-                "min_python_version": "",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
                 "optional_privileged_intents": null,
-                "permissions": [],
+                "permissions": [
+                    "embed_links"
+                ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "members": "Needed to read members' activities.",
+                    "message_content": "Needed for pagified lyrics.",
+                    "presences": "Needed to see what members are playing on Spotify."
+                },
                 "requirements": [
                     "reactionmenu>=3.0.0",
                     "lyricsgenius"
                 ],
                 "rx_added_at": "2024-09-10T04:10:18.000000+00:00",
-                "rx_last_updated_at": "2026-03-31T01:20:28.000000+00:00",
+                "rx_last_updated_at": "2026-12-29T01:16:06.688006+00:00",
                 "short": "Spotify commands.",
                 "tags": [
                     "spotify",
