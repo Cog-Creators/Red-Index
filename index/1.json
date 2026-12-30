@@ -25971,6 +25971,30 @@
         "rx_branch": "",
         "rx_category": "unapproved",
         "rx_cogs": {
+            "avatareffects": {
+                "author": [],
+                "description": "Avatar image and animation commands migrated from InstantCommands.",
+                "disabled": false,
+                "end_user_data_statement": "This cog processes member avatars in memory and does not store them.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "Pillow==12.3.0",
+                    "numpy==1.25.2",
+                    "scipy==1.11.1"
+                ],
+                "rx_added_at": "2026-12-30T22:57:35.622467+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
+                "short": "Apply image effects to member avatars.",
+                "tags": [],
+                "type": ""
+            },
             "betterreports": {
                 "author": [
                     "RedBot development team",
@@ -25985,11 +26009,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Send reports to server administrators.",
                 "tags": [
                     "administration",
@@ -26010,14 +26036,15 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [
-                    "aiohttp",
                     "bs4"
                 ],
                 "rx_added_at": "2022-02-11T19:19:57.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [],
                 "type": ""
@@ -26026,9 +26053,9 @@
                 "author": [
                     "wire"
                 ],
-                "description": "TODO",
+                "description": "Log command names and outcomes through Red's logger.",
                 "disabled": false,
-                "end_user_data_statement": "",
+                "end_user_data_statement": "This cog stores no command input or invoker data.",
                 "hidden": false,
                 "max_bot_version": "",
                 "min_bot_version": "",
@@ -26039,8 +26066,8 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2025-02-24T05:10:09.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
-                "short": "TODO",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
+                "short": "Record command outcomes and latency.",
                 "tags": [],
                 "type": ""
             },
@@ -26061,11 +26088,9 @@
                     "goonutils": "https://github.com/goonstation/gooncogs"
                 },
                 "required_privileged_intents": null,
-                "requirements": [
-                    "aiohttp"
-                ],
+                "requirements": [],
                 "rx_added_at": "2022-03-16T15:05:15.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [],
                 "type": ""
@@ -26089,7 +26114,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Lets administrators create and edit posts via the bot.",
                 "tags": [
                     "administration"
@@ -26113,9 +26138,11 @@
                     "goonutils": "https://github.com/goonstation/gooncogs"
                 },
                 "required_privileged_intents": null,
-                "requirements": [],
+                "requirements": [
+                    "aiohttp"
+                ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Keeps track of used emoji and lets people use them using a slash command.",
                 "tags": [
                     "emoji"
@@ -26143,7 +26170,7 @@
                     "aiofiles"
                 ],
                 "rx_added_at": "2021-09-30T11:22:43.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "library",
@@ -26169,7 +26196,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-10-10T22:02:50.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "github"
@@ -26198,7 +26225,7 @@
                     "requests"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Various GitHub-related useful things. TODO better description.",
                 "tags": [
                     "git",
@@ -26219,11 +26246,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-28T13:30:12.000000+00:00",
-                "rx_last_updated_at": "2026-09-12T18:29:34.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Let people give points to each other.",
                 "tags": [
                     "fun",
@@ -26244,11 +26273,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2022-11-08T19:32:38.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "ss13",
@@ -26277,7 +26308,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2022-02-18T23:04:32.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [],
                 "type": ""
@@ -26300,14 +26331,13 @@
                 },
                 "required_privileged_intents": null,
                 "requirements": [
-                    "githubpy",
-                    "requests",
+                    "pygithub",
                     "pillow",
                     "aiohttp",
                     "cairosvg"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Misc/fun stuff for Goonstation servers.",
                 "tags": [
                     "fun",
@@ -26334,7 +26364,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-12T18:28:50.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Cog to store list of Goonstation servers and query their status.",
                 "tags": [
                     "ss13",
@@ -26359,7 +26389,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-09-03T18:04:18.577372+00:00",
-                "rx_last_updated_at": "2026-09-03T18:04:18.577372+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Shared utilities for Goonstation cogs.",
                 "tags": [
                     "library"
@@ -26383,12 +26413,34 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2024-04-13T16:36:54.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Lets people use commands in-line in messages using [command].",
                 "tags": [
                     "qol",
                     "commands"
                 ],
+                "type": ""
+            },
+            "instantutilities": {
+                "author": [],
+                "description": "Community responses, rules, random member pings, and the owner-only dev toggle.",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store user data.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "",
+                "min_python_version": "",
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2026-12-30T22:57:35.622467+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
+                "short": "Community and operator commands migrated from InstantCommands.",
+                "tags": [],
                 "type": ""
             },
             "ipinfo": {
@@ -26410,7 +26462,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2022-02-11T22:03:01.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [],
                 "type": ""
@@ -26419,7 +26471,7 @@
                 "author": [
                     "pali (pali#0439)"
                 ],
-                "description": "",
+                "description": "Commands that let people list threads they have access to.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store user data",
                 "hidden": false,
@@ -26432,9 +26484,9 @@
                     "goonutils": "https://github.com/goonstation/gooncogs"
                 },
                 "required_privileged_intents": null,
-                "requirements": "Commands that let people list threads they have access to.",
+                "requirements": [],
                 "rx_added_at": "2023-05-08T23:23:07.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Commands that let people list threads they have access to",
                 "tags": [
                     "threads"
@@ -26460,7 +26512,7 @@
                     "yt_dlp"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Sends a warning message when a video is too loud.",
                 "tags": [
                     "video"
@@ -26484,7 +26536,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2022-02-19T20:26:38.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "",
                 "tags": [],
                 "type": ""
@@ -26509,7 +26561,7 @@
                     "markdownify"
                 ],
                 "rx_added_at": "2021-10-11T22:26:45.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "forum"
@@ -26533,7 +26585,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-30T18:31:04.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "ss13",
@@ -26558,7 +26610,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2023-05-08T10:36:35.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Deletes invite messages from roleless users.",
                 "tags": [
                     "administration"
@@ -26578,14 +26630,16 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [
                     "aiohttp",
                     "bs4"
                 ],
                 "rx_added_at": "2022-01-07T19:31:52.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "forum"
@@ -26609,7 +26663,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Cog that lets you set some pins to be always on top of the pin list.",
                 "tags": [
                     "pins"
@@ -26629,11 +26683,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Role management for Goonstation server.",
                 "tags": [
                     "administration",
@@ -26654,11 +26710,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Lets people set reminders for when a next Goonstation round is starting.",
                 "tags": [
                     "ss13",
@@ -26679,11 +26737,13 @@
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
-                "required_cogs": {},
+                "required_cogs": {
+                    "goonutils": "https://github.com/goonstation/gooncogs"
+                },
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2025-02-11T14:30:49.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [],
                 "type": ""
@@ -26707,7 +26767,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-30T11:22:43.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "ss13",
@@ -26732,11 +26792,9 @@
                     "goonutils": "https://github.com/goonstation/gooncogs"
                 },
                 "required_privileged_intents": null,
-                "requirements": [
-                    "yt-dlp"
-                ],
+                "requirements": [],
                 "rx_added_at": "2021-09-30T11:22:43.000000+00:00",
-                "rx_last_updated_at": "2026-09-12T18:28:50.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "TODO",
                 "tags": [
                     "ss13",
@@ -26761,7 +26819,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-11-09T20:04:17.000000+00:00",
-                "rx_last_updated_at": "2023-05-07T13:04:14.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Deletes messages and bans users trying to scam people.",
                 "tags": [
                     "administration"
@@ -26789,7 +26847,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Cog to manage Space Station 13 running on TGS.",
                 "tags": [
                     "ss13",
@@ -26801,7 +26859,7 @@
                 "author": [
                     "pali (pali#0439)"
                 ],
-                "description": "",
+                "description": "Command that lets people timeout themselves.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store user data",
                 "hidden": false,
@@ -26812,9 +26870,9 @@
                 "permissions": [],
                 "required_cogs": {},
                 "required_privileged_intents": null,
-                "requirements": "Command that lets people timeout themselves.",
+                "requirements": [],
                 "rx_added_at": "2023-05-10T18:08:52.000000+00:00",
-                "rx_last_updated_at": "2026-09-02T21:01:07.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Command that lets people timeout themselves.",
                 "tags": [
                     "timeout",
@@ -26841,7 +26899,7 @@
                     "dateparser"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2023-05-08T10:36:35.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Lets people generate discord smart timestamps from human readable time description.",
                 "tags": [
                     "time",
@@ -26872,7 +26930,7 @@
                     "Levenshtein"
                 ],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-03T16:36:05.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Look up articles on Goonstation Wiki.",
                 "tags": [
                     "utility",
@@ -26898,7 +26956,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2021-09-24T21:02:44.000000+00:00",
-                "rx_last_updated_at": "2026-09-12T18:28:50.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Library cog to send messages to BYOND servers' /world/Topic() procedure.",
                 "tags": [
                     "ss13",
@@ -35750,7 +35808,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2026-08-10T17:35:02.247736+00:00",
-                "rx_last_updated_at": "2026-08-11T06:11:39.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "Sends an ID-card style welcome image when members join.",
                 "tags": [
                     "membercard",
@@ -35767,7 +35825,7 @@
                 "end_user_data_statement": "This cog only stores user provided system configuration does not persistently store any PII data or metadata about users.",
                 "hidden": false,
                 "max_bot_version": "",
-                "min_bot_version": "3.4.12",
+                "min_bot_version": "3.5.0",
                 "min_python_version": "",
                 "optional_privileged_intents": null,
                 "permissions": [],
@@ -35777,7 +35835,7 @@
                     "pillow"
                 ],
                 "rx_added_at": "2025-07-23T07:17:38.000000+00:00",
-                "rx_last_updated_at": "2026-11-01T03:50:57.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "PCMasterRace cog to track PC build combo and rank them among other builds in the server.",
                 "tags": [
                     "pcmastterrace"
@@ -39288,7 +39346,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-25T19:02:22.041840+00:00",
+                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
