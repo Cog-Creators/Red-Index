@@ -92,14 +92,14 @@
         "cogs": {
             "songshare": {
                 "added_at": 1721860063.0,
-                "deleted_at": 1798625192.663355,
+                "deleted_at": null,
                 "hashes": {
                     "sha256": "e0aff1470f362a3cb8dd6f681eb8346115c4a1d1a40dbb3ab19f6e9988537ce1"
                 },
                 "last_updated_at": 1721838498.0
             }
         },
-        "deleted_at": 1798625192.663355
+        "deleted_at": null
     },
     "https://git.purplepanda.cc/blizz/blizz-cogs": {
         "added_at": 1777150788.251274,
@@ -619,9 +619,9 @@
                 "added_at": 1749416928.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "498db826e71ca33e8ebd0bc722ac5f8b21e8058cdb93a811f0f3cce73808a4c2"
+                    "sha256": "1ee3576d14bb1a348d0aed06adc3bed638316c2d1202cd9b61402e852d141890"
                 },
-                "last_updated_at": 1798479768.814262
+                "last_updated_at": 1798652387.687211
             },
             "seen": {
                 "added_at": 1659701498.0,
@@ -1173,65 +1173,65 @@
                 "added_at": 1733502857.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "fc955990b5e5e7dcacfad0e9a54747cac12f621658a1e51174da686a3a62c57c"
+                    "sha256": "2c3ef2a00e9e05b1b81ecefa8de1c009299373a211e5d0a9b304d894a204f452"
                 },
-                "last_updated_at": 1760891172.0
+                "last_updated_at": 1798652387.687211
             },
             "apiexampleskysearch": {
                 "added_at": 1787604952.558983,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "c74182a94e9ccf6e673a5408ac17ac121da865337d1a01cf07a0b84a2ed83e0c"
+                    "sha256": "3d85365d530e75722ab079cbc59b4c8f288c4d33a3bac20d9d4ec9551f7f804e"
                 },
-                "last_updated_at": 1787604952.558983
+                "last_updated_at": 1798652387.687211
             },
             "bell": {
                 "added_at": 1729946909.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "504d963792dd9e56611bd1c226d16b57d352e6d5f81f3ce3a02ff80252a5ba0c"
+                    "sha256": "615760fa20118f0b94099d32948a08de4568d63c778643d032849d139a293594"
                 },
-                "last_updated_at": 1752585648.0
+                "last_updated_at": 1798652387.687211
             },
             "bible": {
                 "added_at": 1767649881.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "afb0ada27d2abba771d3f05f69909e2d8381fec99f478d63663e1d94180c7116"
+                    "sha256": "15f45fb841502af7a00ecd445b134329ade3b05f5e7987b2ed97f52a7ba7df37"
                 },
-                "last_updated_at": 1767649441.0
+                "last_updated_at": 1798652387.687211
             },
             "bloodontheclocktower": {
                 "added_at": 1774565772.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "4e3f41e89b022eb2661d2ae7bd1f2f570ac4b4f117bc2a2b1eed5007079d6b50"
+                    "sha256": "46be8bf8411bceb738e20d556c7de32d83619a9bb93ec516df799b63d15359f6"
                 },
-                "last_updated_at": 1787602816.0
+                "last_updated_at": 1798652387.687211
             },
             "botreport": {
                 "added_at": 1793842958.607521,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "989f9e32bc6b6d7d2b38d0e8e195a86d1570cc83800dde11e6f89c3cde589581"
+                    "sha256": "1fd03283dd889ecb058908955b45475f2331dd7aa2f4fff58cdcd29bdfba743c"
                 },
-                "last_updated_at": 1793842958.607521
+                "last_updated_at": 1798652387.687211
             },
             "clusters": {
                 "added_at": 1767713838.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "7cc40eef3d0dda296933269f14c74820a00deb857ce34cea2064c78dd9349ec1"
+                    "sha256": "6dc7eb7f64c1e2f1ddce5c909613034ba6cd6a2ed5c32b384d995255cf96f047"
                 },
-                "last_updated_at": 1790264773.0
+                "last_updated_at": 1798652387.687211
             },
             "contact": {
                 "added_at": 1788622935.903672,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "7e10a41f24e4a7d282ae2cbb1c6282cbe5169de38963619893277b193597325c"
+                    "sha256": "6cf72dee1b881a29eccba62d9b32b06e1ba4d680472bfcd7d9c4dac22b490e96"
                 },
-                "last_updated_at": 1788685888.0
+                "last_updated_at": 1798652387.687211
             },
             "counter": {
                 "added_at": 1767379642.0,
@@ -1245,9 +1245,9 @@
                 "added_at": 1720118373.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "38824cebc1c21741658d84ea3dbc4b0bb19c84725c8f6adf1d65a532d16b941a"
+                    "sha256": "42ce8589120d3e9ca0d4f6561f226b46d7e09c2d3ccc64e08be281242b96a735"
                 },
-                "last_updated_at": 1752585648.0
+                "last_updated_at": 1798652387.687211
             },
             "dank": {
                 "added_at": 1753183844.0,
@@ -1269,9 +1269,9 @@
                 "added_at": 1752849445.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "034c3ea4052752b38c7689f168a01223c739947ef43384b7f409f14312be46bf"
+                    "sha256": "0e2954cdc4d35616d17a04e2fc357128ffcffb73ebffab21ca0916b6a0ed4ad0"
                 },
-                "last_updated_at": 1753611248.0
+                "last_updated_at": 1798652387.687211
             },
             "example": {
                 "added_at": 1753350996.0,
@@ -1309,9 +1309,9 @@
                 "added_at": 1771779378.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "f1eac4df360956535ebdcf7033496838e76127cf78c04763055e8553bbb7f4d4"
+                    "sha256": "ac0db031aa4020b63a666c8e10b29887792ab12a35fd67d76fa2f70c018af9bd"
                 },
-                "last_updated_at": 1794000063.0
+                "last_updated_at": 1798652387.687211
             },
             "lightning": {
                 "added_at": 1787604952.558983,
@@ -1333,9 +1333,9 @@
                 "added_at": 1767869102.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "b09bf328393c5adf28d118a0127f1e13133cf457eb811509b44e1af5e652db9f"
+                    "sha256": "674aab8dc24b41fc6238dc3c01d8b08b2de7c3a7bd19114461e47d6de80fd7ce"
                 },
-                "last_updated_at": 1767868535.0
+                "last_updated_at": 1798652387.687211
             },
             "messageresponder": {
                 "added_at": 1786534172.344877,
@@ -1365,9 +1365,9 @@
                 "added_at": 1792160193.750576,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "5293ca7c5f11c6e5054498c63d5bed82ff37aaee4df078e1b4276cd459710185"
+                    "sha256": "7df6cd37e83266a6fbf6cb088bfe00650b01ec895ef2886c3d46a3737ebd9f44"
                 },
-                "last_updated_at": 1792311558.0
+                "last_updated_at": 1798652387.687211
             },
             "scp": {
                 "added_at": 1731199316.0,
@@ -1381,9 +1381,9 @@
                 "added_at": 1741121245.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "b6ee451cca6e9847a132536e3fce55a265b51ec6d0141f8114f74ae9d307d52c"
+                    "sha256": "bd617f8e8817352d6f0a63427c28d9030517bd3ee7b7b8b0ec1b4fe49e8d86b5"
                 },
-                "last_updated_at": 1752848699.0
+                "last_updated_at": 1798652387.687211
             },
             "servertools": {
                 "added_at": 1752587378.0,
@@ -1397,33 +1397,33 @@
                 "added_at": 1752348334.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "209aabe705904f63fcfb466bdad30cbcaf40ea93371f86199e7a12a16c7e2dd3"
+                    "sha256": "c4aaedb0e30a33ecad8848db0f1d4f01afdb179dda738e0f07abdc2eb9a74034"
                 },
-                "last_updated_at": 1796412542.0
+                "last_updated_at": 1798652387.687211
             },
             "spamatron": {
                 "added_at": 1711906306.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "a6961085dafd61610028fe6e66fb794e21c25c172ad481186b927cbc2f827edf"
+                    "sha256": "bccafde64ed603695084bdf99c164f54ab2f7e8116e49988de0b35dd8bdfdb68"
                 },
-                "last_updated_at": 1754642328.0
+                "last_updated_at": 1798652387.687211
             },
             "talknotifier": {
                 "added_at": 1711906306.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "11fa918bb657c838f1e54f55c299f8a9a8e919096fa2cf58b97fc1df1cc15180"
+                    "sha256": "04e64c4c486496dbd2ee3e83f836e79f265bdd25fd749678a5ed3cd5949f22a6"
                 },
-                "last_updated_at": 1752585648.0
+                "last_updated_at": 1798652387.687211
             },
             "tips": {
                 "added_at": 1770757629.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "ca8eeda18e0168f5c6d86bd5b66963cf91b5d39f9343224e80437c303b6ccd2a"
+                    "sha256": "5ff6a7c27639b3fe6743d5b5df46b2b86a30c87f477519e99cba422f3e1a6a3a"
                 },
-                "last_updated_at": 1770761524.0
+                "last_updated_at": 1798652387.687211
             },
             "train": {
                 "added_at": 1787604952.558983,
@@ -12674,9 +12674,9 @@
                 "added_at": 1756175004.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "8567e0c37b5709471738b30a98b82d1f34eb91c1904e1d629d9fdd00b22092d6"
+                    "sha256": "f81d2690099cc24dd5a211decfbbb0ce63ed5cc28c5c1ce7d770e8732dca454e"
                 },
-                "last_updated_at": 1797789388.942373
+                "last_updated_at": 1798652387.687211
             },
             "modlogtools": {
                 "added_at": 1778174662.022587,

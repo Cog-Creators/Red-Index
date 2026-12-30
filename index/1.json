@@ -346,6 +346,46 @@
         },
         "short": "Various cogs for Red, by cswimr"
     },
+    "https://codeberg.org/jakjakob/jak-cogs": {
+        "author": [
+            "jakjakob"
+        ],
+        "description": "Various cogs made by Jakob for the discord.red Discord bot",
+        "name": "jak-cogs",
+        "rx_added_at": "2024-07-24T22:21:41.000000+00:00",
+        "rx_approved_at": null,
+        "rx_branch": "",
+        "rx_category": "unapproved",
+        "rx_cogs": {
+            "songshare": {
+                "author": [
+                    "jakjakob"
+                ],
+                "description": "Easily share music thanks to universally translated links",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not store any end user data, but remember that it interacts with the Songlink API.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.3",
+                "min_python_version": 3.8,
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [],
+                "rx_added_at": "2024-07-24T22:27:43.000000+00:00",
+                "rx_last_updated_at": "2024-07-24T16:28:18.000000+00:00",
+                "short": "Share music with every music service",
+                "tags": [
+                    "music",
+                    "songlink",
+                    "odesli"
+                ],
+                "type": ""
+            }
+        },
+        "short": "Jakob's cogs for discord.red"
+    },
     "https://github.com/AAA3A-AAA3A/AAA3A-cogs": {
         "author": [
             "AAA3A"
@@ -2679,7 +2719,7 @@
                     "imagehash"
                 ],
                 "rx_added_at": "2025-06-08T21:08:48.000000+00:00",
-                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Protect your servers from unwanted members, spam, but also from nuke attacks and more! This includes a quarantine/modlog system, and many modules like Auto Mod, Reports, Logging, Anti Nuke, Protected Roles, and more!",
                 "tags": [
                     "security",
@@ -4714,13 +4754,15 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {
+                    "message_content": "Scans opted-in server and direct messages for AMP URLs and automatically converts them to canonical links."
+                },
                 "requirements": [
                     "requests",
                     "aiohttp"
                 ],
                 "rx_added_at": "2024-12-06T16:34:17.000000+00:00",
-                "rx_last_updated_at": "2025-10-19T16:26:12.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Converts AMP URLs to canonical URLs with web dashboard support.",
                 "tags": [
                     "url",
@@ -4747,10 +4789,10 @@
                     "embed_links"
                 ],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-08-24T20:55:52.558983+00:00",
-                "rx_last_updated_at": "2026-08-24T20:55:52.558983+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Enhanced cog for SquawkAlertAPI integration with message updating",
                 "tags": [
                     "aviation",
@@ -4777,10 +4819,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2024-10-26T12:48:29.000000+00:00",
-                "rx_last_updated_at": "2025-07-15T13:20:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Bell ringing cog",
                 "tags": [
                     "fun",
@@ -4802,12 +4844,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "bible"
                 ],
                 "rx_added_at": "2026-01-05T21:51:21.000000+00:00",
-                "rx_last_updated_at": "2026-01-05T21:44:01.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "some random cogs I made for my own use and decided to make public.",
                 "tags": [],
                 "type": "COG"
@@ -4823,13 +4865,15 @@
                 "max_bot_version": "",
                 "min_bot_version": "3.5.0",
                 "min_python_version": "",
-                "optional_privileged_intents": null,
+                "optional_privileged_intents": {
+                    "message_content": "Reads player messages in the active game channel to infer game actions and detect the Mezepheles secret word; command-based game management remains available without it."
+                },
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-03-26T22:56:12.000000+00:00",
-                "rx_last_updated_at": "2026-08-24T20:20:16.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Run a Blood on the Clocktower style game",
                 "tags": [
                     "game",
@@ -4852,10 +4896,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-11-05T01:42:38.607521+00:00",
-                "rx_last_updated_at": "2026-11-05T01:42:38.607521+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Bot-wide message reporting.",
                 "tags": [
                     "moderation",
@@ -4878,10 +4922,10 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-01-06T15:37:18.000000+00:00",
-                "rx_last_updated_at": "2026-09-24T15:46:13.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "",
                 "tags": [
                     "shards",
@@ -4908,7 +4952,7 @@
                     "WTForms"
                 ],
                 "rx_added_at": "2026-09-05T15:42:15.903672+00:00",
-                "rx_last_updated_at": "2026-09-06T09:11:28.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "DM-based staff support conversations.",
                 "tags": [
                     "support",
@@ -4958,7 +5002,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2024-07-04T18:39:33.000000+00:00",
-                "rx_last_updated_at": "2025-07-15T13:20:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Currency conversion and exchange rates",
                 "tags": [
                     "currency",
@@ -5039,7 +5083,7 @@
                     "aiohttp"
                 ],
                 "rx_added_at": "2025-07-18T14:37:25.000000+00:00",
-                "rx_last_updated_at": "2025-07-27T10:14:08.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "",
                 "tags": [
                     "food",
@@ -5143,12 +5187,12 @@
                 "optional_privileged_intents": null,
                 "permissions": [],
                 "required_cogs": {},
-                "required_privileged_intents": null,
+                "required_privileged_intents": {},
                 "requirements": [
                     "lightstreamer-client-lib"
                 ],
                 "rx_added_at": "2026-02-22T16:56:18.000000+00:00",
-                "rx_last_updated_at": "2026-11-06T21:21:03.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "",
                 "tags": [
                     "issdata",
@@ -5224,7 +5268,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-01-08T10:45:02.000000+00:00",
-                "rx_last_updated_at": "2026-01-08T10:35:35.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "",
                 "tags": [
                     "images",
@@ -5338,7 +5382,7 @@
                     "ImageHash"
                 ],
                 "rx_added_at": "2026-10-16T14:16:33.750576+00:00",
-                "rx_last_updated_at": "2026-10-18T08:19:18.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Detect likely scam images using perceptual image matching.",
                 "tags": [
                     "moderation",
@@ -5395,7 +5439,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2025-03-04T20:47:25.000000+00:00",
-                "rx_last_updated_at": "2025-07-18T14:24:59.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "",
                 "tags": [
                     "Christian",
@@ -5458,7 +5502,7 @@
                     "wtforms"
                 ],
                 "rx_added_at": "2025-07-12T19:25:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-04T19:29:02.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Get aircraft and airport information thru Discord, enhanced with a variety of consumer APIs, the maintained version of the one by beehive-cogs and originally written by bencos17",
                 "tags": [
                     "airplanes",
@@ -5489,7 +5533,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2024-03-31T17:31:46.000000+00:00",
-                "rx_last_updated_at": "2025-08-08T08:38:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "some random cogs I made for my own use and decided to make public.",
                 "tags": [
                     "spam"
@@ -5513,7 +5557,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2024-03-31T17:31:46.000000+00:00",
-                "rx_last_updated_at": "2025-07-15T13:20:48.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "some random cogs I made for my own use and decided to make public.",
                 "tags": [
                     "talk",
@@ -5538,7 +5582,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-02-10T21:07:09.000000+00:00",
-                "rx_last_updated_at": "2026-02-10T22:12:04.000000+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Tips cog for redbot to show random tips when a command is ran.",
                 "tags": [
                     "server",
@@ -40442,7 +40486,7 @@
                     "Pillow"
                 ],
                 "rx_added_at": "2025-08-26T02:23:24.000000+00:00",
-                "rx_last_updated_at": "2026-12-20T17:56:28.942373+00:00",
+                "rx_last_updated_at": "2026-12-30T17:39:47.687211+00:00",
                 "short": "Pickaxe in hand, fortune awaits",
                 "tags": [
                     "mining",
