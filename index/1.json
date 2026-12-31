@@ -103,13 +103,13 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "aiocache~=0.12.3",
                     "numpy~=2.3",
                     "pillow~=12.1"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Retrieve Bible verses from API.Bible.",
                 "tags": [
                     "fun",
@@ -138,11 +138,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "fast_colorthief~=0.0.5"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Retrieve information about emojis.",
                 "tags": [
                     "utility"
@@ -169,11 +169,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "watchdog~=6.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Automatically reload cogs in local cog paths on file change.",
                 "tags": [
                     "utility",
@@ -201,10 +201,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0"
+                    "red-tidegear~=4.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Automatically fetch and post rich embeds for issues and pull/merge requests from configured Git hosting providers (GitHub, Forgejo, GitLab, etc.).",
                 "tags": [
                     "git",
@@ -236,10 +236,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0"
+                    "red-tidegear~=4.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Nerdify your text!",
                 "tags": [
                     "fun",
@@ -268,12 +268,12 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "pymcsrvstatus~=2.0",
                     "websockets~=16.0"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Interface with Pterodactyl through websockets.",
                 "tags": [
                     "pterodactyl",
@@ -303,13 +303,13 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "dnspython~=2.8",
                     "beautifulsoup4~=4.14",
                     "markdownify~=1.2"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "A collection of useful utilities.",
                 "tags": [],
                 "type": ""
@@ -334,11 +334,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": null,
                 "requirements": [
-                    "red-tidegear~=3.0",
+                    "red-tidegear~=4.0",
                     "emoji~=2.15"
                 ],
                 "rx_added_at": "2025-11-23T03:54:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Customize the emojis used for some chat formatting functions.",
                 "tags": [],
                 "type": ""
@@ -19180,7 +19180,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2020-10-29T02:50:53.000000+00:00",
-                "rx_last_updated_at": "2026-12-17T14:50:52.118616+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "Various role related tools.",
                 "tags": [
                     "utility",
@@ -23487,7 +23487,7 @@
                 "author": [
                     "Eternalll"
                 ],
-                "description": "Look up the server tag a user has equipped, or list every member of the server wearing a given tag.",
+                "description": "Look up the server tag a user has equipped, list every member of the server wearing a given tag, or block tags with an AutoMod rule.",
                 "disabled": false,
                 "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
                 "hidden": false,
@@ -23502,11 +23502,12 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2026-10-05T22:00:21.019050+00:00",
-                "rx_last_updated_at": "2026-12-12T00:55:20.406569+00:00",
-                "short": "Look up server tags.",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
+                "short": "Look up and block server tags.",
                 "tags": [
                     "utility",
-                    "tag"
+                    "tag",
+                    "automod"
                 ],
                 "type": "COG"
             },
@@ -39348,7 +39349,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
+                "rx_last_updated_at": "2026-12-31T23:47:00.467325+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
