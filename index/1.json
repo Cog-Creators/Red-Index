@@ -453,10 +453,11 @@
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
-                    "plotly"
+                    "plotly",
+                    "kaleido>=1"
                 ],
                 "rx_added_at": "2024-10-05T12:48:19.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Set up an Advent Calendar for your members, with custom rewards or messages each day! Works in December only...",
                 "tags": [
                     "advent",
@@ -1643,11 +1644,11 @@
                     "pillow",
                     "plotly",
                     "pandas",
-                    "kaleido==0.1.0",
+                    "kaleido>=1",
                     "fonttools"
                 ],
                 "rx_added_at": "2023-07-27T09:47:13.000000+00:00",
-                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "A cog to generate images with messages and voice stats, for members, roles, guilds, categories, text channels, voice channels and activities!",
                 "tags": [
                     "stats",
@@ -1826,10 +1827,11 @@
                 "requirements": [
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
-                    "plotly"
+                    "plotly",
+                    "kaleido>=1"
                 ],
                 "rx_added_at": "2025-08-18T11:40:16.000000+00:00",
-                "rx_last_updated_at": "2026-12-28T17:42:48.814262+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Check the last mentions you received easily and get your or server statistics!",
                 "tags": [
                     "mentions",
@@ -2307,10 +2309,10 @@
                     "git+https://github.com/AAA3A-AAA3A/AAA3A_utils.git",
                     "pillow",
                     "plotly",
-                    "kaleido"
+                    "kaleido>=1"
                 ],
                 "rx_added_at": "2023-10-31T22:46:32.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "A cog to make a chart with the different Discord statuses (presence) of a Discord member, in the previous x days (last 100 days maximum)!",
                 "tags": [
                     "presence",
@@ -2457,7 +2459,7 @@
                     "recurrent"
                 ],
                 "rx_added_at": "2023-05-28T19:16:53.000000+00:00",
-                "rx_last_updated_at": "2026-12-26T15:58:34.103951+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Don't forget anything anymore! Reminders in DMs, channels, FIFO commands scheduler, say scheduler... With 'Me Too', snooze and buttons.",
                 "tags": [
                     "remind",
@@ -27249,7 +27251,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2025-08-12T02:42:36.000000+00:00",
-                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Steals emotes and stickers sent by other people.",
                 "tags": [
                     "crab",
@@ -27564,7 +27566,7 @@
                     "regex"
                 ],
                 "rx_added_at": "2026-03-23T20:03:18.000000+00:00",
-                "rx_last_updated_at": "2026-12-14T09:08:25.600049+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Sends modified links to embed content from popular social media sites.",
                 "tags": [
                     "crab",
@@ -33157,7 +33159,7 @@
                 "required_privileged_intents": {},
                 "requirements": [],
                 "rx_added_at": "2026-02-06T17:14:01.000000+00:00",
-                "rx_last_updated_at": "2026-12-11T07:48:30.179937+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "This will allow you to self-timeout yourself, similar to Twitch's timeout command from streamelemets and fossabot.",
                 "tags": [
                     "self-timeout",
@@ -40215,7 +40217,7 @@
                     "pydantic>=2.11,<2.12"
                 ],
                 "rx_added_at": "2023-10-16T20:46:31.000000+00:00",
-                "rx_last_updated_at": "2026-10-08T16:25:16.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Manage what kind of servers the bot can join",
                 "tags": [
                     "guild",
@@ -40404,7 +40406,7 @@
                     "jinja2"
                 ],
                 "rx_added_at": "2022-01-12T08:51:27.000000+00:00",
-                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Discord leveling system",
                 "tags": [
                     "activity",
@@ -40503,11 +40505,10 @@
                     "redbot-orm>=1.1.0",
                     "pytz",
                     "pandas",
-                    "plotly",
-                    "kaleido"
+                    "matplotlib"
                 ],
                 "rx_added_at": "2025-09-27T21:25:05.000000+00:00",
-                "rx_last_updated_at": "2026-12-25T19:02:22.041840+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Track and visualize server statistics over time.",
                 "tags": [
                     "economy",
@@ -40674,7 +40675,7 @@
                 "required_privileged_intents": null,
                 "requirements": [],
                 "rx_added_at": "2026-04-14T14:46:36.000000+00:00",
-                "rx_last_updated_at": "2026-05-16T23:35:27.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Let users opt out of being pinged with AutoMod rules and custom schedules.",
                 "tags": [
                     "automod",
@@ -41226,7 +41227,7 @@
                     "orjson"
                 ],
                 "rx_added_at": "2022-08-14T23:46:43.000000+00:00",
-                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
+                "rx_last_updated_at": "2026-12-31T18:20:25.471330+00:00",
                 "short": "Advanced support ticket system",
                 "tags": [
                     "utility",
