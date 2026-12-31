@@ -39346,7 +39346,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-08T21:39:01.949348+00:00",
-                "rx_last_updated_at": "2026-12-30T22:57:35.622467+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "A main menu for multiple Discord Activities within a single bot",
                 "tags": [
                     "activity",
@@ -39383,7 +39383,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2024-12-06T03:13:44.000000+00:00",
-                "rx_last_updated_at": "2026-11-30T15:14:34.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "Intuitive ban appeal system.",
                 "tags": [
                     "appeal",
@@ -39664,7 +39664,7 @@
                     "imageio-ffmpeg"
                 ],
                 "rx_added_at": "2026-01-21T17:36:06.000000+00:00",
-                "rx_last_updated_at": "2026-10-10T01:31:47.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "Build and battle robots",
                 "tags": [
                     "game",
@@ -40902,7 +40902,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2025-01-04T04:11:11.000000+00:00",
-                "rx_last_updated_at": "2026-11-30T15:14:34.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "Simple referral system with economy",
                 "tags": [
                     "referrals",
@@ -41226,7 +41226,7 @@
                     "orjson"
                 ],
                 "rx_added_at": "2022-08-14T23:46:43.000000+00:00",
-                "rx_last_updated_at": "2026-12-01T16:41:59.000000+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "Advanced support ticket system",
                 "tags": [
                     "utility",
@@ -41298,7 +41298,7 @@
                     "aiosqlite"
                 ],
                 "rx_added_at": "2026-10-10T22:30:18.776878+00:00",
-                "rx_last_updated_at": "2026-12-22T21:55:51.571891+00:00",
+                "rx_last_updated_at": "2026-12-31T03:15:59.226633+00:00",
                 "short": "Casino games for ActivityHub in a Vegas casino, rebuilt from Redjumpman's Casino",
                 "tags": [
                     "activity",

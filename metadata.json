@@ -12378,9 +12378,9 @@
                 "added_at": 1791495541.949348,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "ee524ce457edd0665ee4690274fad4e6c7447153468fceac4d3b92d817119cc2"
+                    "sha256": "9daea7f4866ca4509d6de258dfdf30ed7eea426cf1a22098d362f18da45da7a3"
                 },
-                "last_updated_at": 1798671455.622467
+                "last_updated_at": 1798686959.226633
             },
             "ageofwar": {
                 "added_at": 1791644497.406307,
@@ -12394,9 +12394,9 @@
                 "added_at": 1733454824.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "1680d4eb8da3fa06a459733582cb36ebe1dd8bec643e009ad1ef202b5576ec63"
+                    "sha256": "72be7a927f35e6a9295bc094b4bcc50c982a832d57c410f26326c1a34b7e05e9"
                 },
-                "last_updated_at": 1796051674.0
+                "last_updated_at": 1798686959.226633
             },
             "assistant": {
                 "added_at": 1682041631.0,
@@ -12466,9 +12466,9 @@
                 "added_at": 1769016966.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "bce35691bf5fcf1d2bcd39f3a90d2c9a2703c652bb1d324379286c3f3b80c852"
+                    "sha256": "74f5d217925f8f591a0269ad62e9d1c6b37826addccd033538954fc4d2dceff1"
                 },
-                "last_updated_at": 1791595907.0
+                "last_updated_at": 1798686959.226633
             },
             "botarena3": {
                 "added_at": 1791743925.130197,
@@ -12770,9 +12770,9 @@
                 "added_at": 1735963871.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "13704bd82a6f62d16175274f9fde9d65d52bb24b6d983a15eb7e78c2adfae7e1"
+                    "sha256": "079001d6aa9543ec1d3762021d6426736b7271216f26a6953d32945434892b6c"
                 },
-                "last_updated_at": 1796051674.0
+                "last_updated_at": 1798686959.226633
             },
             "sandfall": {
                 "added_at": 1791824551.60739,
@@ -12842,9 +12842,9 @@
                 "added_at": 1660520803.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "8021274c2e9a0af75304ca3be01c4ae7edb50916ebdc216fa9897b01ab5910c8"
+                    "sha256": "e09263e49b5867c5d4fbab5bb5633c32f57f5ffa578d5012615293ff3d984b16"
                 },
-                "last_updated_at": 1796143319.0
+                "last_updated_at": 1798686959.226633
             },
             "upgradechat": {
                 "added_at": 1660368356.0,
@@ -12858,9 +12858,9 @@
                 "added_at": 1791671418.776878,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "9169f042e7e3f4a6f81a4a7cfc966fc7b46f1d29f34684d695c834739d8d422e"
+                    "sha256": "5df28cf783727b4d46ac483ce30922dbb4e6b6b031995638b449c43bef3a00d7"
                 },
-                "last_updated_at": 1797976551.571891
+                "last_updated_at": 1798686959.226633
             },
             "vrtutils": {
                 "added_at": 1658200185.0,
