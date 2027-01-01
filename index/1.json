@@ -362,6 +362,34 @@
                 ],
                 "type": ""
             },
+            "sentinelshortmute": {
+                "author": [
+                    "cswimr"
+                ],
+                "description": "SentinelShortmute is a Tidegear Sentinel moderation cog that lets staff members issue short Discord timeouts (shortmutes) with a configurable maximum duration and user blacklisting. All cases are stored in the shared Sentinel SQLite database.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores the following information:\n- User IDs and usernames of accounts who moderate users or are moderated\n- Guild IDs and guild names of guilds with the cog enabled\n- Timestamps of moderations\n- Other information relating to moderations\n- User IDs of users blacklisted from using shortmute",
+                "hidden": true,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.24",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "red-tidegear[sentinel]~=4.3"
+                ],
+                "rx_added_at": "2027-01-01T13:01:09.307936+00:00",
+                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
+                "short": "Allows staff members to issue short timeouts as a Sentinel moderation type.",
+                "tags": [],
+                "type": ""
+            },
             "tickchanger": {
                 "author": [
                     "cswimr"
@@ -31223,11 +31251,11 @@
                 "required_cogs": {},
                 "required_privileged_intents": {},
                 "requirements": [
-                    "Py-Lav",
+                    "git+https://github.com/karlsbjorn/PyLav@develop",
                     "aiolimiter"
                 ],
                 "rx_added_at": "2024-10-29T16:11:20.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T16:21:10.000000+00:00",
+                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
                 "short": "Third-party PyLav cog to have the bot automatically set a channel status while a track is playing.",
                 "tags": [
                     "music",
@@ -31257,10 +31285,10 @@
                 "required_cogs": {},
                 "required_privileged_intents": {},
                 "requirements": [
-                    "Py-Lav>=1.10.10"
+                    "git+https://github.com/karlsbjorn/PyLav@develop"
                 ],
                 "rx_added_at": "2024-03-29T09:31:44.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T16:21:10.000000+00:00",
+                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
                 "short": "RPC methods for PyLav.",
                 "tags": [
                     "music",
@@ -31427,7 +31455,7 @@
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2022-03-30T02:10:50.000000+00:00",
-                "rx_last_updated_at": "2026-12-09T17:05:42.000000+00:00",
+                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
                 "short": "Cog for interacting with World of Warcraft",
                 "tags": [
                     "warcraft",
