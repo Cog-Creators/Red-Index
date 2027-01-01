@@ -314,6 +314,54 @@
                 "tags": [],
                 "type": ""
             },
+            "sentinelcore": {
+                "author": [
+                    "cswimr"
+                ],
+                "description": "SentinelCore is a fully-featured moderation system. It is heavily inspired by GalacticBot, and is designed to be a more user-friendly alternative to Red's core Mod cogs. This cog stores all of its data in an SQLite database.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores the following information:\n- User IDs and usernames of accounts who moderate users or are moderated\n- Guild IDs and guild names of guilds with the cog enabled\n- Timestamps of moderations\n- Other information relating to moderations",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.24",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": null,
+                "requirements": [
+                    "red-tidegear[sentinel]~=4.3",
+                    "inflection~=0.6.1"
+                ],
+                "rx_added_at": "2027-01-01T04:20:41.426167+00:00",
+                "rx_last_updated_at": "2027-01-01T04:20:41.426167+00:00",
+                "short": "A full replacement for Red's core Mod cogs.",
+                "tags": [
+                    "mod",
+                    "moderate",
+                    "moderation",
+                    "warn",
+                    "warning",
+                    "mute",
+                    "timeout",
+                    "unmute",
+                    "untimeout",
+                    "kick",
+                    "ban",
+                    "unban",
+                    "tempban",
+                    "note",
+                    "slowmode",
+                    "softban",
+                    "addrole",
+                    "removerole"
+                ],
+                "type": ""
+            },
             "tickchanger": {
                 "author": [
                     "cswimr"

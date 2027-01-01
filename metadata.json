@@ -75,6 +75,14 @@
                 },
                 "last_updated_at": 1798760820.467325
             },
+            "sentinelcore": {
+                "added_at": 1798777241.426167,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "6bc5fa2db236aa61ab69db7bb6fd4862389c103a8a82f746f7270387f9ce9c6d"
+                },
+                "last_updated_at": 1798777241.426167
+            },
             "tickchanger": {
                 "added_at": 1763870053.0,
                 "deleted_at": null,
