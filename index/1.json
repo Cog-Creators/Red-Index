@@ -31428,17 +31428,17 @@
                 ],
                 "description": "Cog for interacting with World of Warcraft",
                 "disabled": false,
-                "end_user_data_statement": "This cog can store the name, realm and region of a Discord user's World of Warcraft character. This data is used to fetch information about the character from the Blizzard and Raider.io APIs.",
+                "end_user_data_statement": "This cog can store the name, realm and region of a Discord user's World of Warcraft character, and the character names of a server's in-game guild members. It uses them to look up characters on the Blizzard and Raider.io APIs.",
                 "hidden": false,
                 "max_bot_version": "3.6.0.dev0",
-                "min_bot_version": "3.5.3.dev0",
+                "min_bot_version": "3.5.21.dev0",
                 "min_python_version": [
                     3,
                     10,
                     0
                 ],
                 "optional_privileged_intents": {
-                    "members": "Matches Discord display names, usernames, and nicknames with World of Warcraft guild characters for roster notices and member searches. When someone joins the Discord server, it checks their display name against the in-game guild roster.",
+                    "members": "Matches Discord names with in-game guild characters for member searches, roster notices, new member checks and the crafter search.",
                     "message_content": "Reads regular server messages for item or spell names in square brackets and automatically replies with matching World of Warcraft tooltips when the feature is enabled."
                 },
                 "permissions": [],
@@ -31447,15 +31447,15 @@
                 "requirements": [
                     "tabulate",
                     "aiolimiter",
-                    "Pillow",
-                    "aiowowapi==2.1.5",
+                    "Pillow>=10.1",
+                    "git+https://github.com/karlsbjorn/aiowowapi@main",
                     "raiderio-async",
                     "dictdiffer",
                     "rapidfuzz",
                     "beautifulsoup4"
                 ],
                 "rx_added_at": "2022-03-30T02:10:50.000000+00:00",
-                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
+                "rx_last_updated_at": "2027-01-01T20:42:19.796805+00:00",
                 "short": "Cog for interacting with World of Warcraft",
                 "tags": [
                     "warcraft",
