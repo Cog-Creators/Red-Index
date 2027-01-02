@@ -31201,6 +31201,39 @@
                 ],
                 "type": "COG"
             },
+            "gtaradio": {
+                "author": [
+                    "Karlo"
+                ],
+                "description": "Listen to the radio stations from the Grand Theft Auto games in a voice channel.\nStations play live, so every server hears the same moment of a station.\nThis cog REQUIRES a fully set up PyLav and will not work without it.",
+                "disabled": false,
+                "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
+                "hidden": false,
+                "max_bot_version": "3.5.99",
+                "min_bot_version": "3.5.22",
+                "min_python_version": [
+                    3,
+                    11,
+                    0
+                ],
+                "optional_privileged_intents": null,
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": {},
+                "requirements": [
+                    "git+https://github.com/karlsbjorn/PyLav@develop"
+                ],
+                "rx_added_at": "2027-01-02T15:38:26.477105+00:00",
+                "rx_last_updated_at": "2027-01-02T15:38:26.477105+00:00",
+                "short": "Listen to the radio stations from the Grand Theft Auto games.",
+                "tags": [
+                    "music",
+                    "pylav",
+                    "radio",
+                    "gta"
+                ],
+                "type": "COG"
+            },
             "netdataalerts": {
                 "author": [
                     "Karlo"
@@ -31255,7 +31288,7 @@
                     "aiolimiter"
                 ],
                 "rx_added_at": "2024-10-29T16:11:20.000000+00:00",
-                "rx_last_updated_at": "2027-01-01T13:01:09.307936+00:00",
+                "rx_last_updated_at": "2027-01-02T15:38:26.477105+00:00",
                 "short": "Third-party PyLav cog to have the bot automatically set a channel status while a track is playing.",
                 "tags": [
                     "music",
@@ -32714,6 +32747,41 @@
                 ],
                 "type": "COG"
             },
+            "giveaways": {
+                "author": [
+                    "max"
+                ],
+                "description": "Highly customizable giveaways that people enter with a button. Set your own title, emoji, image and channel, ping a role, choose which roles can or can't enter, ask for a level from LevelUp or Amari, and reroll winners.",
+                "disabled": false,
+                "end_user_data_statement": "This cog stores your Discord user ID when you host, enter or win a giveaway. Finished giveaways are deleted after 30 days, and you can request deletion at any time. If a server asks for an Amari level, your user ID is sent to Amari to check it.",
+                "hidden": false,
+                "max_bot_version": "",
+                "min_bot_version": "3.5.25",
+                "min_python_version": [
+                    3,
+                    10,
+                    0
+                ],
+                "optional_privileged_intents": {
+                    "members": "Lets the bot check members faster when it draws winners. Without it, Discord is asked about them one by one."
+                },
+                "permissions": [],
+                "required_cogs": {},
+                "required_privileged_intents": {},
+                "requirements": [
+                    "emoji>=2.0.0"
+                ],
+                "rx_added_at": "2027-01-02T15:38:26.477105+00:00",
+                "rx_last_updated_at": "2027-01-02T15:38:26.477105+00:00",
+                "short": "Highly customizable giveaways for your server.",
+                "tags": [
+                    "giveaway",
+                    "giveaways",
+                    "gw",
+                    "fun"
+                ],
+                "type": "COG"
+            },
             "heist": {
                 "author": [
                     "max"
@@ -32739,7 +32807,7 @@
                 },
                 "requirements": [],
                 "rx_added_at": "2025-09-14T13:14:34.000000+00:00",
-                "rx_last_updated_at": "2026-12-16T13:44:45.726786+00:00",
+                "rx_last_updated_at": "2027-01-02T15:38:26.477105+00:00",
                 "short": "Plan heists, make decisions mid-job, use the night-only black market and climb the seasonal ranked ladder.",
                 "tags": [
                     "heist",
@@ -32849,7 +32917,7 @@
                     "Pillow"
                 ],
                 "rx_added_at": "2026-12-24T14:39:51.458393+00:00",
-                "rx_last_updated_at": "2026-12-24T14:39:51.458393+00:00",
+                "rx_last_updated_at": "2027-01-02T15:38:26.477105+00:00",
                 "short": "Welcome and goodbye image cards using the member's banner and avatar, with an RGB, random or custom colour ring, 8 fonts, custom text and Components V2 support",
                 "tags": [
                     "welcome",

@@ -9771,6 +9771,14 @@
                 },
                 "last_updated_at": 1797750991.622814
             },
+            "gtaradio": {
+                "added_at": 1798904306.477105,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "ce7a4326319cc1467f5bd8fc68073880a76ca6f8ca09790ec7667f403f71fa82"
+                },
+                "last_updated_at": 1798904306.477105
+            },
             "netdataalerts": {
                 "added_at": 1734315702.0,
                 "deleted_at": null,
@@ -9783,9 +9791,9 @@
                 "added_at": 1730218280.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "1aaba26c61357a41eb7c774caf9ff4bf9efdc4f4793702f5cac55c05fad3ec5f"
+                    "sha256": "21f3c7c9181156a0510ac69e82fc8d9e8c833837b82a91dfb0d0856f207fcc4e"
                 },
-                "last_updated_at": 1798808469.307936
+                "last_updated_at": 1798904306.477105
             },
             "pylavrpc": {
                 "added_at": 1711704704.0,
@@ -10303,13 +10311,21 @@
                 },
                 "last_updated_at": 1796736706.650068
             },
+            "giveaways": {
+                "added_at": 1798904306.477105,
+                "deleted_at": null,
+                "hashes": {
+                    "sha256": "e9523e2f7b5caecd807c542a0df7b0083e6c514044013ed79a977221c70cbaff"
+                },
+                "last_updated_at": 1798904306.477105
+            },
             "heist": {
                 "added_at": 1757855674.0,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "c7958fbdfbdfc12d7b71ffb99630899438dc8b2187b410663a8edf0534725ca7"
+                    "sha256": "3938ac9c4d0a4a5ea9566b80d407755694720e1fe837ce935f3994a30a8d29a0"
                 },
-                "last_updated_at": 1797428685.726786
+                "last_updated_at": 1798904306.477105
             },
             "history": {
                 "added_at": 1740654545.0,
@@ -10331,9 +10347,9 @@
                 "added_at": 1798123191.458393,
                 "deleted_at": null,
                 "hashes": {
-                    "sha256": "ebd5db18e23c0143ad5ec4494289ca8f68142289d917758e3675f229d1c17409"
+                    "sha256": "6096ba24250411f5770b4548763c4299e6bc1f2daa901befca3a4637619b15c9"
                 },
-                "last_updated_at": 1798123191.458393
+                "last_updated_at": 1798904306.477105
             },
             "lockdown": {
                 "added_at": 1715261502.0,
